@@ -1,0 +1,30 @@
+[
+  {
+    "domain_id": "D001",
+    "name": "Artificial Intelligence"
+  },
+  {
+    "domain_id": "D002",
+    "name": "Data Science"
+  },
+  {
+    "domain_id": "D003",
+    "name": "Web Development"
+  },
+  {
+    "domain_id": "D004",
+    "name": "Cybersecurity"
+  },
+  {
+    "domain_id": "D005",
+    "name": "Software Engineering"
+  },
+  {
+    "domain_id": "D006",
+    "name": "Cloud Computing"
+  },
+  {
+    "domain_id": "D007",
+    "name": "Core Computer Science"
+  }
+]

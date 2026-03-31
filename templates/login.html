@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My-GITAM Login</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Layout */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* LEFT SIDE */
+.left {
+    width: 65%;
+    background-color: #0d6f63;
+    color: #e8d9b5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.left h1 {
+    font-size: 48px;
+    margin-bottom: 100px;
+}
+
+/* Cards */
+.card-container {
+    display: flex;
+    gap: 40px;
+}
+
+.card {
+    background: #f3e5cb;
+    width: 250px;
+    height: 220px;
+    border-radius: 20px;
+    text-align: center;
+    padding: 20px;
+    color: #0d6f63;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 150px;
+    margin-top: 0px;
+}
+
+/* RIGHT SIDE */
+.right {
+    width: 35%;
+    background: #f3f3f3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Login Box */
+.login-box {
+    width: 350px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #0d6f63;
+    text-align: center;
+}
+
+.login-box img {
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+.input {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    padding: 10px;
+    margin: 15px -15px;
+    outline: none;
+}
+
+/* CAPTCHA */
+.captcha-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.captcha {
+    border: 1px dashed #ccc;
+    padding: 10px;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+
+.refresh {
+    background: #0d6f63;
+    color: white;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Button */
+button {
+    background: #0d6f63;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Links */
+.links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #0d6f63;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT SIDE -->
+    <div class="left">
+        <h1>My-GITAM</h1>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>Student</h3>
+                <img src="/static/images/student.png">
+            </div>
+
+            <div class="card">
+                <h3>Staff</h3>
+                <img src="/static/images/staff.png">
+            </div>
+        </div>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right">
+        <div class="login-box">
+
+            <img src="/static/images/gitam_logo.png" alt="GITAM Logo">
+
+            <input id="student_id" class="input" type="text" placeholder="User ID">
+            <input id="password" class="input" type="password" placeholder="Password">
+
+            <div class="captcha-box">
+                <div class="captcha" id="captcha">86826</div>
+                <button class="refresh" onclick="generateCaptcha()">↻</button>
+            </div>
+
+            <input class="input" type="text" placeholder="Enter CAPTCHA">
+
+            <button type="button" onclick="login()">Login</button>
+
+            <div class="links">
+                <span>Reset password</span>
+                <span>Contact CATS</span>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<script>
+function generateCaptcha() {
+    let captcha = Math.floor(10000 + Math.random() * 90000);
+    document.getElementById("captcha").innerText = captcha;
+}
+
+async function login() {
+    console.log("Login function triggered");
+    const student_id = document.getElementById("student_id").value;
+    const password = document.getElementById("password").value;
+
+    const response = await fetch("http://127.0.0.1:8000/login", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({ student_id, password })
+    });
+
+    const data = await response.json();
+    console.log(data);
+    if (response.ok) {
+        // ✅ store student id
+        localStorage.setItem("student_id", data.student_id);
+        localStorage.setItem("student_name", data.name);
+
+        // ✅ REDIRECT HERE
+        window.location.href = "/chat-ui";
+    } else {
+        alert("Invalid login");
+    }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+[
+  {
+    "faculty_id": "F001",
+    "name": "Dr. Ravi Kumar",
+    "bio": "PhD in Artificial Intelligence with 15 years of teaching and research experience.",
+    "rating": 4.6,
+    "teaching_style": "Practical",
+    "expertise": ["Artificial Intelligence", "Machine Learning"]
+  },
+  {
+    "faculty_id": "F002",
+    "name": "Dr. Sneha Reddy",
+    "bio": "Specializes in data science and analytics with industry experience at top tech firms.",
+    "rating": 4.4,
+    "teaching_style": "Conceptual",
+    "expertise": ["Data Science", "Data Mining"]
+  },
+  {
+    "faculty_id": "F003",
+    "name": "Mr. Arjun Mehta",
+    "bio": "Full-stack developer turned academic with 10 years of experience.",
+    "rating": 4.2,
+    "teaching_style": "Hands-on",
+    "expertise": ["Web Development", "Software Engineering"]
+  },
+  {
+    "faculty_id": "F004",
+    "name": "Dr. Priya Sharma",
+    "bio": "Expert in cybersecurity and ethical hacking with multiple certifications.",
+    "rating": 4.5,
+    "teaching_style": "Interactive",
+    "expertise": ["Cybersecurity", "Ethical Hacking"]
+  },
+  {
+    "faculty_id": "F005",
+    "name": "Dr. Kiran Patel",
+    "bio": "Researcher in cloud computing and distributed systems.",
+    "rating": 4.3,
+    "teaching_style": "Practical",
+    "expertise": ["Cloud Computing", "Distributed Systems"]
+  },
+  {
+    "faculty_id": "F006",
+    "name": "Prof. Anil Verma",
+    "bio": "Senior professor with expertise in core computer science subjects.",
+    "rating": 4.1,
+    "teaching_style": "Theory-focused",
+    "expertise": ["Operating Systems", "Computer Networks"]
+  },
+  {
+    "faculty_id": "F007",
+    "name": "Dr. Neha Gupta",
+    "bio": "Specialist in natural language processing and deep learning.",
+    "rating": 4.7,
+    "teaching_style": "Research-oriented",
+    "expertise": ["NLP", "Deep Learning"]
+  },
+  {
+    "faculty_id": "F008",
+    "name": "Mr. Rohit Singh",
+    "bio": "Industry expert in DevOps and cloud infrastructure.",
+    "rating": 4.3,
+    "teaching_style": "Practical",
+    "expertise": ["DevOps", "Cloud Computing"]
+  },
+  {
+    "faculty_id": "F009",
+    "name": "Dr. Meera Iyer",
+    "bio": "Experienced data analyst and academic in big data technologies.",
+    "rating": 4.4,
+    "teaching_style": "Conceptual",
+    "expertise": ["Big Data", "Data Analytics"]
+  },
+  {
+    "faculty_id": "F010",
+    "name": "Prof. Suresh Babu",
+    "bio": "Teaches software engineering and project management.",
+    "rating": 4.0,
+    "teaching_style": "Structured",
+    "expertise": ["Software Engineering"]
+  },
+
+  {
+    "faculty_id": "F011",
+    "name": "Dr. Kavita Nair",
+    "bio": "Expert in human-computer interaction and UI/UX design.",
+    "rating": 4.5,
+    "teaching_style": "Interactive",
+    "expertise": ["HCI", "UI/UX"]
+  },
+  {
+    "faculty_id": "F012",
+    "name": "Mr. Vikram Joshi",
+    "bio": "Game developer with industry experience in gaming engines.",
+    "rating": 4.2,
+    "teaching_style": "Hands-on",
+    "expertise": ["Game Development"]
+  },
+  {
+    "faculty_id": "F013",
+    "name": "Dr. Pooja Das",
+    "bio": "Researcher in reinforcement learning and advanced AI systems.",
+    "rating": 4.6,
+    "teaching_style": "Research-oriented",
+    "expertise": ["Reinforcement Learning", "AI"]
+  },
+  {
+    "faculty_id": "F014",
+    "name": "Mr. Aman Khanna",
+    "bio": "Blockchain developer and educator with startup experience.",
+    "rating": 4.3,
+    "teaching_style": "Practical",
+    "expertise": ["Blockchain"]
+  },
+  {
+    "faculty_id": "F015",
+    "name": "Dr. Ramesh Iyer",
+    "bio": "Expert in compiler design and programming languages.",
+    "rating": 4.2,
+    "teaching_style": "Theory-focused",
+    "expertise": ["Compiler Design"]
+  }
+]

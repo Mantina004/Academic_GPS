@@ -1,0 +1,1502 @@
+[
+  {
+    "student_id": "VU23CSEN0300192",
+    "current_semester": 5,
+    "interests": [
+      "Artificial Intelligence"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "O"
+      },
+      {
+        "course_id": "C004",
+        "grade": "A"
+      },
+      {
+        "course_id": "C001",
+        "grade": "A"
+      },
+      {
+        "course_id": "C008",
+        "grade": "B"
+      }
+    ]
+  },
+  {
+    "student_id": "VU24CSEN0500261",
+    "current_semester": 4,
+    "interests": [
+      "Web Development"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "B"
+      },
+      {
+        "course_id": "C005",
+        "grade": "O"
+      },
+      {
+        "course_id": "C017",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0500378",
+    "current_semester": 6,
+    "interests": [
+      "Cybersecurity"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C007",
+        "grade": "B"
+      },
+      {
+        "course_id": "C010",
+        "grade": "O"
+      },
+      {
+        "course_id": "C018",
+        "grade": "A"
+      },
+      {
+        "course_id": "C023",
+        "grade": "B"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0200066",
+    "current_semester": 5,
+    "interests": [
+      "Cloud Computing"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "B"
+      },
+      {
+        "course_id": "C006",
+        "grade": "C"
+      },
+      {
+        "course_id": "C009",
+        "grade": "O"
+      },
+      {
+        "course_id": "C015",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU24CSEN0200106",
+    "current_semester": 3,
+    "interests": [
+      "Software Engineering"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C011",
+        "grade": "B"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0400361",
+    "current_semester": 6,
+    "interests": [
+      "Artificial Intelligence"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "O"
+      },
+      {
+        "course_id": "C001",
+        "grade": "A"
+      },
+      {
+        "course_id": "C003",
+        "grade": "A"
+      },
+      {
+        "course_id": "C013",
+        "grade": "B"
+      },
+      {
+        "course_id": "C016",
+        "grade": "O"
+      }
+    ]
+  },
+  {
+    "student_id": "VU24CSEN0500377",
+    "current_semester": 4,
+    "interests": [
+      "Data Science"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C004",
+        "grade": "B"
+      },
+      {
+        "course_id": "C008",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0200487",
+    "current_semester": 5,
+    "interests": [
+      "Web Development"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "B"
+      },
+      {
+        "course_id": "C005",
+        "grade": "O"
+      },
+      {
+        "course_id": "C017",
+        "grade": "A"
+      },
+      {
+        "course_id": "C020",
+        "grade": "B"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0100496",
+    "current_semester": 6,
+    "interests": [
+      "Cybersecurity"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C007",
+        "grade": "B"
+      },
+      {
+        "course_id": "C010",
+        "grade": "O"
+      },
+      {
+        "course_id": "C018",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU22CSEN0100210",
+    "current_semester": 7,
+    "interests": [
+      "Cloud Computing"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "B"
+      },
+      {
+        "course_id": "C006",
+        "grade": "A"
+      },
+      {
+        "course_id": "C009",
+        "grade": "O"
+      },
+      {
+        "course_id": "C015",
+        "grade": "A"
+      },
+      {
+        "course_id": "C019",
+        "grade": "B"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0400049",
+    "current_semester": 5,
+    "interests": [
+      "Artificial Intelligence"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "O"
+      },
+      {
+        "course_id": "C001",
+        "grade": "A"
+      },
+      {
+        "course_id": "C012",
+        "grade": "B"
+      },
+      {
+        "course_id": "C008",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU24CSEN0400006",
+    "current_semester": 4,
+    "interests": [
+      "Data Science"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "B"
+      },
+      {
+        "course_id": "C004",
+        "grade": "A"
+      },
+      {
+        "course_id": "C014",
+        "grade": "B"
+      }
+    ]
+  },
+  {
+    "student_id": "VU24CSEN0300354",
+    "current_semester": 3,
+    "interests": [
+      "Web Development"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C005",
+        "grade": "O"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0200044",
+    "current_semester": 6,
+    "interests": [
+      "Cybersecurity"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C007",
+        "grade": "A"
+      },
+      {
+        "course_id": "C010",
+        "grade": "O"
+      },
+      {
+        "course_id": "C018",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU22CSEN0200035",
+    "current_semester": 7,
+    "interests": [
+      "Software Engineering"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C006",
+        "grade": "C"
+      },
+      {
+        "course_id": "C011",
+        "grade": "A"
+      },
+      {
+        "course_id": "C019",
+        "grade": "O"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0300145",
+    "current_semester": 5,
+    "interests": [
+      "Artificial Intelligence"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "O"
+      },
+      {
+        "course_id": "C001",
+        "grade": "A"
+      },
+      {
+        "course_id": "C003",
+        "grade": "B"
+      },
+      {
+        "course_id": "C008",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0400281",
+    "current_semester": 6,
+    "interests": [
+      "Data Science"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C004",
+        "grade": "O"
+      },
+      {
+        "course_id": "C008",
+        "grade": "A"
+      },
+      {
+        "course_id": "C014",
+        "grade": "B"
+      },
+      {
+        "course_id": "C022",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU24CSEN0300128",
+    "current_semester": 4,
+    "interests": [
+      "Web Development"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "B"
+      },
+      {
+        "course_id": "C005",
+        "grade": "A"
+      },
+      {
+        "course_id": "C024",
+        "grade": "B"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0100218",
+    "current_semester": 5,
+    "interests": [
+      "Cloud Computing"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "B"
+      },
+      {
+        "course_id": "C006",
+        "grade": "C"
+      },
+      {
+        "course_id": "C009",
+        "grade": "O"
+      },
+      {
+        "course_id": "C015",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0200305",
+    "current_semester": 6,
+    "interests": [
+      "Cybersecurity"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C007",
+        "grade": "B"
+      },
+      {
+        "course_id": "C010",
+        "grade": "A"
+      },
+      {
+        "course_id": "C018",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU22CSEN0300447",
+    "current_semester": 7,
+    "interests": [
+      "Artificial Intelligence"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "O"
+      },
+      {
+        "course_id": "C001",
+        "grade": "A"
+      },
+      {
+        "course_id": "C003",
+        "grade": "A"
+      },
+      {
+        "course_id": "C021",
+        "grade": "A"
+      },
+      {
+        "course_id": "C013",
+        "grade": "B"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0100074",
+    "current_semester": 5,
+    "interests": [
+      "Data Science"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "B"
+      },
+      {
+        "course_id": "C004",
+        "grade": "A"
+      },
+      {
+        "course_id": "C008",
+        "grade": "A"
+      },
+      {
+        "course_id": "C022",
+        "grade": "B"
+      }
+    ]
+  },
+  {
+    "student_id": "VU24CSEN0500483",
+    "current_semester": 4,
+    "interests": [
+      "Web Development"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "B"
+      },
+      {
+        "course_id": "C005",
+        "grade": "O"
+      },
+      {
+        "course_id": "C017",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0200183",
+    "current_semester": 6,
+    "interests": [
+      "Software Engineering"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C006",
+        "grade": "C"
+      },
+      {
+        "course_id": "C011",
+        "grade": "A"
+      },
+      {
+        "course_id": "C019",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU22CSEN0300335",
+    "current_semester": 7,
+    "interests": [
+      "Cloud Computing"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "B"
+      },
+      {
+        "course_id": "C006",
+        "grade": "A"
+      },
+      {
+        "course_id": "C009",
+        "grade": "O"
+      },
+      {
+        "course_id": "C015",
+        "grade": "A"
+      },
+      {
+        "course_id": "C019",
+        "grade": "B"
+      }
+    ]
+  },
+  {
+    "student_id": "VU24CSEN0100394",
+    "current_semester": 3,
+    "interests": [
+      "Artificial Intelligence"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "B"
+      },
+      {
+        "course_id": "C001",
+        "grade": "C"
+      }
+    ]
+  },
+  {
+    "student_id": "VU24CSEN0100293",
+    "current_semester": 4,
+    "interests": [
+      "Data Science"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C004",
+        "grade": "O"
+      },
+      {
+        "course_id": "C014",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0300179",
+    "current_semester": 5,
+    "interests": [
+      "Cybersecurity"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C007",
+        "grade": "A"
+      },
+      {
+        "course_id": "C010",
+        "grade": "O"
+      },
+      {
+        "course_id": "C018",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0200385",
+    "current_semester": 6,
+    "interests": [
+      "Web Development"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "B"
+      },
+      {
+        "course_id": "C005",
+        "grade": "O"
+      },
+      {
+        "course_id": "C017",
+        "grade": "A"
+      },
+      {
+        "course_id": "C020",
+        "grade": "A"
+      },
+      {
+        "course_id": "C024",
+        "grade": "B"
+      }
+    ]
+  },
+  {
+    "student_id": "VU22CSEN0500002",
+    "current_semester": 7,
+    "interests": [
+      "Software Engineering"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C006",
+        "grade": "B"
+      },
+      {
+        "course_id": "C011",
+        "grade": "A"
+      },
+      {
+        "course_id": "C019",
+        "grade": "O"
+      },
+      {
+        "course_id": "C025",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0400472",
+    "current_semester": 5,
+    "interests": [
+      "Artificial Intelligence"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "O"
+      },
+      {
+        "course_id": "C001",
+        "grade": "B"
+      },
+      {
+        "course_id": "C008",
+        "grade": "A"
+      },
+      {
+        "course_id": "C012",
+        "grade": "C"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0300036",
+    "current_semester": 6,
+    "interests": [
+      "Data Science"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C004",
+        "grade": "O"
+      },
+      {
+        "course_id": "C008",
+        "grade": "A"
+      },
+      {
+        "course_id": "C014",
+        "grade": "A"
+      },
+      {
+        "course_id": "C022",
+        "grade": "B"
+      }
+    ]
+  },
+  {
+    "student_id": "VU24CSEN0300230",
+    "current_semester": 4,
+    "interests": [
+      "Web Development"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "C"
+      },
+      {
+        "course_id": "C005",
+        "grade": "A"
+      },
+      {
+        "course_id": "C024",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU22CSEN0100266",
+    "current_semester": 7,
+    "interests": [
+      "Cybersecurity"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "O"
+      },
+      {
+        "course_id": "C007",
+        "grade": "A"
+      },
+      {
+        "course_id": "C010",
+        "grade": "A"
+      },
+      {
+        "course_id": "C018",
+        "grade": "A"
+      },
+      {
+        "course_id": "C023",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0400311",
+    "current_semester": 6,
+    "interests": [
+      "Cloud Computing"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "B"
+      },
+      {
+        "course_id": "C006",
+        "grade": "A"
+      },
+      {
+        "course_id": "C009",
+        "grade": "A"
+      },
+      {
+        "course_id": "C015",
+        "grade": "O"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0200436",
+    "current_semester": 5,
+    "interests": [
+      "Artificial Intelligence"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "O"
+      },
+      {
+        "course_id": "C001",
+        "grade": "A"
+      },
+      {
+        "course_id": "C003",
+        "grade": "A"
+      },
+      {
+        "course_id": "C008",
+        "grade": "B"
+      }
+    ]
+  },
+  {
+    "student_id": "VU24CSEN0300344",
+    "current_semester": 4,
+    "interests": [
+      "Data Science"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "B"
+      },
+      {
+        "course_id": "C004",
+        "grade": "A"
+      },
+      {
+        "course_id": "C014",
+        "grade": "C"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0300458",
+    "current_semester": 6,
+    "interests": [
+      "Web Development"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C005",
+        "grade": "A"
+      },
+      {
+        "course_id": "C017",
+        "grade": "O"
+      },
+      {
+        "course_id": "C024",
+        "grade": "A"
+      },
+      {
+        "course_id": "C020",
+        "grade": "B"
+      }
+    ]
+  },
+  {
+    "student_id": "VU22CSEN0500293",
+    "current_semester": 7,
+    "interests": [
+      "Software Engineering"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C006",
+        "grade": "C"
+      },
+      {
+        "course_id": "C011",
+        "grade": "A"
+      },
+      {
+        "course_id": "C019",
+        "grade": "A"
+      },
+      {
+        "course_id": "C025",
+        "grade": "O"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0400121",
+    "current_semester": 5,
+    "interests": [
+      "Cybersecurity"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C007",
+        "grade": "B"
+      },
+      {
+        "course_id": "C010",
+        "grade": "A"
+      },
+      {
+        "course_id": "C018",
+        "grade": "O"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0200267",
+    "current_semester": 6,
+    "interests": [
+      "Artificial Intelligence"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "O"
+      },
+      {
+        "course_id": "C001",
+        "grade": "A"
+      },
+      {
+        "course_id": "C012",
+        "grade": "A"
+      },
+      {
+        "course_id": "C013",
+        "grade": "A"
+      },
+      {
+        "course_id": "C016",
+        "grade": "O"
+      }
+    ]
+  },
+  {
+    "student_id": "VU24CSEN0500495",
+    "current_semester": 4,
+    "interests": [
+      "Data Science"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "C"
+      },
+      {
+        "course_id": "C004",
+        "grade": "A"
+      },
+      {
+        "course_id": "C022",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0400337",
+    "current_semester": 5,
+    "interests": [
+      "Web Development"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C005",
+        "grade": "O"
+      },
+      {
+        "course_id": "C017",
+        "grade": "A"
+      },
+      {
+        "course_id": "C020",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU22CSEN0200493",
+    "current_semester": 7,
+    "interests": [
+      "Cloud Computing"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "B"
+      },
+      {
+        "course_id": "C006",
+        "grade": "A"
+      },
+      {
+        "course_id": "C009",
+        "grade": "O"
+      },
+      {
+        "course_id": "C015",
+        "grade": "A"
+      },
+      {
+        "course_id": "C019",
+        "grade": "O"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0300488",
+    "current_semester": 6,
+    "interests": [
+      "Software Engineering"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C006",
+        "grade": "B"
+      },
+      {
+        "course_id": "C011",
+        "grade": "O"
+      },
+      {
+        "course_id": "C019",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0300426",
+    "current_semester": 5,
+    "interests": [
+      "Artificial Intelligence"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "O"
+      },
+      {
+        "course_id": "C001",
+        "grade": "A"
+      },
+      {
+        "course_id": "C003",
+        "grade": "O"
+      },
+      {
+        "course_id": "C008",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU24CSEN0100147",
+    "current_semester": 4,
+    "interests": [
+      "Data Science"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "B"
+      },
+      {
+        "course_id": "C004",
+        "grade": "A"
+      },
+      {
+        "course_id": "C008",
+        "grade": "C"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0200159",
+    "current_semester": 6,
+    "interests": [
+      "Web Development"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C005",
+        "grade": "A"
+      },
+      {
+        "course_id": "C017",
+        "grade": "A"
+      },
+      {
+        "course_id": "C024",
+        "grade": "O"
+      }
+    ]
+  },
+  {
+    "student_id": "VU22CSEN0400378",
+    "current_semester": 7,
+    "interests": [
+      "Cybersecurity"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "O"
+      },
+      {
+        "course_id": "C007",
+        "grade": "A"
+      },
+      {
+        "course_id": "C010",
+        "grade": "A"
+      },
+      {
+        "course_id": "C018",
+        "grade": "O"
+      },
+      {
+        "course_id": "C023",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0200070",
+    "current_semester": 5,
+    "interests": [
+      "Cloud Computing"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "B"
+      },
+      {
+        "course_id": "C006",
+        "grade": "A"
+      },
+      {
+        "course_id": "C009",
+        "grade": "O"
+      },
+      {
+        "course_id": "C015",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0500477",
+    "current_semester": 6,
+    "interests": [
+      "Artificial Intelligence"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "O"
+      },
+      {
+        "course_id": "C001",
+        "grade": "A"
+      },
+      {
+        "course_id": "C003",
+        "grade": "A"
+      },
+      {
+        "course_id": "C013",
+        "grade": "A"
+      },
+      {
+        "course_id": "C016",
+        "grade": "B"
+      }
+    ]
+  },
+  {
+    "student_id": "VU24CSEN0200141",
+    "current_semester": 4,
+    "interests": [
+      "Data Science"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "C"
+      },
+      {
+        "course_id": "C004",
+        "grade": "A"
+      },
+      {
+        "course_id": "C014",
+        "grade": "O"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0100037",
+    "current_semester": 5,
+    "interests": [
+      "Web Development"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C005",
+        "grade": "A"
+      },
+      {
+        "course_id": "C017",
+        "grade": "B"
+      },
+      {
+        "course_id": "C024",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU22CSEN0400412",
+    "current_semester": 7,
+    "interests": [
+      "Software Engineering"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "O"
+      },
+      {
+        "course_id": "C006",
+        "grade": "A"
+      },
+      {
+        "course_id": "C011",
+        "grade": "A"
+      },
+      {
+        "course_id": "C019",
+        "grade": "A"
+      },
+      {
+        "course_id": "C025",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0500314",
+    "current_semester": 6,
+    "interests": [
+      "Cybersecurity"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C007",
+        "grade": "B"
+      },
+      {
+        "course_id": "C010",
+        "grade": "O"
+      },
+      {
+        "course_id": "C018",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0100427",
+    "current_semester": 5,
+    "interests": [
+      "Artificial Intelligence"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C001",
+        "grade": "B"
+      },
+      {
+        "course_id": "C008",
+        "grade": "A"
+      },
+      {
+        "course_id": "C012",
+        "grade": "C"
+      }
+    ]
+  },
+  {
+    "student_id": "VU24CSEN0100302",
+    "current_semester": 4,
+    "interests": [
+      "Data Science"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "C"
+      },
+      {
+        "course_id": "C004",
+        "grade": "A"
+      },
+      {
+        "course_id": "C022",
+        "grade": "O"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0400478",
+    "current_semester": 6,
+    "interests": [
+      "Web Development"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C005",
+        "grade": "O"
+      },
+      {
+        "course_id": "C017",
+        "grade": "A"
+      },
+      {
+        "course_id": "C024",
+        "grade": "B"
+      }
+    ]
+  },
+  {
+    "student_id": "VU22CSEN0200247",
+    "current_semester": 7,
+    "interests": [
+      "Cloud Computing"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "B"
+      },
+      {
+        "course_id": "C006",
+        "grade": "A"
+      },
+      {
+        "course_id": "C009",
+        "grade": "O"
+      },
+      {
+        "course_id": "C015",
+        "grade": "A"
+      },
+      {
+        "course_id": "C019",
+        "grade": "A"
+      }
+    ]
+  },
+  {
+    "student_id": "VU23CSEN0200236",
+    "current_semester": 5,
+    "interests": [
+      "Software Engineering"
+    ],
+    "completed_courses": [
+      {
+        "course_id": "C002",
+        "grade": "A"
+      },
+      {
+        "course_id": "C006",
+        "grade": "C"
+      },
+      {
+        "course_id": "C011",
+        "grade": "A"
+      },
+      {
+        "course_id": "C019",
+        "grade": "B"
+      }
+    ]
+  }
+]

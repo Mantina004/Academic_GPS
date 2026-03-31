@@ -1,0 +1,1402 @@
+[
+  {
+    "registration_id": "R001",
+    "student_id": "VU23CSEN0300192",
+    "course_id": "C003",
+    "faculty_id": "F007",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R002",
+    "student_id": "VU23CSEN0300192",
+    "course_id": "C013",
+    "faculty_id": "F007",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R003",
+    "student_id": "VU23CSEN0300192",
+    "course_id": "C016",
+    "faculty_id": "F007",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R004",
+    "student_id": "VU23CSEN0300192",
+    "course_id": "C021",
+    "faculty_id": "F013",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R005",
+    "student_id": "VU24CSEN0500261",
+    "course_id": "C020",
+    "faculty_id": "F011",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R006",
+    "student_id": "VU24CSEN0500261",
+    "course_id": "C024",
+    "faculty_id": "F012",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R007",
+    "student_id": "VU24CSEN0500261",
+    "course_id": "C017",
+    "faculty_id": "F003",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R008",
+    "student_id": "VU23CSEN0500378",
+    "course_id": "C023",
+    "faculty_id": "F014",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R009",
+    "student_id": "VU23CSEN0500378",
+    "course_id": "C010",
+    "faculty_id": "F004",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R010",
+    "student_id": "VU23CSEN0500378",
+    "course_id": "C018",
+    "faculty_id": "F004",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R011",
+    "student_id": "VU23CSEN0200066",
+    "course_id": "C015",
+    "faculty_id": "F008",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R012",
+    "student_id": "VU23CSEN0200066",
+    "course_id": "C009",
+    "faculty_id": "F005",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R013",
+    "student_id": "VU23CSEN0200066",
+    "course_id": "C019",
+    "faculty_id": "F005",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R014",
+    "student_id": "VU24CSEN0200106",
+    "course_id": "C006",
+    "faculty_id": "F006",
+    "semester": "Sem 3"
+  },
+  {
+    "registration_id": "R015",
+    "student_id": "VU24CSEN0200106",
+    "course_id": "C011",
+    "faculty_id": "F010",
+    "semester": "Sem 3"
+  },
+  {
+    "registration_id": "R016",
+    "student_id": "VU24CSEN0200106",
+    "course_id": "C004",
+    "faculty_id": "F006",
+    "semester": "Sem 3"
+  },
+  {
+    "registration_id": "R017",
+    "student_id": "VU23CSEN0400361",
+    "course_id": "C016",
+    "faculty_id": "F007",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R018",
+    "student_id": "VU23CSEN0400361",
+    "course_id": "C013",
+    "faculty_id": "F007",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R019",
+    "student_id": "VU23CSEN0400361",
+    "course_id": "C003",
+    "faculty_id": "F007",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R020",
+    "student_id": "VU23CSEN0400361",
+    "course_id": "C021",
+    "faculty_id": "F013",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R021",
+    "student_id": "VU24CSEN0500377",
+    "course_id": "C014",
+    "faculty_id": "F009",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R022",
+    "student_id": "VU24CSEN0500377",
+    "course_id": "C022",
+    "faculty_id": "F009",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R023",
+    "student_id": "VU24CSEN0500377",
+    "course_id": "C008",
+    "faculty_id": "F002",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R024",
+    "student_id": "VU23CSEN0200487",
+    "course_id": "C024",
+    "faculty_id": "F012",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R025",
+    "student_id": "VU23CSEN0200487",
+    "course_id": "C020",
+    "faculty_id": "F011",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R026",
+    "student_id": "VU23CSEN0200487",
+    "course_id": "C017",
+    "faculty_id": "F003",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R027",
+    "student_id": "VU23CSEN0100496",
+    "course_id": "C018",
+    "faculty_id": "F004",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R028",
+    "student_id": "VU23CSEN0100496",
+    "course_id": "C023",
+    "faculty_id": "F014",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R029",
+    "student_id": "VU23CSEN0100496",
+    "course_id": "C010",
+    "faculty_id": "F004",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R030",
+    "student_id": "VU22CSEN0100210",
+    "course_id": "C019",
+    "faculty_id": "F005",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R031",
+    "student_id": "VU22CSEN0100210",
+    "course_id": "C015",
+    "faculty_id": "F008",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R032",
+    "student_id": "VU22CSEN0100210",
+    "course_id": "C009",
+    "faculty_id": "F005",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R033",
+    "student_id": "VU23CSEN0400049",
+    "course_id": "C003",
+    "faculty_id": "F007",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R034",
+    "student_id": "VU23CSEN0400049",
+    "course_id": "C001",
+    "faculty_id": "F001",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R035",
+    "student_id": "VU23CSEN0400049",
+    "course_id": "C012",
+    "faculty_id": "F001",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R036",
+    "student_id": "VU24CSEN0400006",
+    "course_id": "C022",
+    "faculty_id": "F009",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R037",
+    "student_id": "VU24CSEN0400006",
+    "course_id": "C008",
+    "faculty_id": "F002",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R038",
+    "student_id": "VU24CSEN0400006",
+    "course_id": "C014",
+    "faculty_id": "F009",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R039",
+    "student_id": "VU24CSEN0300354",
+    "course_id": "C017",
+    "faculty_id": "F003",
+    "semester": "Sem 3"
+  },
+  {
+    "registration_id": "R040",
+    "student_id": "VU24CSEN0300354",
+    "course_id": "C024",
+    "faculty_id": "F012",
+    "semester": "Sem 3"
+  },
+  {
+    "registration_id": "R041",
+    "student_id": "VU24CSEN0300354",
+    "course_id": "C005",
+    "faculty_id": "F003",
+    "semester": "Sem 3"
+  },
+  {
+    "registration_id": "R042",
+    "student_id": "VU23CSEN0200044",
+    "course_id": "C023",
+    "faculty_id": "F014",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R043",
+    "student_id": "VU23CSEN0200044",
+    "course_id": "C010",
+    "faculty_id": "F004",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R044",
+    "student_id": "VU23CSEN0200044",
+    "course_id": "C018",
+    "faculty_id": "F004",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R045",
+    "student_id": "VU22CSEN0200035",
+    "course_id": "C025",
+    "faculty_id": "F015",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R046",
+    "student_id": "VU22CSEN0200035",
+    "course_id": "C019",
+    "faculty_id": "F005",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R047",
+    "student_id": "VU22CSEN0200035",
+    "course_id": "C011",
+    "faculty_id": "F010",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R048",
+    "student_id": "VU23CSEN0300145",
+    "course_id": "C013",
+    "faculty_id": "F007",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R049",
+    "student_id": "VU23CSEN0300145",
+    "course_id": "C003",
+    "faculty_id": "F007",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R050",
+    "student_id": "VU23CSEN0300145",
+    "course_id": "C001",
+    "faculty_id": "F002",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R051",
+    "student_id": "VU23CSEN0400281",
+    "course_id": "C014",
+    "faculty_id": "F009",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R052",
+    "student_id": "VU23CSEN0400281",
+    "course_id": "C022",
+    "faculty_id": "F009",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R053",
+    "student_id": "VU23CSEN0400281",
+    "course_id": "C008",
+    "faculty_id": "F002",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R054",
+    "student_id": "VU24CSEN0300128",
+    "course_id": "C020",
+    "faculty_id": "F011",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R055",
+    "student_id": "VU24CSEN0300128",
+    "course_id": "C017",
+    "faculty_id": "F003",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R056",
+    "student_id": "VU24CSEN0300128",
+    "course_id": "C005",
+    "faculty_id": "F003",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R057",
+    "student_id": "VU23CSEN0100218",
+    "course_id": "C015",
+    "faculty_id": "F008",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R058",
+    "student_id": "VU23CSEN0100218",
+    "course_id": "C009",
+    "faculty_id": "F005",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R059",
+    "student_id": "VU23CSEN0100218",
+    "course_id": "C019",
+    "faculty_id": "F005",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R060",
+    "student_id": "VU23CSEN0200305",
+    "course_id": "C018",
+    "faculty_id": "F004",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R061",
+    "student_id": "VU23CSEN0200305",
+    "course_id": "C010",
+    "faculty_id": "F004",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R062",
+    "student_id": "VU23CSEN0200305",
+    "course_id": "C023",
+    "faculty_id": "F014",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R063",
+    "student_id": "VU22CSEN0300447",
+    "course_id": "C021",
+    "faculty_id": "F013",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R064",
+    "student_id": "VU22CSEN0300447",
+    "course_id": "C013",
+    "faculty_id": "F007",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R065",
+    "student_id": "VU22CSEN0300447",
+    "course_id": "C016",
+    "faculty_id": "F007",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R066",
+    "student_id": "VU23CSEN0100074",
+    "course_id": "C014",
+    "faculty_id": "F009",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R067",
+    "student_id": "VU23CSEN0100074",
+    "course_id": "C022",
+    "faculty_id": "F009",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R068",
+    "student_id": "VU23CSEN0100074",
+    "course_id": "C008",
+    "faculty_id": "F002",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R069",
+    "student_id": "VU24CSEN0500483",
+    "course_id": "C024",
+    "faculty_id": "F012",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R070",
+    "student_id": "VU24CSEN0500483",
+    "course_id": "C020",
+    "faculty_id": "F011",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R071",
+    "student_id": "VU24CSEN0500483",
+    "course_id": "C017",
+    "faculty_id": "F003",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R072",
+    "student_id": "VU23CSEN0200183",
+    "course_id": "C019",
+    "faculty_id": "F005",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R073",
+    "student_id": "VU23CSEN0200183",
+    "course_id": "C025",
+    "faculty_id": "F015",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R074",
+    "student_id": "VU23CSEN0200183",
+    "course_id": "C011",
+    "faculty_id": "F010",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R075",
+    "student_id": "VU22CSEN0300335",
+    "course_id": "C015",
+    "faculty_id": "F008",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R076",
+    "student_id": "VU22CSEN0300335",
+    "course_id": "C009",
+    "faculty_id": "F005",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R077",
+    "student_id": "VU22CSEN0300335",
+    "course_id": "C019",
+    "faculty_id": "F005",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R078",
+    "student_id": "VU24CSEN0100394",
+    "course_id": "C008",
+    "faculty_id": "F002",
+    "semester": "Sem 3"
+  },
+  {
+    "registration_id": "R079",
+    "student_id": "VU24CSEN0100394",
+    "course_id": "C001",
+    "faculty_id": "F001",
+    "semester": "Sem 3"
+  },
+  {
+    "registration_id": "R080",
+    "student_id": "VU24CSEN0100293",
+    "course_id": "C022",
+    "faculty_id": "F009",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R081",
+    "student_id": "VU24CSEN0100293",
+    "course_id": "C014",
+    "faculty_id": "F009",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R082",
+    "student_id": "VU24CSEN0100293",
+    "course_id": "C008",
+    "faculty_id": "F002",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R083",
+    "student_id": "VU23CSEN0300179",
+    "course_id": "C018",
+    "faculty_id": "F004",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R084",
+    "student_id": "VU23CSEN0300179",
+    "course_id": "C010",
+    "faculty_id": "F004",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R085",
+    "student_id": "VU23CSEN0300179",
+    "course_id": "C023",
+    "faculty_id": "F014",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R086",
+    "student_id": "VU23CSEN0200385",
+    "course_id": "C020",
+    "faculty_id": "F011",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R087",
+    "student_id": "VU23CSEN0200385",
+    "course_id": "C024",
+    "faculty_id": "F012",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R088",
+    "student_id": "VU23CSEN0200385",
+    "course_id": "C017",
+    "faculty_id": "F003",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R089",
+    "student_id": "VU22CSEN0500002",
+    "course_id": "C025",
+    "faculty_id": "F015",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R090",
+    "student_id": "VU22CSEN0500002",
+    "course_id": "C019",
+    "faculty_id": "F005",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R091",
+    "student_id": "VU22CSEN0500002",
+    "course_id": "C011",
+    "faculty_id": "F010",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R092",
+    "student_id": "VU23CSEN0400472",
+    "course_id": "C013",
+    "faculty_id": "F007",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R093",
+    "student_id": "VU23CSEN0400472",
+    "course_id": "C003",
+    "faculty_id": "F007",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R094",
+    "student_id": "VU23CSEN0400472",
+    "course_id": "C012",
+    "faculty_id": "F001",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R095",
+    "student_id": "VU23CSEN0300036",
+    "course_id": "C014",
+    "faculty_id": "F009",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R096",
+    "student_id": "VU23CSEN0300036",
+    "course_id": "C022",
+    "faculty_id": "F009",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R097",
+    "student_id": "VU23CSEN0300036",
+    "course_id": "C008",
+    "faculty_id": "F002",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R098",
+    "student_id": "VU24CSEN0300230",
+    "course_id": "C017",
+    "faculty_id": "F003",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R099",
+    "student_id": "VU24CSEN0300230",
+    "course_id": "C005",
+    "faculty_id": "F003",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R100",
+    "student_id": "VU24CSEN0300230",
+    "course_id": "C024",
+    "faculty_id": "F012",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R101",
+    "student_id": "VU22CSEN0100266",
+    "course_id": "C023",
+    "faculty_id": "F014",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R102",
+    "student_id": "VU22CSEN0100266",
+    "course_id": "C018",
+    "faculty_id": "F004",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R103",
+    "student_id": "VU22CSEN0100266",
+    "course_id": "C010",
+    "faculty_id": "F004",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R104",
+    "student_id": "VU23CSEN0400311",
+    "course_id": "C015",
+    "faculty_id": "F008",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R105",
+    "student_id": "VU23CSEN0400311",
+    "course_id": "C009",
+    "faculty_id": "F005",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R106",
+    "student_id": "VU23CSEN0400311",
+    "course_id": "C019",
+    "faculty_id": "F005",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R107",
+    "student_id": "VU23CSEN0200436",
+    "course_id": "C003",
+    "faculty_id": "F007",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R108",
+    "student_id": "VU23CSEN0200436",
+    "course_id": "C013",
+    "faculty_id": "F007",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R109",
+    "student_id": "VU23CSEN0200436",
+    "course_id": "C016",
+    "faculty_id": "F007",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R110",
+    "student_id": "VU24CSEN0300344",
+    "course_id": "C014",
+    "faculty_id": "F009",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R111",
+    "student_id": "VU24CSEN0300344",
+    "course_id": "C022",
+    "faculty_id": "F009",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R112",
+    "student_id": "VU24CSEN0300344",
+    "course_id": "C008",
+    "faculty_id": "F002",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R113",
+    "student_id": "VU23CSEN0300458",
+    "course_id": "C024",
+    "faculty_id": "F012",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R114",
+    "student_id": "VU23CSEN0300458",
+    "course_id": "C020",
+    "faculty_id": "F011",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R115",
+    "student_id": "VU23CSEN0300458",
+    "course_id": "C017",
+    "faculty_id": "F003",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R116",
+    "student_id": "VU22CSEN0500293",
+    "course_id": "C025",
+    "faculty_id": "F015",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R117",
+    "student_id": "VU22CSEN0500293",
+    "course_id": "C019",
+    "faculty_id": "F005",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R118",
+    "student_id": "VU22CSEN0500293",
+    "course_id": "C011",
+    "faculty_id": "F010",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R119",
+    "student_id": "VU23CSEN0400121",
+    "course_id": "C010",
+    "faculty_id": "F004",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R120",
+    "student_id": "VU23CSEN0400121",
+    "course_id": "C018",
+    "faculty_id": "F004",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R121",
+    "student_id": "VU23CSEN0400121",
+    "course_id": "C023",
+    "faculty_id": "F014",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R122",
+    "student_id": "VU23CSEN0200267",
+    "course_id": "C016",
+    "faculty_id": "F007",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R123",
+    "student_id": "VU23CSEN0200267",
+    "course_id": "C013",
+    "faculty_id": "F007",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R124",
+    "student_id": "VU23CSEN0200267",
+    "course_id": "C003",
+    "faculty_id": "F007",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R125",
+    "student_id": "VU24CSEN0500495",
+    "course_id": "C014",
+    "faculty_id": "F009",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R126",
+    "student_id": "VU24CSEN0500495",
+    "course_id": "C022",
+    "faculty_id": "F009",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R127",
+    "student_id": "VU24CSEN0500495",
+    "course_id": "C008",
+    "faculty_id": "F002",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R128",
+    "student_id": "VU23CSEN0400337",
+    "course_id": "C020",
+    "faculty_id": "F011",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R129",
+    "student_id": "VU23CSEN0400337",
+    "course_id": "C024",
+    "faculty_id": "F012",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R130",
+    "student_id": "VU23CSEN0400337",
+    "course_id": "C017",
+    "faculty_id": "F003",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R131",
+    "student_id": "VU22CSEN0200493",
+    "course_id": "C019",
+    "faculty_id": "F005",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R132",
+    "student_id": "VU22CSEN0200493",
+    "course_id": "C015",
+    "faculty_id": "F008",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R133",
+    "student_id": "VU22CSEN0200493",
+    "course_id": "C009",
+    "faculty_id": "F005",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R134",
+    "student_id": "VU23CSEN0300488",
+    "course_id": "C011",
+    "faculty_id": "F010",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R135",
+    "student_id": "VU23CSEN0300488",
+    "course_id": "C019",
+    "faculty_id": "F005",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R136",
+    "student_id": "VU23CSEN0300488",
+    "course_id": "C006",
+    "faculty_id": "F006",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R137",
+    "student_id": "VU23CSEN0300426",
+    "course_id": "C003",
+    "faculty_id": "F007",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R138",
+    "student_id": "VU23CSEN0300426",
+    "course_id": "C013",
+    "faculty_id": "F007",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R139",
+    "student_id": "VU23CSEN0300426",
+    "course_id": "C016",
+    "faculty_id": "F007",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R140",
+    "student_id": "VU24CSEN0100147",
+    "course_id": "C008",
+    "faculty_id": "F002",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R141",
+    "student_id": "VU24CSEN0100147",
+    "course_id": "C014",
+    "faculty_id": "F009",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R142",
+    "student_id": "VU24CSEN0100147",
+    "course_id": "C022",
+    "faculty_id": "F009",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R143",
+    "student_id": "VU23CSEN0200159",
+    "course_id": "C024",
+    "faculty_id": "F012",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R144",
+    "student_id": "VU23CSEN0200159",
+    "course_id": "C020",
+    "faculty_id": "F011",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R145",
+    "student_id": "VU23CSEN0200159",
+    "course_id": "C017",
+    "faculty_id": "F003",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R146",
+    "student_id": "VU22CSEN0400378",
+    "course_id": "C018",
+    "faculty_id": "F004",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R147",
+    "student_id": "VU22CSEN0400378",
+    "course_id": "C023",
+    "faculty_id": "F014",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R148",
+    "student_id": "VU22CSEN0400378",
+    "course_id": "C010",
+    "faculty_id": "F004",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R149",
+    "student_id": "VU23CSEN0200070",
+    "course_id": "C009",
+    "faculty_id": "F005",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R150",
+    "student_id": "VU23CSEN0200070",
+    "course_id": "C015",
+    "faculty_id": "F008",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R151",
+    "student_id": "VU23CSEN0200070",
+    "course_id": "C019",
+    "faculty_id": "F005",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R152",
+    "student_id": "VU23CSEN0500477",
+    "course_id": "C003",
+    "faculty_id": "F007",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R153",
+    "student_id": "VU23CSEN0500477",
+    "course_id": "C013",
+    "faculty_id": "F007",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R154",
+    "student_id": "VU23CSEN0500477",
+    "course_id": "C016",
+    "faculty_id": "F007",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R155",
+    "student_id": "VU24CSEN0200141",
+    "course_id": "C014",
+    "faculty_id": "F009",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R156",
+    "student_id": "VU24CSEN0200141",
+    "course_id": "C022",
+    "faculty_id": "F009",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R157",
+    "student_id": "VU24CSEN0200141",
+    "course_id": "C008",
+    "faculty_id": "F002",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R158",
+    "student_id": "VU23CSEN0100037",
+    "course_id": "C024",
+    "faculty_id": "F012",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R159",
+    "student_id": "VU23CSEN0100037",
+    "course_id": "C020",
+    "faculty_id": "F011",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R160",
+    "student_id": "VU23CSEN0100037",
+    "course_id": "C017",
+    "faculty_id": "F003",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R161",
+    "student_id": "VU22CSEN0400412",
+    "course_id": "C025",
+    "faculty_id": "F015",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R162",
+    "student_id": "VU22CSEN0400412",
+    "course_id": "C019",
+    "faculty_id": "F005",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R163",
+    "student_id": "VU22CSEN0400412",
+    "course_id": "C011",
+    "faculty_id": "F010",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R164",
+    "student_id": "VU23CSEN0500314",
+    "course_id": "C018",
+    "faculty_id": "F004",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R165",
+    "student_id": "VU23CSEN0500314",
+    "course_id": "C010",
+    "faculty_id": "F004",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R166",
+    "student_id": "VU23CSEN0500314",
+    "course_id": "C023",
+    "faculty_id": "F014",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R167",
+    "student_id": "VU23CSEN0100427",
+    "course_id": "C012",
+    "faculty_id": "F001",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R168",
+    "student_id": "VU23CSEN0100427",
+    "course_id": "C003",
+    "faculty_id": "F007",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R169",
+    "student_id": "VU23CSEN0100427",
+    "course_id": "C013",
+    "faculty_id": "F007",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R170",
+    "student_id": "VU24CSEN0100302",
+    "course_id": "C022",
+    "faculty_id": "F009",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R171",
+    "student_id": "VU24CSEN0100302",
+    "course_id": "C014",
+    "faculty_id": "F009",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R172",
+    "student_id": "VU24CSEN0100302",
+    "course_id": "C008",
+    "faculty_id": "F002",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R173",
+    "student_id": "VU23CSEN0400478",
+    "course_id": "C017",
+    "faculty_id": "F003",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R174",
+    "student_id": "VU23CSEN0400478",
+    "course_id": "C024",
+    "faculty_id": "F012",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R175",
+    "student_id": "VU23CSEN0400478",
+    "course_id": "C020",
+    "faculty_id": "F011",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R176",
+    "student_id": "VU22CSEN0200247",
+    "course_id": "C015",
+    "faculty_id": "F008",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R177",
+    "student_id": "VU22CSEN0200247",
+    "course_id": "C009",
+    "faculty_id": "F005",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R178",
+    "student_id": "VU22CSEN0200247",
+    "course_id": "C019",
+    "faculty_id": "F005",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R179",
+    "student_id": "VU23CSEN0200236",
+    "course_id": "C011",
+    "faculty_id": "F010",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R180",
+    "student_id": "VU23CSEN0200236",
+    "course_id": "C019",
+    "faculty_id": "F005",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R181",
+    "student_id": "VU23CSEN0200236",
+    "course_id": "C006",
+    "faculty_id": "F006",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R182",
+    "student_id": "VU23CSEN0200267",
+    "course_id": "C012",
+    "faculty_id": "F001",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R183",
+    "student_id": "VU24CSEN0500495",
+    "course_id": "C004",
+    "faculty_id": "F006",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R184",
+    "student_id": "VU23CSEN0400337",
+    "course_id": "C005",
+    "faculty_id": "F003",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R185",
+    "student_id": "VU22CSEN0200493",
+    "course_id": "C006",
+    "faculty_id": "F006",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R186",
+    "student_id": "VU23CSEN0300488",
+    "course_id": "C004",
+    "faculty_id": "F006",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R187",
+    "student_id": "VU23CSEN0300426",
+    "course_id": "C021",
+    "faculty_id": "F013",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R188",
+    "student_id": "VU24CSEN0100147",
+    "course_id": "C004",
+    "faculty_id": "F006",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R189",
+    "student_id": "VU23CSEN0200159",
+    "course_id": "C005",
+    "faculty_id": "F003",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R190",
+    "student_id": "VU22CSEN0400378",
+    "course_id": "C023",
+    "faculty_id": "F014",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R191",
+    "student_id": "VU23CSEN0200070",
+    "course_id": "C006",
+    "faculty_id": "F006",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R192",
+    "student_id": "VU23CSEN0500477",
+    "course_id": "C012",
+    "faculty_id": "F001",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R193",
+    "student_id": "VU24CSEN0200141",
+    "course_id": "C004",
+    "faculty_id": "F006",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R194",
+    "student_id": "VU23CSEN0100037",
+    "course_id": "C005",
+    "faculty_id": "F003",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R195",
+    "student_id": "VU22CSEN0400412",
+    "course_id": "C006",
+    "faculty_id": "F006",
+    "semester": "Sem 7"
+  },
+  {
+    "registration_id": "R196",
+    "student_id": "VU23CSEN0500314",
+    "course_id": "C004",
+    "faculty_id": "F006",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R197",
+    "student_id": "VU23CSEN0100427",
+    "course_id": "C001",
+    "faculty_id": "F001",
+    "semester": "Sem 5"
+  },
+  {
+    "registration_id": "R198",
+    "student_id": "VU24CSEN0100302",
+    "course_id": "C004",
+    "faculty_id": "F006",
+    "semester": "Sem 4"
+  },
+  {
+    "registration_id": "R199",
+    "student_id": "VU23CSEN0400478",
+    "course_id": "C005",
+    "faculty_id": "F003",
+    "semester": "Sem 6"
+  },
+  {
+    "registration_id": "R200",
+    "student_id": "VU22CSEN0200247",
+    "course_id": "C006",
+    "faculty_id": "F006",
+    "semester": "Sem 7"
+  }
+]
