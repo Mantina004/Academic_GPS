@@ -1,0 +1,2778 @@
+[
+    {
+        "course_id": "CSEN1001",
+        "name": "Engineering Mathematics I",
+        "credits": 4,
+        "description": "This course introduces fundamental mathematical concepts essential for engineering applications. It focuses on calculus, limits, differentiation, and integration techniques, helping students develop analytical and problem-solving abilities required for advanced technical subjects.",
+        "syllabus": [
+            "UNIT 1: Limits and Continuity - Understanding limits, continuity, and applications in real-world scenarios.",
+            "UNIT 2: Differentiation - Techniques of differentiation and applications such as maxima and minima.",
+            "UNIT 3: Integration - Indefinite and definite integrals and their applications in engineering problems.",
+            "UNIT 4: Series Expansion - Taylor and Maclaurin series for approximations.",
+            "UNIT 5: Multivariable Calculus - Partial derivatives and multiple integrals."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D001",
+        "skills": [
+            "Calculus",
+            "Problem Solving",
+            "Analytical Thinking",
+            "Mathematical Modeling",
+            "Algebra",
+            "Differentiation",
+            "Integration"
+        ],
+        "career_paths": [
+            "Core Engineering"
+        ],
+        "prerequisites": []
+    },
+    {
+        "course_id": "CSEN1002",
+        "name": "Programming Fundamentals using Python",
+        "credits": 3,
+        "description": "This course introduces programming concepts using Python. Students learn syntax, control structures, functions, and data structures, enabling them to build simple applications and develop computational thinking.",
+        "syllabus": [
+            "UNIT 1: Introduction to Python - Syntax, variables, and data types.",
+            "UNIT 2: Control Structures - Conditional statements and loops.",
+            "UNIT 3: Functions - Defining and using functions effectively.",
+            "UNIT 4: Data Structures - Lists, tuples, sets, and dictionaries.",
+            "UNIT 5: File Handling - Reading and writing files."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D003",
+        "skills": [
+            "Python",
+            "Problem Solving",
+            "Data Structures",
+            "Debugging",
+            "Algorithm Design",
+            "Logical Thinking"
+        ],
+        "career_paths": [
+            "Software Developer"
+        ],
+        "prerequisites": []
+    },
+    {
+        "course_id": "CSEN1003",
+        "name": "Digital Logic Design",
+        "credits": 3,
+        "description": "This course covers the fundamentals of digital electronics and logic design. Students learn about logic gates, Boolean algebra, and combinational and sequential circuits used in computing systems.",
+        "syllabus": [
+            "UNIT 1: Number Systems - Binary, octal, hexadecimal systems.",
+            "UNIT 2: Boolean Algebra - Laws and simplification techniques.",
+            "UNIT 3: Logic Gates - Basic and universal gates.",
+            "UNIT 4: Combinational Circuits - Adders, multiplexers, encoders.",
+            "UNIT 5: Sequential Circuits - Flip-flops, counters, registers."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D006",
+        "skills": [
+            "Digital Logic",
+            "Boolean Algebra",
+            "Circuit Design",
+            "Problem Solving",
+            "Analytical Thinking"
+        ],
+        "career_paths": [
+            "Embedded Systems Engineer"
+        ],
+        "prerequisites": []
+    },
+    {
+        "course_id": "CSEN1004",
+        "name": "Data Structures",
+        "credits": 4,
+        "description": "This course introduces core data structures and their applications in efficient algorithm design. Students learn how to store, organize, and process data effectively.",
+        "syllabus": [
+            "UNIT 1: Arrays and Linked Lists - Implementation and applications.",
+            "UNIT 2: Stacks and Queues - Operations and real-world usage.",
+            "UNIT 3: Trees - Binary trees and traversal techniques.",
+            "UNIT 4: Graphs - Representation and traversal algorithms.",
+            "UNIT 5: Hashing - Hash tables and collision handling."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D002",
+        "skills": [
+            "Data Structures",
+            "Algorithms",
+            "Problem Solving",
+            "Python",
+            "C++",
+            "Debugging"
+        ],
+        "career_paths": [
+            "Software Developer"
+        ],
+        "prerequisites": [
+            "CSEN1002"
+        ]
+    },
+    {
+        "course_id": "CSEN1005",
+        "name": "Object Oriented Programming",
+        "credits": 3,
+        "description": "This course focuses on object-oriented programming concepts using languages like Java or C++. It covers abstraction, encapsulation, inheritance, and polymorphism for building scalable software.",
+        "syllabus": [
+            "UNIT 1: OOP Concepts - Classes, objects, methods.",
+            "UNIT 2: Inheritance - Types and applications.",
+            "UNIT 3: Polymorphism - Method overloading and overriding.",
+            "UNIT 4: Encapsulation - Data hiding techniques.",
+            "UNIT 5: Exception Handling - Error handling mechanisms."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D003",
+        "skills": [
+            "Java",
+            "OOP",
+            "Problem Solving",
+            "Debugging",
+            "Software Design",
+            "Data Structures"
+        ],
+        "career_paths": [
+            "Software Developer"
+        ],
+        "prerequisites": [
+            "CSEN1002"
+        ]
+    },
+    {
+        "course_id": "CSEN1006",
+        "name": "Database Management Systems",
+        "credits": 4,
+        "description": "This course covers database concepts including relational models, normalization, and SQL. Students learn to design and manage databases efficiently.",
+        "syllabus": [
+            "UNIT 1: Database Concepts - ER modeling and relational model.",
+            "UNIT 2: SQL - DDL, DML, queries and joins.",
+            "UNIT 3: Normalization - Functional dependencies and normalization forms.",
+            "UNIT 4: Transactions - ACID properties and concurrency.",
+            "UNIT 5: Indexing - Query optimization techniques."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D002",
+        "skills": [
+            "SQL",
+            "Database Design",
+            "Data Modeling",
+            "Problem Solving",
+            "Query Optimization"
+        ],
+        "career_paths": [
+            "Database Administrator"
+        ],
+        "prerequisites": [
+            "CSEN1004"
+        ]
+    },
+    {
+        "course_id": "CSEN1007",
+        "name": "Operating Systems",
+        "credits": 4,
+        "description": "This course introduces operating system concepts including process management, memory management, and file systems.",
+        "syllabus": [
+            "UNIT 1: OS Basics - Functions and types of operating systems.",
+            "UNIT 2: Processes - Scheduling and synchronization.",
+            "UNIT 3: Memory Management - Paging and segmentation.",
+            "UNIT 4: File Systems - File organization and access methods.",
+            "UNIT 5: Deadlocks - Prevention and avoidance."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D002",
+        "skills": [
+            "Operating Systems",
+            "Process Management",
+            "Problem Solving",
+            "C Programming",
+            "Debugging"
+        ],
+        "career_paths": [
+            "System Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1004"
+        ]
+    },
+    {
+        "course_id": "CSEN1008",
+        "name": "Computer Networks",
+        "credits": 3,
+        "description": "This course explains networking fundamentals, protocols, and communication models used in modern networks.",
+        "syllabus": [
+            "UNIT 1: Network Basics - OSI and TCP/IP models.",
+            "UNIT 2: Data Link Layer - Error detection and correction.",
+            "UNIT 3: Network Layer - Routing algorithms.",
+            "UNIT 4: Transport Layer - TCP and UDP protocols.",
+            "UNIT 5: Application Layer - HTTP, FTP, DNS."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D005",
+        "skills": [
+            "Networking",
+            "TCP/IP",
+            "Problem Solving",
+            "Network Security",
+            "Debugging"
+        ],
+        "career_paths": [
+            "Network Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1007"
+        ]
+    },
+    {
+        "course_id": "CSEN1009",
+        "name": "Machine Learning",
+        "credits": 4,
+        "description": "This course introduces machine learning concepts, algorithms, and applications in real-world problems.",
+        "syllabus": [
+            "UNIT 1: Introduction - Supervised and unsupervised learning.",
+            "UNIT 2: Regression - Linear and logistic regression.",
+            "UNIT 3: Classification - Decision trees and SVM.",
+            "UNIT 4: Clustering - K-means and hierarchical clustering.",
+            "UNIT 5: Model Evaluation - Metrics and validation."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D004",
+        "skills": [
+            "Machine Learning",
+            "Python",
+            "Statistics",
+            "Data Analysis",
+            "Problem Solving",
+            "Pandas"
+        ],
+        "career_paths": [
+            "Machine Learning Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1016",
+            "CSEN1002"
+        ]
+    },
+    {
+        "course_id": "CSEN1010",
+        "name": "Artificial Intelligence",
+        "credits": 3,
+        "description": "This course explores AI concepts including search algorithms, knowledge representation, and intelligent agents.",
+        "syllabus": [
+            "UNIT 1: AI Basics - Introduction and applications.",
+            "UNIT 2: Search Algorithms - BFS, DFS, A*.",
+            "UNIT 3: Knowledge Representation - Logic and inference.",
+            "UNIT 4: Machine Learning Basics - Overview.",
+            "UNIT 5: Applications - AI in real-world systems."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D004",
+        "skills": [
+            "Artificial Intelligence",
+            "Python",
+            "Problem Solving",
+            "Algorithms",
+            "Logic"
+        ],
+        "career_paths": [
+            "AI Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1004"
+        ]
+    },
+    {
+        "course_id": "CSEN1011",
+        "name": "Web Development",
+        "credits": 3,
+        "description": "This course teaches front-end and back-end web development technologies including HTML, CSS, JavaScript, and basic backend integration.",
+        "syllabus": [
+            "UNIT 1: HTML and CSS - Building static web pages.",
+            "UNIT 2: JavaScript - DOM manipulation and events.",
+            "UNIT 3: Frontend Frameworks - Basics of React.",
+            "UNIT 4: Backend Basics - Node.js and APIs.",
+            "UNIT 5: Deployment - Hosting web applications."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D007",
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React",
+            "Node.js",
+            "Debugging"
+        ],
+        "career_paths": [
+            "Web Developer"
+        ],
+        "prerequisites": [
+            "CSEN1002"
+        ]
+    },
+    {
+        "course_id": "CSEN1012",
+        "name": "Cloud Computing",
+        "credits": 3,
+        "description": "This course introduces cloud platforms, virtualization, and deployment models.",
+        "syllabus": [
+            "UNIT 1: Cloud Basics - Models and services.",
+            "UNIT 2: Virtualization - Hypervisors and containers.",
+            "UNIT 3: Cloud Platforms - AWS and Azure basics.",
+            "UNIT 4: Storage - Cloud storage systems.",
+            "UNIT 5: Security - Cloud security practices."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D007",
+        "skills": [
+            "Cloud Computing",
+            "AWS",
+            "Docker",
+            "Networking",
+            "Linux",
+            "Security"
+        ],
+        "career_paths": [
+            "Cloud Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1008"
+        ]
+    },
+    {
+        "course_id": "CSEN1013",
+        "name": "Cyber Security",
+        "credits": 3,
+        "description": "This course covers principles of cybersecurity, threats, and defense mechanisms.",
+        "syllabus": [
+            "UNIT 1: Security Basics - CIA triad.",
+            "UNIT 2: Cryptography - Encryption techniques.",
+            "UNIT 3: Network Security - Firewalls and IDS.",
+            "UNIT 4: Ethical Hacking - Penetration testing basics.",
+            "UNIT 5: Security Policies - Risk management."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D005",
+        "skills": [
+            "Cyber Security",
+            "Networking",
+            "Cryptography",
+            "Linux",
+            "Problem Solving"
+        ],
+        "career_paths": [
+            "Cyber Security Analyst"
+        ],
+        "prerequisites": [
+            "CSEN1008"
+        ]
+    },
+    {
+        "course_id": "CSEN1014",
+        "name": "Software Engineering",
+        "credits": 3,
+        "description": "This course focuses on software development lifecycle, methodologies, and project management.",
+        "syllabus": [
+            "UNIT 1: SDLC - Phases and models.",
+            "UNIT 2: Agile - Scrum and Kanban.",
+            "UNIT 3: Design Patterns - Software architecture.",
+            "UNIT 4: Testing - Unit and integration testing.",
+            "UNIT 5: Project Management - Tools and techniques."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D003",
+        "skills": [
+            "Software Development",
+            "Agile",
+            "Testing",
+            "Git",
+            "Problem Solving"
+        ],
+        "career_paths": [
+            "Software Developer"
+        ],
+        "prerequisites": []
+    },
+    {
+        "course_id": "CSEN1015",
+        "name": "Data Science",
+        "credits": 4,
+        "description": "This course teaches data analysis, visualization, and predictive modeling using real datasets.",
+        "syllabus": [
+            "UNIT 1: Data Analysis - Pandas and NumPy.",
+            "UNIT 2: Visualization - Matplotlib and Seaborn.",
+            "UNIT 3: Statistics - Descriptive and inferential.",
+            "UNIT 4: Machine Learning - Basics.",
+            "UNIT 5: Projects - Real-world datasets."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D004",
+        "skills": [
+            "Python",
+            "Pandas",
+            "Data Analysis",
+            "Machine Learning",
+            "Statistics"
+        ],
+        "career_paths": [
+            "Data Scientist"
+        ],
+        "prerequisites": [
+            "CSEN1002"
+        ]
+    },
+    {
+        "course_id": "CSEN1016",
+        "name": "Linear Algebra",
+        "credits": 3,
+        "description": "This course introduces vector spaces, matrices, and linear transformations used in engineering.",
+        "syllabus": [
+            "UNIT 1: Matrices - Operations and properties.",
+            "UNIT 2: Determinants - Calculation and applications.",
+            "UNIT 3: Vector Spaces - Basis and dimension.",
+            "UNIT 4: Eigenvalues - Computation and applications.",
+            "UNIT 5: Linear Transformations - Concepts."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D001",
+        "skills": [
+            "Linear Algebra",
+            "Matrices",
+            "Problem Solving",
+            "Mathematical Modeling"
+        ],
+        "career_paths": [
+            "Core Engineering"
+        ],
+        "prerequisites": []
+    },
+    {
+        "course_id": "CSEN1017",
+        "name": "Probability and Statistics",
+        "credits": 3,
+        "description": "This course introduces probability theory and statistical methods for data analysis.",
+        "syllabus": [
+            "UNIT 1: Probability - Basic concepts.",
+            "UNIT 2: Distributions - Normal and binomial.",
+            "UNIT 3: Sampling - Techniques and methods.",
+            "UNIT 4: Hypothesis Testing - Concepts.",
+            "UNIT 5: Regression - Basics."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D001",
+        "skills": [
+            "Statistics",
+            "Probability",
+            "Data Analysis",
+            "Python",
+            "Problem Solving"
+        ],
+        "career_paths": [
+            "Data Analyst"
+        ],
+        "prerequisites": [
+            "CSEN1001"
+        ]
+    },
+    {
+        "course_id": "CSEN1018",
+        "name": "IoT Systems",
+        "credits": 3,
+        "description": "This course focuses on IoT architecture, sensors, and real-time applications.",
+        "syllabus": [
+            "UNIT 1: IoT Basics - Architecture and components.",
+            "UNIT 2: Sensors - Types and applications.",
+            "UNIT 3: Communication - Protocols.",
+            "UNIT 4: Data Processing - Edge computing.",
+            "UNIT 5: Applications - Smart systems."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D007",
+        "skills": [
+            "IoT",
+            "Sensors",
+            "Networking",
+            "Python",
+            "Embedded Systems"
+        ],
+        "career_paths": [
+            "IoT Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1008"
+        ]
+    },
+    {
+        "course_id": "CSEN1019",
+        "name": "Compiler Design",
+        "credits": 4,
+        "description": "This course covers the design of compilers including lexical analysis and parsing.",
+        "syllabus": [
+            "UNIT 1: Lexical Analysis - Tokenization.",
+            "UNIT 2: Syntax Analysis - Parsing techniques.",
+            "UNIT 3: Semantic Analysis - Type checking.",
+            "UNIT 4: Code Generation - Intermediate code.",
+            "UNIT 5: Optimization - Techniques."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D002",
+        "skills": [
+            "Compiler Design",
+            "Data Structures",
+            "Algorithms",
+            "C Programming",
+            "Debugging"
+        ],
+        "career_paths": [
+            "System Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1004"
+        ]
+    },
+    {
+        "course_id": "CSEN1020",
+        "name": "Human Computer Interaction",
+        "credits": 2,
+        "description": "This course focuses on designing user-friendly interfaces and improving user experience.",
+        "syllabus": [
+            "UNIT 1: HCI Basics - Principles.",
+            "UNIT 2: UI Design - Layout and usability.",
+            "UNIT 3: UX Design - User behavior.",
+            "UNIT 4: Prototyping - Tools.",
+            "UNIT 5: Evaluation - Testing methods."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D008",
+        "skills": [
+            "UI Design",
+            "UX Design",
+            "Prototyping",
+            "Problem Solving",
+            "Creativity"
+        ],
+        "career_paths": [
+            "UI/UX Designer"
+        ],
+        "prerequisites": []
+    },
+    {
+        "course_id": "CSEN1021",
+        "name": "Deep Learning",
+        "credits": 4,
+        "description": "This course provides an in-depth understanding of deep learning techniques and neural networks. Students explore architectures like CNNs and RNNs, optimization strategies, and real-world applications such as image and speech recognition.",
+        "syllabus": [
+            "UNIT 1: Neural Networks - Perceptron, activation functions, backpropagation.",
+            "UNIT 2: CNN - Convolutional layers and image processing.",
+            "UNIT 3: RNN - Sequence modeling and LSTM networks.",
+            "UNIT 4: Optimization - Gradient descent and regularization.",
+            "UNIT 5: Applications - Computer vision and NLP use cases."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D004",
+        "skills": [
+            "Deep Learning",
+            "Python",
+            "Machine Learning",
+            "TensorFlow",
+            "Neural Networks",
+            "Data Analysis"
+        ],
+        "career_paths": [
+            "Machine Learning Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1016",
+            "CSEN1009"
+        ]
+    },
+    {
+        "course_id": "CSEN1022",
+        "name": "Natural Language Processing",
+        "credits": 3,
+        "description": "This course focuses on processing and analyzing text data using NLP techniques. Students learn tokenization, embeddings, and language models for real-world applications like chatbots and sentiment analysis.",
+        "syllabus": [
+            "UNIT 1: Text Processing - Tokenization and preprocessing.",
+            "UNIT 2: Language Models - N-grams and embeddings.",
+            "UNIT 3: NLP Algorithms - Classification and tagging.",
+            "UNIT 4: Deep NLP - Transformers and BERT.",
+            "UNIT 5: Applications - Chatbots and sentiment analysis."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D004",
+        "skills": [
+            "NLP",
+            "Python",
+            "Machine Learning",
+            "Deep Learning",
+            "Data Analysis",
+            "Transformers"
+        ],
+        "career_paths": [
+            "AI Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1009"
+        ]
+    },
+    {
+        "course_id": "CSEN1023",
+        "name": "Big Data Analytics",
+        "credits": 3,
+        "description": "This course introduces tools and frameworks for processing large-scale data. Students learn Hadoop, Spark, and distributed computing techniques for data analysis.",
+        "syllabus": [
+            "UNIT 1: Big Data Basics - Characteristics and challenges.",
+            "UNIT 2: Hadoop - HDFS and MapReduce.",
+            "UNIT 3: Spark - RDD and DataFrames.",
+            "UNIT 4: Data Processing - ETL pipelines.",
+            "UNIT 5: Applications - Real-time analytics."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D004",
+        "skills": [
+            "Big Data",
+            "Hadoop",
+            "Spark",
+            "Python",
+            "Data Analysis",
+            "SQL"
+        ],
+        "career_paths": [
+            "Data Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1006"
+        ]
+    },
+    {
+        "course_id": "CSEN1024",
+        "name": "DevOps Engineering",
+        "credits": 3,
+        "description": "This course covers DevOps practices including CI/CD pipelines, containerization, and automation for modern software development.",
+        "syllabus": [
+            "UNIT 1: DevOps Basics - Principles and lifecycle.",
+            "UNIT 2: CI/CD - Jenkins pipelines.",
+            "UNIT 3: Containers - Docker and Kubernetes.",
+            "UNIT 4: Automation - Infrastructure as code.",
+            "UNIT 5: Monitoring - Logging and alerts."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D007",
+        "skills": [
+            "DevOps",
+            "Docker",
+            "Kubernetes",
+            "Linux",
+            "Git",
+            "CI/CD"
+        ],
+        "career_paths": [
+            "DevOps Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1007"
+        ]
+    },
+    {
+        "course_id": "CSEN1025",
+        "name": "Mobile App Development",
+        "credits": 3,
+        "description": "This course introduces mobile application development using Android and Flutter. Students learn UI design, backend integration, and deployment.",
+        "syllabus": [
+            "UNIT 1: Mobile Basics - Architecture and tools.",
+            "UNIT 2: UI Development - Layouts and components.",
+            "UNIT 3: Backend Integration - APIs and databases.",
+            "UNIT 4: Flutter - Cross-platform development.",
+            "UNIT 5: Deployment - Publishing apps."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D003",
+        "skills": [
+            "Java",
+            "Flutter",
+            "Android",
+            "API Development",
+            "UI Design",
+            "Debugging"
+        ],
+        "career_paths": [
+            "Mobile App Developer"
+        ],
+        "prerequisites": [
+            "CSEN1002"
+        ]
+    },
+    {
+        "course_id": "CSEN1026",
+        "name": "Blockchain Technology",
+        "credits": 3,
+        "description": "This course explores blockchain concepts including distributed ledgers, smart contracts, and cryptocurrencies.",
+        "syllabus": [
+            "UNIT 1: Blockchain Basics - Structure and working.",
+            "UNIT 2: Cryptography - Hashing and encryption.",
+            "UNIT 3: Smart Contracts - Ethereum basics.",
+            "UNIT 4: Consensus - Proof of Work and Stake.",
+            "UNIT 5: Applications - Finance and supply chain."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D007",
+        "skills": [
+            "Blockchain",
+            "Cryptography",
+            "Solidity",
+            "Distributed Systems",
+            "Python"
+        ],
+        "career_paths": [
+            "Blockchain Developer"
+        ],
+        "prerequisites": [
+            "CSEN1008"
+        ]
+    },
+    {
+        "course_id": "CSEN1027",
+        "name": "Computer Vision",
+        "credits": 3,
+        "description": "This course teaches techniques for processing and analyzing visual data using image processing and deep learning methods.",
+        "syllabus": [
+            "UNIT 1: Image Processing - Basics and filters.",
+            "UNIT 2: Feature Extraction - Edges and corners.",
+            "UNIT 3: Object Detection - Algorithms.",
+            "UNIT 4: Deep Learning - CNN for vision.",
+            "UNIT 5: Applications - Autonomous systems."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D004",
+        "skills": [
+            "Computer Vision",
+            "Python",
+            "Deep Learning",
+            "OpenCV",
+            "Machine Learning"
+        ],
+        "career_paths": [
+            "Computer Vision Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1009"
+        ]
+    },
+    {
+        "course_id": "CSEN1028",
+        "name": "Reinforcement Learning",
+        "credits": 3,
+        "description": "This course introduces reinforcement learning techniques where agents learn through interaction with environments.",
+        "syllabus": [
+            "UNIT 1: RL Basics - Agents and environments.",
+            "UNIT 2: Markov Decision Processes - Concepts.",
+            "UNIT 3: Q-Learning - Algorithms.",
+            "UNIT 4: Deep RL - Neural networks.",
+            "UNIT 5: Applications - Robotics and gaming."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D004",
+        "skills": [
+            "Reinforcement Learning",
+            "Python",
+            "Machine Learning",
+            "Deep Learning",
+            "Algorithms"
+        ],
+        "career_paths": [
+            "AI Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1009"
+        ]
+    },
+    {
+        "course_id": "CSEN1029",
+        "name": "Distributed Systems",
+        "credits": 4,
+        "description": "This course covers principles of distributed computing, fault tolerance, and scalability in modern systems.",
+        "syllabus": [
+            "UNIT 1: Distributed Basics - Concepts and models.",
+            "UNIT 2: Communication - RPC and messaging.",
+            "UNIT 3: Consistency - CAP theorem.",
+            "UNIT 4: Fault Tolerance - Replication.",
+            "UNIT 5: Applications - Cloud systems."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D002",
+        "skills": [
+            "Distributed Systems",
+            "Networking",
+            "Linux",
+            "Problem Solving",
+            "Cloud Computing"
+        ],
+        "career_paths": [
+            "System Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1007"
+        ]
+    },
+    {
+        "course_id": "CSEN1030",
+        "name": "Parallel Computing",
+        "credits": 3,
+        "description": "This course focuses on parallel processing techniques for improving computational performance.",
+        "syllabus": [
+            "UNIT 1: Parallel Basics - Concepts.",
+            "UNIT 2: Architectures - Multicore systems.",
+            "UNIT 3: Programming - OpenMP and MPI.",
+            "UNIT 4: Performance - Speedup and efficiency.",
+            "UNIT 5: Applications - Scientific computing."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D006",
+        "skills": [
+            "Parallel Computing",
+            "C Programming",
+            "Algorithms",
+            "Problem Solving",
+            "Linux"
+        ],
+        "career_paths": [
+            "System Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1004"
+        ]
+    },
+    {
+        "course_id": "CSEN1031",
+        "name": "Information Retrieval",
+        "credits": 3,
+        "description": "This course covers techniques for retrieving relevant information from large datasets and search engines.",
+        "syllabus": [
+            "UNIT 1: IR Basics - Models and indexing.",
+            "UNIT 2: Search Algorithms - Ranking methods.",
+            "UNIT 3: Text Processing - NLP basics.",
+            "UNIT 4: Evaluation - Precision and recall.",
+            "UNIT 5: Applications - Search engines."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D004",
+        "skills": [
+            "Information Retrieval",
+            "NLP",
+            "Python",
+            "Data Analysis",
+            "Machine Learning"
+        ],
+        "career_paths": [
+            "Data Scientist"
+        ],
+        "prerequisites": [
+            "CSEN1004"
+        ]
+    },
+    {
+        "course_id": "CSEN1032",
+        "name": "Game Development",
+        "credits": 3,
+        "description": "This course introduces game design and development using game engines and programming concepts.",
+        "syllabus": [
+            "UNIT 1: Game Basics - Design principles.",
+            "UNIT 2: Game Engines - Unity basics.",
+            "UNIT 3: Physics - Game mechanics.",
+            "UNIT 4: Graphics - Rendering.",
+            "UNIT 5: Deployment - Publishing games."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D003",
+        "skills": [
+            "C#",
+            "Unity",
+            "Game Development",
+            "Problem Solving",
+            "Debugging"
+        ],
+        "career_paths": [
+            "Game Developer"
+        ],
+        "prerequisites": [
+            "CSEN1002"
+        ]
+    },
+    {
+        "course_id": "CSEN1033",
+        "name": "Augmented Reality and Virtual Reality",
+        "credits": 3,
+        "description": "This course explores AR and VR technologies for immersive applications.",
+        "syllabus": [
+            "UNIT 1: AR/VR Basics - Concepts.",
+            "UNIT 2: Devices - Sensors and hardware.",
+            "UNIT 3: Development - Unity and tools.",
+            "UNIT 4: Interaction - User interfaces.",
+            "UNIT 5: Applications - Gaming and training."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D007",
+        "skills": [
+            "AR/VR",
+            "Unity",
+            "3D Modeling",
+            "C#",
+            "Problem Solving"
+        ],
+        "career_paths": [
+            "AR/VR Developer"
+        ],
+        "prerequisites": [
+            "CSEN1002"
+        ]
+    },
+    {
+        "course_id": "CSEN1034",
+        "name": "Quantum Computing",
+        "credits": 3,
+        "description": "This course introduces quantum computing concepts including qubits, gates, and algorithms.",
+        "syllabus": [
+            "UNIT 1: Quantum Basics - Qubits and states.",
+            "UNIT 2: Gates - Quantum operations.",
+            "UNIT 3: Algorithms - Grover and Shor.",
+            "UNIT 4: Implementation - Simulators.",
+            "UNIT 5: Applications - Cryptography."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D009",
+        "skills": [
+            "Quantum Computing",
+            "Linear Algebra",
+            "Problem Solving",
+            "Python"
+        ],
+        "career_paths": [
+            "Research Scientist"
+        ],
+        "prerequisites": [
+            "CSEN1016"
+        ]
+    },
+    {
+        "course_id": "CSEN1035",
+        "name": "Edge Computing",
+        "credits": 3,
+        "description": "This course focuses on processing data at the edge of the network to reduce latency and improve efficiency.",
+        "syllabus": [
+            "UNIT 1: Edge Basics - Concepts.",
+            "UNIT 2: Architecture - Edge devices.",
+            "UNIT 3: Data Processing - Real-time analytics.",
+            "UNIT 4: Security - Edge security.",
+            "UNIT 5: Applications - IoT systems."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D007",
+        "skills": [
+            "Edge Computing",
+            "IoT",
+            "Python",
+            "Networking",
+            "Cloud Computing"
+        ],
+        "career_paths": [
+            "IoT Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1012"
+        ]
+    },
+    {
+        "course_id": "CSEN1036",
+        "name": "Robotics",
+        "credits": 3,
+        "description": "This course introduces robotics concepts including kinematics, sensors, and control systems.",
+        "syllabus": [
+            "UNIT 1: Robotics Basics - Components.",
+            "UNIT 2: Kinematics - Motion.",
+            "UNIT 3: Sensors - Types.",
+            "UNIT 4: Control Systems - PID.",
+            "UNIT 5: Applications - Automation."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D006",
+        "skills": [
+            "Robotics",
+            "Embedded Systems",
+            "Python",
+            "Control Systems",
+            "Sensors"
+        ],
+        "career_paths": [
+            "Robotics Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1003"
+        ]
+    },
+    {
+        "course_id": "CSEN1037",
+        "name": "Embedded Systems",
+        "credits": 3,
+        "description": "This course focuses on designing and programming embedded systems using microcontrollers.",
+        "syllabus": [
+            "UNIT 1: Embedded Basics - Architecture.",
+            "UNIT 2: Microcontrollers - Programming.",
+            "UNIT 3: Interfacing - Sensors and devices.",
+            "UNIT 4: Real-time Systems - Concepts.",
+            "UNIT 5: Applications - IoT devices."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D006",
+        "skills": [
+            "Embedded Systems",
+            "C Programming",
+            "IoT",
+            "Microcontrollers",
+            "Debugging"
+        ],
+        "career_paths": [
+            "Embedded Systems Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1003"
+        ]
+    },
+    {
+        "course_id": "CSEN1038",
+        "name": "Ethical Hacking",
+        "credits": 3,
+        "description": "This course introduces penetration testing techniques and ethical hacking methodologies.",
+        "syllabus": [
+            "UNIT 1: Hacking Basics - Concepts.",
+            "UNIT 2: Network Attacks - Techniques.",
+            "UNIT 3: Web Security - Vulnerabilities.",
+            "UNIT 4: Tools - Kali Linux.",
+            "UNIT 5: Defense - Countermeasures."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D005",
+        "skills": [
+            "Cyber Security",
+            "Networking",
+            "Linux",
+            "Penetration Testing",
+            "Cryptography"
+        ],
+        "career_paths": [
+            "Cyber Security Analyst"
+        ],
+        "prerequisites": [
+            "CSEN1013"
+        ]
+    },
+    {
+        "course_id": "CSEN1039",
+        "name": "Digital Signal Processing",
+        "credits": 4,
+        "description": "This course introduces signal processing techniques for analyzing digital signals.",
+        "syllabus": [
+            "UNIT 1: Signals - Types.",
+            "UNIT 2: Transforms - Fourier transform.",
+            "UNIT 3: Filters - Design.",
+            "UNIT 4: Sampling - Concepts.",
+            "UNIT 5: Applications - Audio and image."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D009",
+        "skills": [
+            "Signal Processing",
+            "Mathematics",
+            "Python",
+            "Problem Solving"
+        ],
+        "career_paths": [
+            "Core Engineering"
+        ],
+        "prerequisites": [
+            "CSEN1001"
+        ]
+    },
+    {
+        "course_id": "CSEN1040",
+        "name": "Technical Communication",
+        "credits": 2,
+        "description": "This course develops communication skills required for professional and technical environments.",
+        "syllabus": [
+            "UNIT 1: Communication Basics - Verbal and written.",
+            "UNIT 2: Reports - Technical writing.",
+            "UNIT 3: Presentations - Public speaking.",
+            "UNIT 4: Interviews - Preparation.",
+            "UNIT 5: Workplace Skills - Team communication."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D008",
+        "skills": [
+            "Communication",
+            "Presentation",
+            "Writing",
+            "Teamwork"
+        ],
+        "career_paths": [
+            "Core Engineering"
+        ],
+        "prerequisites": []
+    },
+    {
+        "course_id": "CSEN1041",
+        "name": "MLOps",
+        "credits": 3,
+        "description": "This course focuses on deploying, monitoring, and maintaining machine learning models in production environments. It bridges the gap between data science and software engineering using automation and DevOps practices.",
+        "syllabus": [
+            "UNIT 1: MLOps Basics - Lifecycle of ML systems.",
+            "UNIT 2: Model Deployment - APIs and containers.",
+            "UNIT 3: CI/CD for ML - Pipelines and automation.",
+            "UNIT 4: Monitoring - Model drift and logging.",
+            "UNIT 5: Tools - MLflow and Kubeflow."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D004",
+        "skills": [
+            "Machine Learning",
+            "Python",
+            "Docker",
+            "Kubernetes",
+            "CI/CD",
+            "Data Analysis"
+        ],
+        "career_paths": [
+            "Machine Learning Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1024",
+            "CSEN1009"
+        ]
+    },
+    {
+        "course_id": "CSEN1042",
+        "name": "Data Engineering",
+        "credits": 3,
+        "description": "This course focuses on building data pipelines and managing large-scale data systems. Students learn ETL processes, data warehousing, and distributed data processing.",
+        "syllabus": [
+            "UNIT 1: Data Pipelines - ETL concepts.",
+            "UNIT 2: Data Warehousing - Star and snowflake schemas.",
+            "UNIT 3: Big Data Tools - Hadoop and Spark.",
+            "UNIT 4: Streaming - Kafka basics.",
+            "UNIT 5: Data Governance - Quality and security."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D004",
+        "skills": [
+            "Data Engineering",
+            "Python",
+            "SQL",
+            "Spark",
+            "Hadoop",
+            "Data Analysis"
+        ],
+        "career_paths": [
+            "Data Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1006"
+        ]
+    },
+    {
+        "course_id": "CSEN1043",
+        "name": "Bioinformatics",
+        "credits": 3,
+        "description": "This course introduces computational techniques applied to biological data, including DNA sequencing and protein analysis.",
+        "syllabus": [
+            "UNIT 1: Biology Basics - DNA and proteins.",
+            "UNIT 2: Sequence Alignment - Algorithms.",
+            "UNIT 3: Genomics - Data analysis.",
+            "UNIT 4: Tools - Bioinformatics software.",
+            "UNIT 5: Applications - Healthcare."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D009",
+        "skills": [
+            "Python",
+            "Data Analysis",
+            "Algorithms",
+            "Statistics",
+            "Machine Learning"
+        ],
+        "career_paths": [
+            "Research Scientist"
+        ],
+        "prerequisites": [
+            "CSEN1017"
+        ]
+    },
+    {
+        "course_id": "CSEN1044",
+        "name": "FinTech Systems",
+        "credits": 3,
+        "description": "This course explores financial technologies including digital payments, blockchain, and algorithmic trading systems.",
+        "syllabus": [
+            "UNIT 1: FinTech Basics - Financial systems.",
+            "UNIT 2: Payments - Digital wallets and UPI.",
+            "UNIT 3: Blockchain - Financial applications.",
+            "UNIT 4: Trading - Algorithms.",
+            "UNIT 5: Security - Fraud detection."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D007",
+        "skills": [
+            "Blockchain",
+            "Python",
+            "Data Analysis",
+            "Security",
+            "Algorithms"
+        ],
+        "career_paths": [
+            "Software Developer"
+        ],
+        "prerequisites": [
+            "CSEN1006"
+        ]
+    },
+    {
+        "course_id": "CSEN1045",
+        "name": "Recommendation Systems",
+        "credits": 3,
+        "description": "This course focuses on building recommendation engines using collaborative and content-based filtering techniques.",
+        "syllabus": [
+            "UNIT 1: Basics - Recommendation types.",
+            "UNIT 2: Collaborative Filtering - User-based methods.",
+            "UNIT 3: Content-Based Filtering - Feature-based.",
+            "UNIT 4: Matrix Factorization - Techniques.",
+            "UNIT 5: Evaluation - Metrics."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D004",
+        "skills": [
+            "Machine Learning",
+            "Python",
+            "Data Analysis",
+            "Algorithms",
+            "Statistics"
+        ],
+        "career_paths": [
+            "Data Scientist"
+        ],
+        "prerequisites": [
+            "CSEN1009"
+        ]
+    },
+    {
+        "course_id": "CSEN1046",
+        "name": "Graph Theory",
+        "credits": 3,
+        "description": "This course introduces graph structures and algorithms used in networking, AI, and optimization problems.",
+        "syllabus": [
+            "UNIT 1: Graph Basics - Types.",
+            "UNIT 2: Traversal - BFS and DFS.",
+            "UNIT 3: Shortest Path - Dijkstra.",
+            "UNIT 4: Trees - Spanning trees.",
+            "UNIT 5: Applications - Networks."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D001",
+        "skills": [
+            "Graph Theory",
+            "Algorithms",
+            "Problem Solving",
+            "Mathematical Modeling"
+        ],
+        "career_paths": [
+            "Core Engineering"
+        ],
+        "prerequisites": []
+    },
+    {
+        "course_id": "CSEN1047",
+        "name": "Computer Graphics",
+        "credits": 3,
+        "description": "This course covers techniques for generating and rendering images in computer systems.",
+        "syllabus": [
+            "UNIT 1: Graphics Basics - Coordinate systems.",
+            "UNIT 2: Transformations - Scaling and rotation.",
+            "UNIT 3: Rendering - Lighting models.",
+            "UNIT 4: Animation - Techniques.",
+            "UNIT 5: Applications - Gaming."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D003",
+        "skills": [
+            "Computer Graphics",
+            "C++",
+            "Algorithms",
+            "Problem Solving",
+            "3D Modeling"
+        ],
+        "career_paths": [
+            "Game Developer"
+        ],
+        "prerequisites": [
+            "CSEN1004"
+        ]
+    },
+    {
+        "course_id": "CSEN1048",
+        "name": "Speech Processing",
+        "credits": 3,
+        "description": "This course introduces techniques for processing and analyzing speech signals using machine learning.",
+        "syllabus": [
+            "UNIT 1: Speech Basics - Signals.",
+            "UNIT 2: Feature Extraction - MFCC.",
+            "UNIT 3: Recognition - Models.",
+            "UNIT 4: Deep Learning - Speech models.",
+            "UNIT 5: Applications - Assistants."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D004",
+        "skills": [
+            "Speech Processing",
+            "Python",
+            "Machine Learning",
+            "Deep Learning",
+            "Signal Processing"
+        ],
+        "career_paths": [
+            "AI Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1009"
+        ]
+    },
+    {
+        "course_id": "CSEN1049",
+        "name": "Autonomous Systems",
+        "credits": 3,
+        "description": "This course focuses on systems that operate independently using AI, robotics, and sensor data.",
+        "syllabus": [
+            "UNIT 1: Basics - Autonomous agents.",
+            "UNIT 2: Sensors - Data collection.",
+            "UNIT 3: Decision Making - Algorithms.",
+            "UNIT 4: Navigation - Path planning.",
+            "UNIT 5: Applications - Self-driving cars."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D004",
+        "skills": [
+            "Machine Learning",
+            "Robotics",
+            "Python",
+            "Computer Vision",
+            "Algorithms"
+        ],
+        "career_paths": [
+            "Robotics Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1027"
+        ]
+    },
+    {
+        "course_id": "CSEN1050",
+        "name": "Software Testing",
+        "credits": 3,
+        "description": "This course introduces testing methodologies to ensure software quality and reliability.",
+        "syllabus": [
+            "UNIT 1: Testing Basics - Types.",
+            "UNIT 2: Unit Testing - Frameworks.",
+            "UNIT 3: Integration Testing - Techniques.",
+            "UNIT 4: Automation - Tools.",
+            "UNIT 5: Quality Assurance - Practices."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D003",
+        "skills": [
+            "Testing",
+            "Automation",
+            "Java",
+            "Python",
+            "Debugging"
+        ],
+        "career_paths": [
+            "QA Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1014"
+        ]
+    },
+    {
+        "course_id": "CSEN1051",
+        "name": "Human AI Interaction",
+        "credits": 2,
+        "description": "This course explores interaction between humans and AI systems, focusing on usability and ethics.",
+        "syllabus": [
+            "UNIT 1: AI Interaction - Basics.",
+            "UNIT 2: UX - Design principles.",
+            "UNIT 3: Ethics - Bias and fairness.",
+            "UNIT 4: Evaluation - Metrics.",
+            "UNIT 5: Applications - Assistants."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D008",
+        "skills": [
+            "Artificial Intelligence",
+            "UX Design",
+            "Ethics",
+            "Problem Solving"
+        ],
+        "career_paths": [
+            "UI/UX Designer"
+        ],
+        "prerequisites": [
+            "CSEN1010"
+        ]
+    },
+    {
+        "course_id": "CSEN1052",
+        "name": "Digital Forensics",
+        "credits": 3,
+        "description": "This course focuses on investigating cyber crimes using forensic techniques.",
+        "syllabus": [
+            "UNIT 1: Forensics Basics - Concepts.",
+            "UNIT 2: Data Recovery - Techniques.",
+            "UNIT 3: Network Forensics - Analysis.",
+            "UNIT 4: Tools - Forensic tools.",
+            "UNIT 5: Legal Aspects - Cyber laws."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D005",
+        "skills": [
+            "Cyber Security",
+            "Networking",
+            "Linux",
+            "Data Analysis",
+            "Forensics"
+        ],
+        "career_paths": [
+            "Cyber Security Analyst"
+        ],
+        "prerequisites": [
+            "CSEN1013"
+        ]
+    },
+    {
+        "course_id": "CSEN1053",
+        "name": "Green Computing",
+        "credits": 2,
+        "description": "This course introduces energy-efficient computing techniques and sustainable IT practices.",
+        "syllabus": [
+            "UNIT 1: Basics - Sustainability.",
+            "UNIT 2: Energy Efficiency - Hardware.",
+            "UNIT 3: Software Optimization - Techniques.",
+            "UNIT 4: Cloud Efficiency - Green data centers.",
+            "UNIT 5: Policies - Environmental impact."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D008",
+        "skills": [
+            "Cloud Computing",
+            "Optimization",
+            "Problem Solving",
+            "Sustainability"
+        ],
+        "career_paths": [
+            "Core Engineering"
+        ],
+        "prerequisites": []
+    },
+    {
+        "course_id": "CSEN1054",
+        "name": "Social Network Analysis",
+        "credits": 3,
+        "description": "This course analyzes social networks using graph theory and data analysis techniques.",
+        "syllabus": [
+            "UNIT 1: Networks - Basics.",
+            "UNIT 2: Graph Models - Representation.",
+            "UNIT 3: Metrics - Centrality.",
+            "UNIT 4: Community Detection - Algorithms.",
+            "UNIT 5: Applications - Social media."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D004",
+        "skills": [
+            "Graph Theory",
+            "Python",
+            "Data Analysis",
+            "Machine Learning",
+            "Statistics"
+        ],
+        "career_paths": [
+            "Data Scientist"
+        ],
+        "prerequisites": [
+            "CSEN1046"
+        ]
+    },
+    {
+        "course_id": "CSEN1055",
+        "name": "Cloud Security",
+        "credits": 3,
+        "description": "This course focuses on securing cloud infrastructure and applications.",
+        "syllabus": [
+            "UNIT 1: Cloud Threats - Risks.",
+            "UNIT 2: Identity Management - IAM.",
+            "UNIT 3: Data Protection - Encryption.",
+            "UNIT 4: Network Security - Firewalls.",
+            "UNIT 5: Compliance - Standards."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D005",
+        "skills": [
+            "Cloud Computing",
+            "Cyber Security",
+            "Networking",
+            "Linux",
+            "Cryptography"
+        ],
+        "career_paths": [
+            "Cyber Security Analyst"
+        ],
+        "prerequisites": [
+            "CSEN1012"
+        ]
+    },
+    {
+        "course_id": "CSEN1056",
+        "name": "API Development",
+        "credits": 3,
+        "description": "This course focuses on designing and building RESTful APIs for web and mobile applications.",
+        "syllabus": [
+            "UNIT 1: API Basics - REST principles.",
+            "UNIT 2: Backend - Node.js and Express.",
+            "UNIT 3: Database - Integration.",
+            "UNIT 4: Security - Authentication.",
+            "UNIT 5: Deployment - Hosting APIs."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D003",
+        "skills": [
+            "API Development",
+            "Node.js",
+            "JavaScript",
+            "SQL",
+            "Debugging"
+        ],
+        "career_paths": [
+            "Backend Developer"
+        ],
+        "prerequisites": [
+            "CSEN1011"
+        ]
+    },
+    {
+        "course_id": "CSEN1057",
+        "name": "Microservices Architecture",
+        "credits": 3,
+        "description": "This course introduces microservices-based system design for scalable applications.",
+        "syllabus": [
+            "UNIT 1: Microservices Basics - Concepts.",
+            "UNIT 2: Design - Service decomposition.",
+            "UNIT 3: Communication - APIs.",
+            "UNIT 4: Deployment - Containers.",
+            "UNIT 5: Monitoring - Logging."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D007",
+        "skills": [
+            "Microservices",
+            "Docker",
+            "Kubernetes",
+            "API Development",
+            "Cloud Computing"
+        ],
+        "career_paths": [
+            "Cloud Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1024"
+        ]
+    },
+    {
+        "course_id": "CSEN1058",
+        "name": "Time Series Analysis",
+        "credits": 3,
+        "description": "This course focuses on analyzing time-dependent data for forecasting and trend analysis.",
+        "syllabus": [
+            "UNIT 1: Basics - Time series data.",
+            "UNIT 2: Decomposition - Trend and seasonality.",
+            "UNIT 3: Models - ARIMA.",
+            "UNIT 4: Forecasting - Techniques.",
+            "UNIT 5: Applications - Finance."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D004",
+        "skills": [
+            "Statistics",
+            "Python",
+            "Data Analysis",
+            "Machine Learning"
+        ],
+        "career_paths": [
+            "Data Analyst"
+        ],
+        "prerequisites": [
+            "CSEN1017"
+        ]
+    },
+    {
+        "course_id": "CSEN1059",
+        "name": "Digital Image Processing",
+        "credits": 3,
+        "description": "This course introduces techniques for processing and enhancing digital images.",
+        "syllabus": [
+            "UNIT 1: Image Basics - Representation.",
+            "UNIT 2: Enhancement - Filters.",
+            "UNIT 3: Segmentation - Techniques.",
+            "UNIT 4: Compression - Methods.",
+            "UNIT 5: Applications - Medical imaging."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D009",
+        "skills": [
+            "Image Processing",
+            "Python",
+            "Machine Learning",
+            "OpenCV",
+            "Signal Processing"
+        ],
+        "career_paths": [
+            "Computer Vision Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1001"
+        ]
+    },
+    {
+        "course_id": "CSEN1060",
+        "name": "Entrepreneurship for Engineers",
+        "credits": 2,
+        "description": "This course introduces entrepreneurial skills and startup fundamentals for engineers.",
+        "syllabus": [
+            "UNIT 1: Entrepreneurship Basics - Concepts.",
+            "UNIT 2: Idea Validation - Market research.",
+            "UNIT 3: Business Models - Canvas.",
+            "UNIT 4: Funding - Investment basics.",
+            "UNIT 5: Scaling - Growth strategies."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D008",
+        "skills": [
+            "Entrepreneurship",
+            "Business Strategy",
+            "Communication",
+            "Problem Solving"
+        ],
+        "career_paths": [
+            "Core Engineering"
+        ],
+        "prerequisites": []
+    },
+    {
+        "course_id": "CSEN1061",
+        "name": "Advanced Database Systems",
+        "credits": 4,
+        "description": "This course explores advanced database concepts including NoSQL systems, distributed databases, and query optimization techniques used in large-scale applications.",
+        "syllabus": [
+            "UNIT 1: NoSQL Databases - Key-value, document, and graph databases.",
+            "UNIT 2: Distributed Databases - Architecture and consistency.",
+            "UNIT 3: Query Optimization - Indexing and execution plans.",
+            "UNIT 4: Transactions - Concurrency control.",
+            "UNIT 5: Applications - Big data systems."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D002",
+        "skills": [
+            "SQL",
+            "NoSQL",
+            "Database Design",
+            "Query Optimization",
+            "Distributed Systems",
+            "Data Modeling"
+        ],
+        "career_paths": [
+            "Database Administrator"
+        ],
+        "prerequisites": [
+            "CSEN1006"
+        ]
+    },
+    {
+        "course_id": "CSEN1062",
+        "name": "Site Reliability Engineering",
+        "credits": 3,
+        "description": "This course focuses on building reliable and scalable systems using monitoring, automation, and fault tolerance techniques.",
+        "syllabus": [
+            "UNIT 1: SRE Basics - Reliability principles.",
+            "UNIT 2: Monitoring - Metrics and logging.",
+            "UNIT 3: Incident Management - Response strategies.",
+            "UNIT 4: Automation - Infrastructure as code.",
+            "UNIT 5: Scalability - Load balancing."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D007",
+        "skills": [
+            "SRE",
+            "Linux",
+            "Cloud Computing",
+            "Monitoring",
+            "Docker",
+            "Kubernetes"
+        ],
+        "career_paths": [
+            "DevOps Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1024"
+        ]
+    },
+    {
+        "course_id": "CSEN1063",
+        "name": "Observability Engineering",
+        "credits": 3,
+        "description": "This course teaches logging, monitoring, and tracing techniques to understand system behavior in production environments.",
+        "syllabus": [
+            "UNIT 1: Observability Basics - Logs, metrics, traces.",
+            "UNIT 2: Monitoring Tools - Prometheus and Grafana.",
+            "UNIT 3: Logging - Centralized logging systems.",
+            "UNIT 4: Tracing - Distributed tracing.",
+            "UNIT 5: Debugging - Root cause analysis."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D007",
+        "skills": [
+            "Monitoring",
+            "Linux",
+            "Cloud Computing",
+            "Debugging",
+            "Distributed Systems"
+        ],
+        "career_paths": [
+            "DevOps Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1007"
+        ]
+    },
+    {
+        "course_id": "CSEN1064",
+        "name": "Full Stack Development",
+        "credits": 4,
+        "description": "This course provides end-to-end development skills including frontend, backend, and database integration for web applications.",
+        "syllabus": [
+            "UNIT 1: Frontend - HTML, CSS, JavaScript.",
+            "UNIT 2: Backend - Node.js and APIs.",
+            "UNIT 3: Database - SQL integration.",
+            "UNIT 4: Frameworks - React.",
+            "UNIT 5: Deployment - Cloud hosting."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D003",
+        "skills": [
+            "JavaScript",
+            "React",
+            "Node.js",
+            "SQL",
+            "API Development",
+            "Debugging"
+        ],
+        "career_paths": [
+            "Full Stack Developer"
+        ],
+        "prerequisites": [
+            "CSEN1011"
+        ]
+    },
+    {
+        "course_id": "CSEN1065",
+        "name": "System Design",
+        "credits": 3,
+        "description": "This course teaches how to design scalable and distributed systems for real-world applications.",
+        "syllabus": [
+            "UNIT 1: System Basics - Requirements.",
+            "UNIT 2: Scalability - Load balancing.",
+            "UNIT 3: Databases - Design choices.",
+            "UNIT 4: Caching - Techniques.",
+            "UNIT 5: Case Studies - Real systems."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D002",
+        "skills": [
+            "System Design",
+            "Distributed Systems",
+            "Cloud Computing",
+            "Database Design",
+            "Problem Solving"
+        ],
+        "career_paths": [
+            "System Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1029"
+        ]
+    },
+    {
+        "course_id": "CSEN1066",
+        "name": "Advanced Algorithms",
+        "credits": 4,
+        "description": "This course explores advanced algorithmic techniques and complexity analysis for solving computational problems.",
+        "syllabus": [
+            "UNIT 1: Divide and Conquer - Techniques.",
+            "UNIT 2: Dynamic Programming - Optimization.",
+            "UNIT 3: Greedy Algorithms - Design.",
+            "UNIT 4: Graph Algorithms - Advanced topics.",
+            "UNIT 5: Complexity - NP-completeness."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D001",
+        "skills": [
+            "Algorithms",
+            "Problem Solving",
+            "Data Structures",
+            "Mathematical Modeling"
+        ],
+        "career_paths": [
+            "Core Engineering"
+        ],
+        "prerequisites": [
+            "CSEN1004"
+        ]
+    },
+    {
+        "course_id": "CSEN1067",
+        "name": "Advanced Computer Networks",
+        "credits": 3,
+        "description": "This course covers advanced networking topics including SDN, network virtualization, and modern protocols.",
+        "syllabus": [
+            "UNIT 1: Advanced Protocols - TCP improvements.",
+            "UNIT 2: SDN - Software defined networking.",
+            "UNIT 3: Virtualization - Network virtualization.",
+            "UNIT 4: Security - Advanced threats.",
+            "UNIT 5: Applications - Cloud networking."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D005",
+        "skills": [
+            "Networking",
+            "TCP/IP",
+            "Cloud Computing",
+            "Network Security",
+            "Linux"
+        ],
+        "career_paths": [
+            "Network Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1008"
+        ]
+    },
+    {
+        "course_id": "CSEN1068",
+        "name": "Advanced Operating Systems",
+        "credits": 3,
+        "description": "This course explores advanced OS concepts including distributed OS, virtualization, and scheduling.",
+        "syllabus": [
+            "UNIT 1: Advanced Scheduling - Algorithms.",
+            "UNIT 2: Virtualization - Hypervisors.",
+            "UNIT 3: Distributed OS - Concepts.",
+            "UNIT 4: Memory Management - Advanced.",
+            "UNIT 5: Case Studies - Real systems."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D002",
+        "skills": [
+            "Operating Systems",
+            "Linux",
+            "Distributed Systems",
+            "Problem Solving",
+            "Debugging"
+        ],
+        "career_paths": [
+            "System Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1007"
+        ]
+    },
+    {
+        "course_id": "CSEN1069",
+        "name": "Secure Software Development",
+        "credits": 3,
+        "description": "This course focuses on building secure applications by identifying vulnerabilities and applying best practices.",
+        "syllabus": [
+            "UNIT 1: Security Basics - Principles.",
+            "UNIT 2: Vulnerabilities - OWASP.",
+            "UNIT 3: Secure Coding - Practices.",
+            "UNIT 4: Testing - Security testing.",
+            "UNIT 5: Deployment - Secure systems."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D005",
+        "skills": [
+            "Cyber Security",
+            "Secure Coding",
+            "Java",
+            "Python",
+            "Testing"
+        ],
+        "career_paths": [
+            "Cyber Security Analyst"
+        ],
+        "prerequisites": [
+            "CSEN1014"
+        ]
+    },
+    {
+        "course_id": "CSEN1070",
+        "name": "High Performance Computing",
+        "credits": 3,
+        "description": "This course focuses on optimizing computational performance using parallel and distributed computing techniques.",
+        "syllabus": [
+            "UNIT 1: HPC Basics - Concepts.",
+            "UNIT 2: Architectures - Clusters.",
+            "UNIT 3: Programming - MPI.",
+            "UNIT 4: Optimization - Performance tuning.",
+            "UNIT 5: Applications - Scientific computing."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D006",
+        "skills": [
+            "Parallel Computing",
+            "C Programming",
+            "Algorithms",
+            "Linux",
+            "Problem Solving"
+        ],
+        "career_paths": [
+            "System Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1030"
+        ]
+    },
+    {
+        "course_id": "CSEN1071",
+        "name": "Data Visualization",
+        "credits": 2,
+        "description": "This course focuses on presenting data effectively using visualization tools and techniques.",
+        "syllabus": [
+            "UNIT 1: Visualization Basics - Principles.",
+            "UNIT 2: Tools - Matplotlib and Tableau.",
+            "UNIT 3: Dashboards - Design.",
+            "UNIT 4: Storytelling - Data insights.",
+            "UNIT 5: Applications - Business analytics."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D004",
+        "skills": [
+            "Data Visualization",
+            "Python",
+            "Data Analysis",
+            "Tableau",
+            "Statistics"
+        ],
+        "career_paths": [
+            "Data Analyst"
+        ],
+        "prerequisites": [
+            "CSEN1015"
+        ]
+    },
+    {
+        "course_id": "CSEN1072",
+        "name": "Product Management for Engineers",
+        "credits": 2,
+        "description": "This course introduces product management concepts including user research, roadmap planning, and product strategy.",
+        "syllabus": [
+            "UNIT 1: Product Basics - Lifecycle.",
+            "UNIT 2: User Research - Techniques.",
+            "UNIT 3: Roadmaps - Planning.",
+            "UNIT 4: Metrics - KPIs.",
+            "UNIT 5: Strategy - Growth."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D008",
+        "skills": [
+            "Product Management",
+            "Communication",
+            "Data Analysis",
+            "Strategy"
+        ],
+        "career_paths": [
+            "Product Manager"
+        ],
+        "prerequisites": []
+    },
+    {
+        "course_id": "CSEN1073",
+        "name": "Business Intelligence",
+        "credits": 3,
+        "description": "This course teaches data-driven decision-making using analytics and visualization tools.",
+        "syllabus": [
+            "UNIT 1: BI Basics - Concepts.",
+            "UNIT 2: Data Warehousing - ETL.",
+            "UNIT 3: Visualization - Tools.",
+            "UNIT 4: Reporting - Dashboards.",
+            "UNIT 5: Applications - Business use cases."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D004",
+        "skills": [
+            "Business Intelligence",
+            "SQL",
+            "Data Analysis",
+            "Tableau",
+            "Python"
+        ],
+        "career_paths": [
+            "Data Analyst"
+        ],
+        "prerequisites": [
+            "CSEN1006"
+        ]
+    },
+    {
+        "course_id": "CSEN1074",
+        "name": "Search Engine Engineering",
+        "credits": 3,
+        "description": "This course focuses on building scalable search engines using indexing and ranking techniques.",
+        "syllabus": [
+            "UNIT 1: Crawling - Web crawling.",
+            "UNIT 2: Indexing - Inverted index.",
+            "UNIT 3: Ranking - Algorithms.",
+            "UNIT 4: Query Processing - Optimization.",
+            "UNIT 5: Scaling - Distributed search."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D004",
+        "skills": [
+            "Information Retrieval",
+            "Python",
+            "Algorithms",
+            "Distributed Systems",
+            "Data Analysis"
+        ],
+        "career_paths": [
+            "Software Developer"
+        ],
+        "prerequisites": [
+            "CSEN1031"
+        ]
+    },
+    {
+        "course_id": "CSEN1075",
+        "name": "Privacy Preserving Systems",
+        "credits": 3,
+        "description": "This course explores techniques for protecting user data and ensuring privacy in digital systems.",
+        "syllabus": [
+            "UNIT 1: Privacy Basics - Concepts.",
+            "UNIT 2: Encryption - Techniques.",
+            "UNIT 3: Differential Privacy - Methods.",
+            "UNIT 4: Secure Computation - MPC.",
+            "UNIT 5: Applications - Data systems."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D005",
+        "skills": [
+            "Cryptography",
+            "Cyber Security",
+            "Python",
+            "Data Analysis",
+            "Algorithms"
+        ],
+        "career_paths": [
+            "Cyber Security Analyst"
+        ],
+        "prerequisites": [
+            "CSEN1013"
+        ]
+    },
+    {
+        "course_id": "CSEN1076",
+        "name": "Knowledge Graphs",
+        "credits": 3,
+        "description": "This course focuses on building and querying knowledge graphs for semantic data representation and reasoning.",
+        "syllabus": [
+            "UNIT 1: Graph Basics - RDF and triples.",
+            "UNIT 2: Ontologies - Schema design.",
+            "UNIT 3: Querying - SPARQL.",
+            "UNIT 4: Embeddings - Graph embeddings.",
+            "UNIT 5: Applications - Recommendation systems."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D004",
+        "skills": [
+            "Knowledge Graphs",
+            "Python",
+            "SPARQL",
+            "Graph Theory",
+            "Machine Learning"
+        ],
+        "career_paths": [
+            "Data Scientist"
+        ],
+        "prerequisites": [
+            "CSEN1046"
+        ]
+    },
+    {
+        "course_id": "CSEN1077",
+        "name": "Edge AI",
+        "credits": 3,
+        "description": "This course explores deploying AI models on edge devices for real-time processing.",
+        "syllabus": [
+            "UNIT 1: Edge AI Basics - Concepts.",
+            "UNIT 2: Model Optimization - Quantization.",
+            "UNIT 3: Hardware - Edge devices.",
+            "UNIT 4: Deployment - Pipelines.",
+            "UNIT 5: Applications - Smart systems."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D004",
+        "skills": [
+            "Machine Learning",
+            "Python",
+            "Edge Computing",
+            "Embedded Systems",
+            "Deep Learning"
+        ],
+        "career_paths": [
+            "AI Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1035"
+        ]
+    },
+    {
+        "course_id": "CSEN1078",
+        "name": "Advanced Web Security",
+        "credits": 3,
+        "description": "This course focuses on securing modern web applications against advanced threats.",
+        "syllabus": [
+            "UNIT 1: Web Threats - XSS, CSRF.",
+            "UNIT 2: Authentication - OAuth.",
+            "UNIT 3: Secure APIs - Practices.",
+            "UNIT 4: Testing - Penetration testing.",
+            "UNIT 5: Case Studies - Real attacks."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D005",
+        "skills": [
+            "Cyber Security",
+            "Web Security",
+            "JavaScript",
+            "API Development",
+            "Penetration Testing"
+        ],
+        "career_paths": [
+            "Cyber Security Analyst"
+        ],
+        "prerequisites": [
+            "CSEN1011"
+        ]
+    },
+    {
+        "course_id": "CSEN1079",
+        "name": "Low Code No Code Development",
+        "credits": 2,
+        "description": "This course introduces platforms that allow rapid application development without extensive coding.",
+        "syllabus": [
+            "UNIT 1: Basics - Concepts.",
+            "UNIT 2: Platforms - Tools.",
+            "UNIT 3: UI Design - Drag and drop.",
+            "UNIT 4: Integration - APIs.",
+            "UNIT 5: Deployment - Apps."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D007",
+        "skills": [
+            "Low Code",
+            "UI Design",
+            "API Development",
+            "Problem Solving"
+        ],
+        "career_paths": [
+            "Software Developer"
+        ],
+        "prerequisites": []
+    },
+    {
+        "course_id": "CSEN1080",
+        "name": "Research Methodology",
+        "credits": 2,
+        "description": "This course introduces research methods, paper writing, and experimentation techniques.",
+        "syllabus": [
+            "UNIT 1: Research Basics - Types.",
+            "UNIT 2: Literature Review - Techniques.",
+            "UNIT 3: Experimentation - Design.",
+            "UNIT 4: Writing - Papers.",
+            "UNIT 5: Ethics - Research ethics."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D008",
+        "skills": [
+            "Research",
+            "Writing",
+            "Data Analysis",
+            "Problem Solving"
+        ],
+        "career_paths": [
+            "Research Scientist"
+        ],
+        "prerequisites": []
+    },
+    {
+        "course_id": "CSEN1081",
+        "name": "Data Structures Lab",
+        "credits": 2,
+        "description": "This lab course provides hands-on implementation of data structures and algorithms. Students practice solving problems using efficient data organization techniques.",
+        "syllabus": [
+            "UNIT 1: Arrays and Linked Lists - Implementation.",
+            "UNIT 2: Stacks and Queues - Applications.",
+            "UNIT 3: Trees - Traversal techniques.",
+            "UNIT 4: Graphs - BFS and DFS.",
+            "UNIT 5: Hashing - Implementation."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D002",
+        "skills": [
+            "Data Structures",
+            "Algorithms",
+            "C++",
+            "Python",
+            "Problem Solving",
+            "Debugging"
+        ],
+        "career_paths": [
+            "Software Developer"
+        ],
+        "prerequisites": [
+            "CSEN1004"
+        ]
+    },
+    {
+        "course_id": "CSEN1082",
+        "name": "DBMS Lab",
+        "credits": 2,
+        "description": "This lab focuses on practical database operations including SQL queries, normalization, and transactions.",
+        "syllabus": [
+            "UNIT 1: SQL Queries - DDL and DML.",
+            "UNIT 2: Joins - Complex queries.",
+            "UNIT 3: Normalization - Practical design.",
+            "UNIT 4: Transactions - ACID.",
+            "UNIT 5: PL/SQL - Procedures."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D002",
+        "skills": [
+            "SQL",
+            "Database Design",
+            "Data Modeling",
+            "PL/SQL",
+            "Debugging"
+        ],
+        "career_paths": [
+            "Database Administrator"
+        ],
+        "prerequisites": [
+            "CSEN1006"
+        ]
+    },
+    {
+        "course_id": "CSEN1083",
+        "name": "Operating Systems Lab",
+        "credits": 2,
+        "description": "This lab provides hands-on experience with OS concepts such as process scheduling and memory management.",
+        "syllabus": [
+            "UNIT 1: Process Scheduling - Algorithms.",
+            "UNIT 2: Synchronization - Semaphores.",
+            "UNIT 3: Memory - Paging.",
+            "UNIT 4: File Systems - Implementation.",
+            "UNIT 5: Shell Programming."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D002",
+        "skills": [
+            "Operating Systems",
+            "C Programming",
+            "Linux",
+            "Debugging",
+            "Problem Solving"
+        ],
+        "career_paths": [
+            "System Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1007"
+        ]
+    },
+    {
+        "course_id": "CSEN1084",
+        "name": "Computer Networks Lab",
+        "credits": 2,
+        "description": "This lab focuses on practical networking concepts including socket programming and protocol implementation.",
+        "syllabus": [
+            "UNIT 1: Socket Programming - Basics.",
+            "UNIT 2: Protocols - TCP/UDP.",
+            "UNIT 3: Network Simulation - Tools.",
+            "UNIT 4: Routing - Algorithms.",
+            "UNIT 5: Packet Analysis."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D005",
+        "skills": [
+            "Networking",
+            "TCP/IP",
+            "C Programming",
+            "Linux",
+            "Debugging"
+        ],
+        "career_paths": [
+            "Network Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1008"
+        ]
+    },
+    {
+        "course_id": "CSEN1085",
+        "name": "Machine Learning Lab",
+        "credits": 2,
+        "description": "This lab provides practical exposure to machine learning algorithms using Python and real datasets.",
+        "syllabus": [
+            "UNIT 1: Data Preprocessing - Cleaning.",
+            "UNIT 2: Regression - Implementation.",
+            "UNIT 3: Classification - Models.",
+            "UNIT 4: Clustering - K-means.",
+            "UNIT 5: Evaluation - Metrics."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D004",
+        "skills": [
+            "Machine Learning",
+            "Python",
+            "Pandas",
+            "Data Analysis",
+            "Scikit-learn"
+        ],
+        "career_paths": [
+            "Machine Learning Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1009"
+        ]
+    },
+    {
+        "course_id": "CSEN1086",
+        "name": "Web Development Lab",
+        "credits": 2,
+        "description": "This lab focuses on building interactive web applications using modern frontend and backend tools.",
+        "syllabus": [
+            "UNIT 1: HTML/CSS - Layouts.",
+            "UNIT 2: JavaScript - Interactivity.",
+            "UNIT 3: Backend - Node.js.",
+            "UNIT 4: Database - Integration.",
+            "UNIT 5: Deployment."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D003",
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Node.js",
+            "SQL",
+            "Debugging"
+        ],
+        "career_paths": [
+            "Web Developer"
+        ],
+        "prerequisites": [
+            "CSEN1011"
+        ]
+    },
+    {
+        "course_id": "CSEN1087",
+        "name": "Cloud Computing Lab",
+        "credits": 2,
+        "description": "This lab provides hands-on experience with cloud platforms and deployment of applications.",
+        "syllabus": [
+            "UNIT 1: AWS Basics - Services.",
+            "UNIT 2: Deployment - Applications.",
+            "UNIT 3: Storage - Cloud storage.",
+            "UNIT 4: Containers - Docker.",
+            "UNIT 5: Monitoring."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D007",
+        "skills": [
+            "Cloud Computing",
+            "AWS",
+            "Docker",
+            "Linux",
+            "Networking"
+        ],
+        "career_paths": [
+            "Cloud Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1012"
+        ]
+    },
+    {
+        "course_id": "CSEN1088",
+        "name": "Cyber Security Lab",
+        "credits": 2,
+        "description": "This lab focuses on practical cybersecurity techniques including vulnerability scanning and penetration testing.",
+        "syllabus": [
+            "UNIT 1: Tools - Kali Linux.",
+            "UNIT 2: Network Scanning - Techniques.",
+            "UNIT 3: Web Security - Testing.",
+            "UNIT 4: Cryptography - Implementation.",
+            "UNIT 5: Defense - Countermeasures."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D005",
+        "skills": [
+            "Cyber Security",
+            "Linux",
+            "Networking",
+            "Penetration Testing",
+            "Cryptography"
+        ],
+        "career_paths": [
+            "Cyber Security Analyst"
+        ],
+        "prerequisites": [
+            "CSEN1013"
+        ]
+    },
+    {
+        "course_id": "CSEN1089",
+        "name": "DevOps Lab",
+        "credits": 2,
+        "description": "This lab focuses on implementing CI/CD pipelines and container-based deployment systems.",
+        "syllabus": [
+            "UNIT 1: Git - Version control.",
+            "UNIT 2: CI/CD - Pipelines.",
+            "UNIT 3: Docker - Containers.",
+            "UNIT 4: Kubernetes - Deployment.",
+            "UNIT 5: Monitoring."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D007",
+        "skills": [
+            "DevOps",
+            "Docker",
+            "Kubernetes",
+            "Git",
+            "CI/CD"
+        ],
+        "career_paths": [
+            "DevOps Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1024"
+        ]
+    },
+    {
+        "course_id": "CSEN1090",
+        "name": "IoT Lab",
+        "credits": 2,
+        "description": "This lab focuses on building IoT systems using sensors and microcontrollers.",
+        "syllabus": [
+            "UNIT 1: Sensors - Interfacing.",
+            "UNIT 2: Microcontrollers - Programming.",
+            "UNIT 3: Communication - Protocols.",
+            "UNIT 4: Data Processing - Edge.",
+            "UNIT 5: Applications."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D007",
+        "skills": [
+            "IoT",
+            "Embedded Systems",
+            "Python",
+            "Sensors",
+            "Networking"
+        ],
+        "career_paths": [
+            "IoT Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1018"
+        ]
+    },
+    {
+        "course_id": "CSEN1091",
+        "name": "Generative AI",
+        "credits": 3,
+        "description": "This course introduces generative models including GANs and large language models for content generation tasks.",
+        "syllabus": [
+            "UNIT 1: Generative Models - Basics.",
+            "UNIT 2: GANs - Architecture.",
+            "UNIT 3: LLMs - Transformers.",
+            "UNIT 4: Fine-tuning - Techniques.",
+            "UNIT 5: Applications - Chatbots and media."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D004",
+        "skills": [
+            "Generative AI",
+            "Deep Learning",
+            "Python",
+            "Transformers",
+            "Machine Learning"
+        ],
+        "career_paths": [
+            "AI Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1021"
+        ]
+    },
+    {
+        "course_id": "CSEN1092",
+        "name": "Large Language Models",
+        "credits": 3,
+        "description": "This course focuses on architecture, training, and applications of large language models.",
+        "syllabus": [
+            "UNIT 1: Transformers - Architecture.",
+            "UNIT 2: Pretraining - Techniques.",
+            "UNIT 3: Fine-tuning - Methods.",
+            "UNIT 4: Prompt Engineering - Concepts.",
+            "UNIT 5: Applications - NLP systems."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D004",
+        "skills": [
+            "LLM",
+            "Transformers",
+            "Python",
+            "NLP",
+            "Deep Learning"
+        ],
+        "career_paths": [
+            "AI Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1022"
+        ]
+    },
+    {
+        "course_id": "CSEN1093",
+        "name": "Prompt Engineering",
+        "credits": 2,
+        "description": "This course focuses on designing effective prompts for large language models to achieve desired outputs.",
+        "syllabus": [
+            "UNIT 1: Prompt Basics - Concepts.",
+            "UNIT 2: Techniques - Few-shot learning.",
+            "UNIT 3: Optimization - Prompt tuning.",
+            "UNIT 4: Evaluation - Metrics.",
+            "UNIT 5: Applications - Chatbots."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D004",
+        "skills": [
+            "Prompt Engineering",
+            "LLM",
+            "NLP",
+            "Problem Solving",
+            "Communication"
+        ],
+        "career_paths": [
+            "AI Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1092"
+        ]
+    },
+    {
+        "course_id": "CSEN1094",
+        "name": "AI Ethics",
+        "credits": 2,
+        "description": "This course explores ethical challenges in AI including bias, fairness, and accountability.",
+        "syllabus": [
+            "UNIT 1: Ethics Basics - Concepts.",
+            "UNIT 2: Bias - Detection.",
+            "UNIT 3: Fairness - Techniques.",
+            "UNIT 4: Privacy - Issues.",
+            "UNIT 5: Governance - Policies."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D008",
+        "skills": [
+            "Artificial Intelligence",
+            "Ethics",
+            "Data Analysis",
+            "Problem Solving"
+        ],
+        "career_paths": [
+            "Core Engineering"
+        ],
+        "prerequisites": [
+            "CSEN1010"
+        ]
+    },
+    {
+        "course_id": "CSEN1095",
+        "name": "Startup Capstone Project",
+        "credits": 4,
+        "description": "This capstone project involves building a startup idea from concept to prototype, integrating technical and business knowledge.",
+        "syllabus": [
+            "UNIT 1: Idea Generation - Brainstorming.",
+            "UNIT 2: Validation - Market research.",
+            "UNIT 3: Development - Prototype.",
+            "UNIT 4: Pitching - Presentation.",
+            "UNIT 5: Deployment - MVP."
+        ],
+        "difficulty": "Medium",
+        "domain_id": "D008",
+        "skills": [
+            "Entrepreneurship",
+            "Product Development",
+            "Communication",
+            "Problem Solving"
+        ],
+        "career_paths": [
+            "Core Engineering"
+        ],
+        "prerequisites": [
+            "CSEN1060"
+        ]
+    },
+    {
+        "course_id": "CSEN1096",
+        "name": "Major Project",
+        "credits": 6,
+        "description": "This course involves developing a full-scale project integrating knowledge from multiple domains.",
+        "syllabus": [
+            "UNIT 1: Problem Definition - Scope.",
+            "UNIT 2: Design - Architecture.",
+            "UNIT 3: Development - Implementation.",
+            "UNIT 4: Testing - Validation.",
+            "UNIT 5: Presentation - Final demo."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D003",
+        "skills": [
+            "Software Development",
+            "Problem Solving",
+            "Python",
+            "Testing",
+            "System Design"
+        ],
+        "career_paths": [
+            "Software Developer"
+        ],
+        "prerequisites": [
+            "CSEN1014"
+        ]
+    },
+    {
+        "course_id": "CSEN1097",
+        "name": "Internship",
+        "credits": 2,
+        "description": "This course provides industry exposure where students apply technical skills in real-world environments.",
+        "syllabus": [
+            "UNIT 1: Industry Training - Tasks.",
+            "UNIT 2: Development - Work experience.",
+            "UNIT 3: Collaboration - Teamwork.",
+            "UNIT 4: Reporting - Documentation.",
+            "UNIT 5: Evaluation - Feedback."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D008",
+        "skills": [
+            "Communication",
+            "Teamwork",
+            "Problem Solving",
+            "Software Development"
+        ],
+        "career_paths": [
+            "Core Engineering"
+        ],
+        "prerequisites": []
+    },
+    {
+        "course_id": "CSEN1098",
+        "name": "Open Source Contribution",
+        "credits": 2,
+        "description": "This course encourages students to contribute to open source projects and collaborate with global communities.",
+        "syllabus": [
+            "UNIT 1: Open Source Basics - Platforms.",
+            "UNIT 2: Contribution - Pull requests.",
+            "UNIT 3: Collaboration - Git.",
+            "UNIT 4: Code Review - Practices.",
+            "UNIT 5: Community - Engagement."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D003",
+        "skills": [
+            "Git",
+            "Open Source",
+            "Python",
+            "Debugging",
+            "Collaboration"
+        ],
+        "career_paths": [
+            "Software Developer"
+        ],
+        "prerequisites": [
+            "CSEN1014"
+        ]
+    },
+    {
+        "course_id": "CSEN1099",
+        "name": "Innovation Lab",
+        "credits": 2,
+        "description": "This course focuses on developing innovative solutions using interdisciplinary approaches.",
+        "syllabus": [
+            "UNIT 1: Ideation - Techniques.",
+            "UNIT 2: Prototyping - Tools.",
+            "UNIT 3: Testing - Validation.",
+            "UNIT 4: Iteration - Improvements.",
+            "UNIT 5: Showcase - Demo."
+        ],
+        "difficulty": "Easy",
+        "domain_id": "D008",
+        "skills": [
+            "Innovation",
+            "Problem Solving",
+            "Prototyping",
+            "Creativity"
+        ],
+        "career_paths": [
+            "Core Engineering"
+        ],
+        "prerequisites": []
+    },
+    {
+        "course_id": "CSEN1100",
+        "name": "Advanced Topics in AI",
+        "credits": 3,
+        "description": "This course explores cutting-edge AI topics including multimodal models and real-world AI systems.",
+        "syllabus": [
+            "UNIT 1: Advanced Models - Multimodal AI.",
+            "UNIT 2: Reinforcement Learning - Advanced.",
+            "UNIT 3: AI Systems - Deployment.",
+            "UNIT 4: Scaling - Large systems.",
+            "UNIT 5: Case Studies - Industry."
+        ],
+        "difficulty": "Hard",
+        "domain_id": "D004",
+        "skills": [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Python",
+            "Deep Learning",
+            "Data Analysis"
+        ],
+        "career_paths": [
+            "AI Engineer"
+        ],
+        "prerequisites": [
+            "CSEN1010"
+        ]
+    }
+]

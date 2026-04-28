@@ -1,5 +1,8 @@
 from groq import Groq
+import os
+from dotenv import load_dotenv
 
+load_dotenv()
 # =========================
 # CONFIG
 # =========================
@@ -57,33 +60,36 @@ def generate_cypher(user_query: str, history=None, student_id=None) -> str:
 
     return "MATCH (c:Course) RETURN c LIMIT 5"
 
-def classify_intent(query):
-    messages = [
-        {
-            "role": "system",
-            "content": """You are an intent classifier for a university knowledge graph system.
+def classify_intent(query, history=None):
+    system_prompt = """You are an intent classifier for a university knowledge graph system.
 
 Classify the user query into ONE of these:
 
-1. GREETING → greetings, casual talk (hi, hello, hey)
+1. GREETING → greetings, casual talk (hi, hello, hey, thank you)
 2. KNOWLEDGE_GRAPH_QUERY → ANY question about:
-   - courses
-   - subjects
-   - faculty
-   - students
+   - courses, subjects, difficulty, ratings
+   - faculty, professors, teaching style
+   - students, semesters, grades
    - domains (AI, web, ML, etc.)
    - recommendations or related items
+   - short follow-ups like "only him?", "are they strict?", "what about ML?" when the conversation context is about university topics
 
-3. OTHER → anything unrelated (jokes, personal talk, etc.)
+3. OTHER → anything completely unrelated (jokes, weather, personal life, etc.)
 
 IMPORTANT:
-- If the query mentions courses, subjects, AI, web, data, faculty → ALWAYS classify as KNOWLEDGE_GRAPH_QUERY
-- Even vague queries like "AI courses?" or "web related subjects" → KNOWLEDGE_GRAPH_QUERY
+- If the query is a short follow-up (under 6 words) and conversation history contains university topics → ALWAYS classify as KNOWLEDGE_GRAPH_QUERY
+- Even vague queries like "AI courses?" or "is she lenient?" → KNOWLEDGE_GRAPH_QUERY
 
-Respond ONLY with one word."""
-        },
-        {"role": "user", "content": query}
-    ]
+Respond ONLY with one word: GREETING, KNOWLEDGE_GRAPH_QUERY, or OTHER"""
+
+    messages = [{"role": "system", "content": system_prompt}]
+
+    # Add last 2 history messages for context (so it knows what we were talking about)
+    if history:
+        for msg in history[-2:]:
+            messages.append(msg)
+
+    messages.append({"role": "user", "content": query})
 
     response = client.chat.completions.create(
         model="openai/gpt-oss-120b",
@@ -102,14 +108,14 @@ def build_prompt(user_query: str, student_id=None) -> str:
 Graph Schema:
 
 Nodes:
-- Course(course_id, name, credits, description, difficulty)
+- Course(course_id, name, credits, description, syllabus, difficulty)
 - Domain(domain_id, name)
 - Skill(name)
 - Career(name)
 - Topic(name)
 - Student(student_id, current_semester)
-- Faculty(faculty_id, name, rating, teaching_style)
-- Review(review_id, course_rating, faculty_rating, difficulty_feedback)
+- Faculty(faculty_id, name, bio, teaching_style)
+- Review(review_id, course_rating: Integer, faculty_rating: Integer, course_review: String (text), faculty_review: String (text), difficulty_feedback: String (text))
 - Registration(registration_id, semester)
 
 Relationships:
@@ -119,13 +125,13 @@ Relationships:
 - (Course)-[:COVERS]->(Topic)
 - (Course)-[:HAS_PREREQUISITE]->(Course)
 
-- (Student)-[:COMPLETED]->(Course)
-- (Student)-[:INTERESTED_IN]->(Domain)
+- (Student)-[:COMPLETED {grade: string}]->(Course)
+- (Student)-[:INTERESTED_IN]->(Domain | Topic | Skill | Career)
 
-- (Faculty)-[:EXPERT_IN]->(Domain)
+- (Faculty)-[:EXPERT_IN]->(Domain | Topic | Skill | Career)
 
 - (Student)-[:REGISTERED]->(Registration)
-- (Registration)-[:FOR_COURSE]->(Course)
+- (Registration)-[:FOR_COURSE {grade: string}]->(Course)
 - (Registration)-[:TAUGHT_BY]->(Faculty)
 
 - (Student)-[:WROTE]->(Review)
@@ -146,6 +152,9 @@ Instructions:
   • COMPLETED courses (past)
   • REGISTERED courses (current, with faculty)
 
+- CRITICAL DATA TYPE RULE: Student `current_semester` is an Integer (e.g. 7), but Registration `semester` is a String (e.g. "Sem 7"). You MUST use type casting when equating them: 
+  WHERE r.semester = 'Sem ' + toString(s.current_semester)
+
 - Faculty is ONLY connected via Registration:
   (Student)-[:REGISTERED]->(Registration)-[:TAUGHT_BY]->(Faculty)
 
@@ -155,18 +164,20 @@ Instructions:
   • Avoid duplicates between them
 
 - Use aggregation functions when needed:
-  • AVG() for ratings
-  • COUNT() for popularity
+  • AVG() ONLY on numeric properties: course_rating, faculty_rating (both are Integers)
+  • NEVER call AVG() on text properties: course_review, faculty_review, difficulty_feedback (these are Strings)
+  • Use COUNT() for popularity
 
 - Use ORDER BY when ranking results.
 
-- If the query is ambiguous (e.g., "courses I should take", "my subjects", "what did I complete"),
+- If a personal query is ambiguous (e.g., "courses I should take", "my subjects", "what did I complete"),
   ALWAYS assume it refers to the logged-in student.
 
-- If no specific student_id is mentioned in the query,
-  DEFAULT to the logged-in student_id.
+- PRIVACY PROTECTION RULE: You are STRICTLY PROHIBITED from generating queries that access the sensitive data (COMPLETED courses, grades, CGPA, Registration, Reviews) of ANY student_id other than the provided log-in ID "{student_id}". 
 
-- ONLY ignore the logged-in student_id if the query explicitly mentions another student.
+- If the user explicitly asks about another student (e.g., "What did VU22... complete?"), you MUST NOT query their personal info. Instead, return a query that returns NO results (e.g. `MATCH (s:Student) WHERE s.student_id = "ACCESS_DENIED" RETURN s`), which will allow the assistant to explain the privacy restriction.
+
+- NEVER ignore the logged-in student_id for personal queries.
 
 - Always include LIMIT 5 for recommendation queries.
 
@@ -193,6 +204,31 @@ A:
 MATCH (r:Review)-[:ABOUT_COURSE]->(c:Course)
 RETURN c.name, AVG(r.course_rating) AS rating
 ORDER BY rating DESC LIMIT 5
+
+Q: Recommend best courses based on reviews
+A:
+MATCH (r:Review)-[:ABOUT_COURSE]->(c:Course)
+WITH c, AVG(r.course_rating) AS rating, COUNT(r) AS reviews
+RETURN c.name, rating
+ORDER BY rating DESC, reviews DESC
+LIMIT 5
+
+Q: Best faculty for a course
+A:
+MATCH (r:Review)-[:ABOUT_FACULTY]->(f:Faculty)
+WITH f, AVG(r.faculty_rating) AS rating
+RETURN f.name, rating
+ORDER BY rating DESC LIMIT 5
+
+Q: What courses should I take next that I haven't completed?
+A:
+MATCH (s:Student)
+WHERE toLower(s.student_id) = toLower("STUDENT_ID")
+MATCH (s)-[:INTERESTED_IN]->(concept)
+MATCH (c:Course)
+WHERE EXISTS { (c)-[:TEACHES]->(concept) } OR EXISTS { (c)-[:COVERS]->(concept) } OR EXISTS { (c)-[:LEADS_TO]->(concept) }
+WHERE NOT (s)-[:COMPLETED]->(c)
+RETURN c.name LIMIT 5
 
 Q: Courses that teach Python
 A:
@@ -229,8 +265,27 @@ Q: What courses should I take?
 A:
 MATCH (s:Student)
 WHERE toLower(s.student_id) = toLower("STUDENT_ID")
-MATCH (s)-[:INTERESTED_IN]->(d:Domain)<-[:BELONGS_TO]-(c:Course)
+MATCH (s)-[:INTERESTED_IN]->(concept)
+MATCH (c:Course)
+WHERE EXISTS { (c)-[:TEACHES]->(concept) } OR EXISTS { (c)-[:COVERS]->(concept) } OR EXISTS { (c)-[:LEADS_TO]->(concept) }
 RETURN c.name LIMIT 5
+
+Q: Recommend best courses based on student interest and best faculty
+A:
+MATCH (s:Student) WHERE toLower(s.student_id) = toLower("STUDENT_ID")
+MATCH (s)-[:INTERESTED_IN]->(concept)
+MATCH (c:Course)
+WHERE EXISTS { (c)-[:TEACHES]->(concept) } OR EXISTS { (c)-[:COVERS]->(concept) } OR EXISTS { (c)-[:LEADS_TO]->(concept) }
+WHERE NOT (s)-[:COMPLETED]->(c)
+MATCH (c)<-[:FOR_COURSE]-(:Registration)-[:TAUGHT_BY]->(f:Faculty)
+WITH DISTINCT s, concept, c, f
+OPTIONAL MATCH (f)-[exp:EXPERT_IN]->(concept)
+WITH s, concept, c, f, (exp IS NOT NULL) AS is_expert
+OPTIONAL MATCH (rev:Review)-[:ABOUT_FACULTY]->(f)
+WHERE (rev)-[:ABOUT_COURSE]->(c) OR rev IS NULL
+WITH s, c, f, is_expert, coalesce(avg(rev.faculty_rating), 0) AS avg_rating
+ORDER BY is_expert DESC, avg_rating DESC
+RETURN c.name AS Recommended_Course, f.name AS Best_Faculty LIMIT 5
 
 Q: What are the prerequisites for a course?
 A:
@@ -262,14 +317,9 @@ Output Rules:
 Student Context:
 - Logged in student_id = "{student_id}"
 
-CRITICAL RULE:
-- By default, ALL queries should be interpreted for THIS student.
-- Even if the user does NOT say "my" or "me", assume it refers to this student.
-- ALWAYS include this filter unless another student_id is explicitly given.
-
-Example:
-MATCH (s:Student)
-WHERE toLower(s.student_id) = toLower("{student_id}")
+CRITICAL BEHAVIORAL RULES:
+3. PRIVACY: If the user explicitly mentions a student_id that is NOT "{student_id}", you MUST NOT generate a query that accesses their personal data. Return an empty result query instead.
+   Example: MATCH (s:Student) WHERE s.student_id = "ACCESS_DENIED" RETURN s
 
 User Query:
 {user_query}

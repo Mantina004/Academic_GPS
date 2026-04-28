@@ -1,0 +1,683 @@
+[
+    {
+        "faculty_id": "F001",
+        "name": "Dr. Ravi Kumar",
+        "bio": "Dr. Ravi Kumar holds a PhD in Computer Science from Andhra University and has over 20 years of experience in academia and research. His work focuses on Artificial Intelligence, Machine Learning, and Quantum Computing, with several publications in reputed international journals. He has contributed to interdisciplinary research in optimization and security, and actively mentors students in advanced AI projects. He is also involved in curriculum design and research collaborations with industry.",
+        "teaching_style": "Conceptual",
+        "expertise": [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Quantum Computing",
+            "Algorithms",
+            "Security and Privacy",
+            "Graph Theory"
+        ]
+    },
+    {
+        "faculty_id": "F002",
+        "name": "Dr. Sneha Reddy",
+        "bio": "Dr. Sneha Reddy is a researcher and educator specializing in Data Science and Big Data Analytics. She completed her PhD from IIT Hyderabad and has worked on large-scale data processing systems. Her teaching emphasizes real-world applications of data analysis, and she has guided multiple student projects in predictive analytics and business intelligence.",
+        "teaching_style": "Practical",
+        "expertise": [
+            "Data Science",
+            "Big Data",
+            "Data Analysis",
+            "Machine Learning",
+            "Statistics",
+            "Python"
+        ]
+    },
+    {
+        "faculty_id": "F003",
+        "name": "Dr. Arjun Varma",
+        "bio": "Dr. Arjun Varma is an expert in Computer Networks and Cyber Security with a PhD from NIT Warangal. His research includes network security, cryptography, and secure communication protocols. He has collaborated with government agencies on cybersecurity initiatives and actively publishes in international conferences.",
+        "teaching_style": "Research-Oriented",
+        "expertise": [
+            "Cyber Security",
+            "Networking",
+            "Cryptography",
+            "Network Security",
+            "Linux",
+            "Distributed Systems"
+        ]
+    },
+    {
+        "faculty_id": "F004",
+        "name": "Dr. Kavya Sharma",
+        "bio": "Dr. Kavya Sharma specializes in Software Engineering and Agile methodologies. With industry experience in product development, she integrates practical insights into her teaching. She has mentored multiple student startups and focuses on building scalable and maintainable software systems.",
+        "teaching_style": "Interactive",
+        "expertise": [
+            "Software Engineering",
+            "Agile",
+            "Testing",
+            "System Design",
+            "Project Management",
+            "Git"
+        ]
+    },
+    {
+        "faculty_id": "F005",
+        "name": "Dr. Rohit Mehta",
+        "bio": "Dr. Rohit Mehta is a specialist in Embedded Systems and IoT with over 15 years of experience. His research focuses on smart systems, sensor networks, and real-time embedded applications. He has worked on several industry-sponsored IoT projects.",
+        "teaching_style": "Project-Based",
+        "expertise": [
+            "Embedded Systems",
+            "IoT",
+            "Microcontrollers",
+            "Sensors",
+            "Networking",
+            "Python"
+        ]
+    },
+    {
+        "faculty_id": "F006",
+        "name": "Dr. Anjali Verma",
+        "bio": "Dr. Anjali Verma holds a PhD in Artificial Intelligence and has extensive experience in Natural Language Processing and Deep Learning. Her research includes language models and conversational AI systems. She actively contributes to AI research communities and publishes in top-tier journals.",
+        "teaching_style": "Conceptual",
+        "expertise": [
+            "Artificial Intelligence",
+            "NLP",
+            "Deep Learning",
+            "Machine Learning",
+            "Python",
+            "Transformers"
+        ]
+    },
+    {
+        "faculty_id": "F007",
+        "name": "Dr. Suresh Naidu",
+        "bio": "Dr. Suresh Naidu is a seasoned academic in Operating Systems and Distributed Systems. With a PhD from IISc Bangalore, he has worked on cloud infrastructure and large-scale distributed applications. His teaching focuses on system-level understanding and performance optimization.",
+        "teaching_style": "Conceptual",
+        "expertise": [
+            "Operating Systems",
+            "Distributed Systems",
+            "Cloud Computing",
+            "Linux",
+            "System Design",
+            "Parallel Computing"
+        ]
+    },
+    {
+        "faculty_id": "F008",
+        "name": "Dr. Priya Iyer",
+        "bio": "Dr. Priya Iyer is an expert in Human Computer Interaction and UX Design. She focuses on designing intuitive user interfaces and improving user experience. Her work bridges technology and psychology, helping students build user-centric applications.",
+        "teaching_style": "Interactive",
+        "expertise": [
+            "UI Design",
+            "UX Design",
+            "Prototyping",
+            "Human Computer Interaction",
+            "Design Thinking",
+            "Usability Testing"
+        ]
+    },
+    {
+        "faculty_id": "F009",
+        "name": "Dr. Karthik Rao",
+        "bio": "Dr. Karthik Rao specializes in Data Engineering and Cloud Computing. He has experience in building scalable data pipelines and working with distributed systems. His teaching includes hands-on projects involving cloud platforms and big data tools.",
+        "teaching_style": "Practical",
+        "expertise": [
+            "Data Engineering",
+            "Cloud Computing",
+            "Spark",
+            "Hadoop",
+            "SQL",
+            "Python"
+        ]
+    },
+    {
+        "faculty_id": "F010",
+        "name": "Dr. Meena Gupta",
+        "bio": "Dr. Meena Gupta is a professor of Mathematics with expertise in Linear Algebra and Probability. She has contributed to research in optimization and statistical modeling. Her teaching focuses on building strong mathematical foundations for engineering students.",
+        "teaching_style": "Conceptual",
+        "expertise": [
+            "Linear Algebra",
+            "Statistics",
+            "Probability",
+            "Mathematical Modeling",
+            "Calculus"
+        ]
+    },
+    {
+        "faculty_id": "F011",
+        "name": "Dr. Nikhil Agarwal",
+        "bio": "Dr. Nikhil Agarwal specializes in Blockchain Technology and Cryptography. His research focuses on decentralized systems and secure financial applications. He actively collaborates with fintech startups.",
+        "teaching_style": "Research-Oriented",
+        "expertise": [
+            "Blockchain",
+            "Cryptography",
+            "Distributed Systems",
+            "Security and Privacy",
+            "Algorithms"
+        ]
+    },
+    {
+        "faculty_id": "F012",
+        "name": "Dr. Pooja Singh",
+        "bio": "Dr. Pooja Singh is an expert in Computer Vision and Deep Learning. Her research includes image processing, object detection, and video analytics. She mentors students in AI-based projects.",
+        "teaching_style": "Project-Based",
+        "expertise": [
+            "Computer Vision",
+            "Deep Learning",
+            "Machine Learning",
+            "Python",
+            "OpenCV"
+        ]
+    },
+    {
+        "faculty_id": "F013",
+        "name": "Dr. Ramesh Patel",
+        "bio": "Dr. Ramesh Patel has extensive experience in Database Systems and Data Management. His work focuses on query optimization and large-scale database design.",
+        "teaching_style": "Conceptual",
+        "expertise": [
+            "SQL",
+            "Database Design",
+            "Data Modeling",
+            "Query Optimization",
+            "NoSQL"
+        ]
+    },
+    {
+        "faculty_id": "F014",
+        "name": "Dr. Aditi Sharma",
+        "bio": "Dr. Aditi Sharma specializes in Web Development and Full Stack Engineering. She has industry experience in building scalable web applications and APIs.",
+        "teaching_style": "Practical",
+        "expertise": [
+            "JavaScript",
+            "React",
+            "Node.js",
+            "API Development",
+            "SQL",
+            "Web Development"
+        ]
+    },
+    {
+        "faculty_id": "F015",
+        "name": "Dr. Vivek Menon",
+        "bio": "Dr. Vivek Menon is an expert in Robotics and Autonomous Systems. His research focuses on intelligent robots and control systems.",
+        "teaching_style": "Project-Based",
+        "expertise": [
+            "Robotics",
+            "Machine Learning",
+            "Control Systems",
+            "Sensors",
+            "Python"
+        ]
+    },
+    {
+        "faculty_id": "F016",
+        "name": "Dr. Shalini Desai",
+        "bio": "Dr. Shalini Desai specializes in Software Testing and Quality Assurance. She focuses on automated testing frameworks and software reliability.",
+        "teaching_style": "Practical",
+        "expertise": [
+            "Testing",
+            "Automation",
+            "Java",
+            "Python",
+            "Debugging"
+        ]
+    },
+    {
+        "faculty_id": "F017",
+        "name": "Dr. Akash Gupta",
+        "bio": "Dr. Akash Gupta is a cloud computing expert with experience in DevOps and microservices architecture.",
+        "teaching_style": "Project-Based",
+        "expertise": [
+            "Cloud Computing",
+            "Docker",
+            "Kubernetes",
+            "Microservices",
+            "CI/CD"
+        ]
+    },
+    {
+        "faculty_id": "F018",
+        "name": "Dr. Neha Joshi",
+        "bio": "Dr. Neha Joshi focuses on Data Visualization and Business Intelligence. She helps students convert data into actionable insights.",
+        "teaching_style": "Interactive",
+        "expertise": [
+            "Data Visualization",
+            "Tableau",
+            "Python",
+            "Data Analysis",
+            "Statistics"
+        ]
+    },
+    {
+        "faculty_id": "F019",
+        "name": "Dr. Harish Nair",
+        "bio": "Dr. Harish Nair specializes in Advanced Algorithms and optimization techniques with strong research contributions.",
+        "teaching_style": "Conceptual",
+        "expertise": [
+            "Algorithms",
+            "Data Structures",
+            "Optimization",
+            "Graph Theory",
+            "Problem Solving"
+        ]
+    },
+    {
+        "faculty_id": "F020",
+        "name": "Dr. Ritu Kapoor",
+        "bio": "Dr. Ritu Kapoor focuses on AI Ethics and responsible AI systems, addressing fairness and bias in machine learning.",
+        "teaching_style": "Interactive",
+        "expertise": [
+            "Artificial Intelligence",
+            "Ethics",
+            "Machine Learning",
+            "Data Analysis",
+            "Policy"
+        ]
+    },
+    {
+        "faculty_id": "F021",
+        "name": "Dr. Aditya Chandra",
+        "bio": "Dr. Aditya Chandra holds a PhD in Artificial Intelligence from IIT Madras and has over 12 years of experience in teaching and research. His primary work revolves around Generative AI, Large Language Models, and Deep Learning architectures. He has contributed to multiple research papers on transformer-based models and has worked on industry collaborations involving conversational AI systems and intelligent automation. He actively mentors students in AI research projects and encourages participation in open-source AI initiatives.",
+        "teaching_style": "Research-Oriented",
+        "expertise": [
+            "Artificial Intelligence",
+            "Deep Learning",
+            "Machine Learning",
+            "Transformers",
+            "Generative AI",
+            "Python"
+        ]
+    },
+    {
+        "faculty_id": "F022",
+        "name": "Dr. Bhavana Kulkarni",
+        "bio": "Dr. Bhavana Kulkarni is a specialist in Data Science and Statistical Modeling with a PhD from IISER Pune. She has extensive experience in predictive analytics, data mining, and visualization techniques. Her research includes time series forecasting and decision support systems. She focuses on bridging theoretical statistics with practical data science applications and has guided several industry-oriented student projects.",
+        "teaching_style": "Practical",
+        "expertise": [
+            "Data Science",
+            "Statistics",
+            "Data Analysis",
+            "Machine Learning",
+            "Python",
+            "Data Visualization"
+        ]
+    },
+    {
+        "faculty_id": "F023",
+        "name": "Dr. Kunal Saxena",
+        "bio": "Dr. Kunal Saxena is an expert in Cyber Security and Digital Forensics with over 15 years of academic and consulting experience. His research focuses on intrusion detection systems, ethical hacking, and secure software design. He has worked with law enforcement agencies on cybercrime investigations and regularly conducts workshops on penetration testing and network security.",
+        "teaching_style": "Project-Based",
+        "expertise": [
+            "Cyber Security",
+            "Digital Forensics",
+            "Networking",
+            "Penetration Testing",
+            "Linux",
+            "Cryptography"
+        ]
+    },
+    {
+        "faculty_id": "F024",
+        "name": "Dr. Ishita Banerjee",
+        "bio": "Dr. Ishita Banerjee specializes in Human Computer Interaction and Cognitive Systems. With a PhD from IIIT Hyderabad, her research explores user behavior, usability testing, and interface optimization. She integrates psychology and computing to design intuitive digital systems and actively collaborates on UX research projects.",
+        "teaching_style": "Interactive",
+        "expertise": [
+            "UI Design",
+            "UX Design",
+            "Human Computer Interaction",
+            "Design Thinking",
+            "Prototyping",
+            "Usability Testing"
+        ]
+    },
+    {
+        "faculty_id": "F025",
+        "name": "Dr. Rahul Iyer",
+        "bio": "Dr. Rahul Iyer is a professor of Distributed Systems and Cloud Computing with a PhD from IIT Bombay. His research includes scalable architectures, microservices, and cloud-native systems. He has worked on large-scale enterprise systems and actively collaborates with cloud service providers for research and curriculum development.",
+        "teaching_style": "Conceptual",
+        "expertise": [
+            "Distributed Systems",
+            "Cloud Computing",
+            "Microservices",
+            "System Design",
+            "Linux",
+            "Networking"
+        ]
+    },
+    {
+        "faculty_id": "F026",
+        "name": "Dr. Nandini Rao",
+        "bio": "Dr. Nandini Rao is a specialist in Natural Language Processing and Computational Linguistics. Her research focuses on sentiment analysis, machine translation, and conversational AI. She has published extensively in NLP conferences and mentors students working on language technologies.",
+        "teaching_style": "Research-Oriented",
+        "expertise": [
+            "NLP",
+            "Machine Learning",
+            "Deep Learning",
+            "Python",
+            "Transformers",
+            "Data Analysis"
+        ]
+    },
+    {
+        "faculty_id": "F027",
+        "name": "Dr. Gaurav Bansal",
+        "bio": "Dr. Gaurav Bansal is an expert in DevOps and Software Engineering practices. With industry experience in large-scale systems, he focuses on CI/CD pipelines, containerization, and automation. He actively mentors students in building production-ready applications.",
+        "teaching_style": "Project-Based",
+        "expertise": [
+            "DevOps",
+            "Docker",
+            "Kubernetes",
+            "CI/CD",
+            "Cloud Computing",
+            "Git"
+        ]
+    },
+    {
+        "faculty_id": "F028",
+        "name": "Dr. Swati Deshpande",
+        "bio": "Dr. Swati Deshpande specializes in Computer Vision and Image Processing. Her research includes object detection, medical imaging, and video analytics. She has collaborated with healthcare institutions on AI-based diagnostic systems.",
+        "teaching_style": "Practical",
+        "expertise": [
+            "Computer Vision",
+            "Image Processing",
+            "Deep Learning",
+            "Python",
+            "OpenCV",
+            "Machine Learning"
+        ]
+    },
+    {
+        "faculty_id": "F029",
+        "name": "Dr. Manoj Kulshrestha",
+        "bio": "Dr. Manoj Kulshrestha is a senior faculty in Database Systems and Big Data technologies. His work focuses on distributed databases, data warehousing, and query optimization. He has guided numerous student projects in data engineering.",
+        "teaching_style": "Conceptual",
+        "expertise": [
+            "SQL",
+            "NoSQL",
+            "Database Design",
+            "Data Modeling",
+            "Big Data",
+            "Query Optimization"
+        ]
+    },
+    {
+        "faculty_id": "F030",
+        "name": "Dr. Pankaj Sethi",
+        "bio": "Dr. Pankaj Sethi specializes in Algorithms and Competitive Programming. His research focuses on graph algorithms, optimization techniques, and computational complexity. He actively trains students for coding competitions and hackathons.",
+        "teaching_style": "Conceptual",
+        "expertise": [
+            "Algorithms",
+            "Data Structures",
+            "Graph Theory",
+            "Problem Solving",
+            "Optimization"
+        ]
+    },
+    {
+        "faculty_id": "F031",
+        "name": "Dr. Roshni Pillai",
+        "bio": "Dr. Roshni Pillai is a specialist in Data Engineering and Real-Time Analytics. Her research focuses on streaming systems, ETL pipelines, and scalable data architectures. She has worked on industry collaborations involving large-scale data platforms.",
+        "teaching_style": "Practical",
+        "expertise": [
+            "Data Engineering",
+            "Python",
+            "Spark",
+            "Hadoop",
+            "SQL",
+            "Data Analysis"
+        ]
+    },
+    {
+        "faculty_id": "F032",
+        "name": "Dr. Vikram Sinha",
+        "bio": "Dr. Vikram Sinha is an expert in Embedded Systems and Robotics with a strong background in control systems and automation. His research includes smart robotics and industrial automation systems.",
+        "teaching_style": "Project-Based",
+        "expertise": [
+            "Embedded Systems",
+            "Robotics",
+            "Control Systems",
+            "Sensors",
+            "Python",
+            "IoT"
+        ]
+    },
+    {
+        "faculty_id": "F033",
+        "name": "Dr. Aishwarya Nair",
+        "bio": "Dr. Aishwarya Nair focuses on Software Engineering and product development. She has industry experience in agile development and emphasizes building scalable applications.",
+        "teaching_style": "Interactive",
+        "expertise": [
+            "Software Engineering",
+            "Agile",
+            "Testing",
+            "System Design",
+            "Git",
+            "Java"
+        ]
+    },
+    {
+        "faculty_id": "F034",
+        "name": "Dr. Deepak Sharma",
+        "bio": "Dr. Deepak Sharma specializes in Parallel Computing and High Performance Computing. His research focuses on optimizing computational systems for large-scale applications.",
+        "teaching_style": "Conceptual",
+        "expertise": [
+            "Parallel Computing",
+            "Algorithms",
+            "C Programming",
+            "Linux",
+            "Problem Solving"
+        ]
+    },
+    {
+        "faculty_id": "F035",
+        "name": "Dr. Neelima Gupta",
+        "bio": "Dr. Neelima Gupta is an expert in Business Intelligence and Data Visualization. She focuses on transforming data into actionable insights for business decision-making.",
+        "teaching_style": "Interactive",
+        "expertise": [
+            "Business Intelligence",
+            "Data Visualization",
+            "SQL",
+            "Tableau",
+            "Data Analysis"
+        ]
+    },
+    {
+        "faculty_id": "F036",
+        "name": "Dr. Sanjay Reddy",
+        "bio": "Dr. Sanjay Reddy specializes in Blockchain and FinTech systems. His research includes decentralized finance and secure transaction systems.",
+        "teaching_style": "Research-Oriented",
+        "expertise": [
+            "Blockchain",
+            "Cryptography",
+            "Distributed Systems",
+            "Security and Privacy",
+            "Python"
+        ]
+    },
+    {
+        "faculty_id": "F037",
+        "name": "Dr. Mehul Shah",
+        "bio": "Dr. Mehul Shah is a specialist in Web Development and API Engineering. He focuses on backend systems and scalable web services.",
+        "teaching_style": "Practical",
+        "expertise": [
+            "JavaScript",
+            "Node.js",
+            "API Development",
+            "SQL",
+            "Web Development",
+            "Debugging"
+        ]
+    },
+    {
+        "faculty_id": "F038",
+        "name": "Dr. Tanvi Kulkarni",
+        "bio": "Dr. Tanvi Kulkarni specializes in Artificial Intelligence and Ethics. Her work focuses on fairness, transparency, and accountability in AI systems.",
+        "teaching_style": "Interactive",
+        "expertise": [
+            "Artificial Intelligence",
+            "Ethics",
+            "Machine Learning",
+            "Data Analysis",
+            "Policy"
+        ]
+    },
+    {
+        "faculty_id": "F039",
+        "name": "Dr. Rohit Banerjee",
+        "bio": "Dr. Rohit Banerjee is an expert in Computer Networks and Cloud Infrastructure. His research includes network optimization and scalable architectures.",
+        "teaching_style": "Conceptual",
+        "expertise": [
+            "Networking",
+            "Cloud Computing",
+            "TCP/IP",
+            "Linux",
+            "Distributed Systems"
+        ]
+    },
+    {
+        "faculty_id": "F040",
+        "name": "Dr. Sanya Kapoor",
+        "bio": "Dr. Sanya Kapoor focuses on Knowledge Graphs and Semantic Web technologies. Her research includes graph embeddings, ontology design, and recommendation systems. She actively works on building intelligent data systems using graph-based approaches.",
+        "teaching_style": "Research-Oriented",
+        "expertise": [
+            "Knowledge Graphs",
+            "Graph Theory",
+            "Machine Learning",
+            "Python",
+            "SPARQL",
+            "Data Analysis"
+        ]
+    },
+    {
+        "faculty_id": "F041",
+        "name": "Dr. Srinivas Rao",
+        "bio": "Dr. Srinivas Rao is a senior professor with over 25 years of experience in Computer Science education and research. He holds a PhD from IISc Bangalore and has contributed extensively to Operating Systems, Distributed Systems, and System Design. His research focuses on scalable architectures, fault-tolerant systems, and performance optimization. He has guided numerous PhD scholars and collaborated with industry partners on building large-scale computing platforms.",
+        "teaching_style": "Conceptual",
+        "expertise": [
+            "Operating Systems",
+            "Distributed Systems",
+            "System Design",
+            "Cloud Computing",
+            "Linux",
+            "Parallel Computing"
+        ]
+    },
+    {
+        "faculty_id": "F042",
+        "name": "Dr. Lakshmi Narayan",
+        "bio": "Dr. Lakshmi Narayan specializes in Mathematics and its applications in Computer Science. With a PhD in Applied Mathematics, her research spans Linear Algebra, Probability, and Optimization techniques used in Machine Learning. She is known for building strong mathematical intuition among students and has contributed to interdisciplinary research combining mathematics and AI.",
+        "teaching_style": "Conceptual",
+        "expertise": [
+            "Linear Algebra",
+            "Probability",
+            "Statistics",
+            "Mathematical Modeling",
+            "Optimization"
+        ]
+    },
+    {
+        "faculty_id": "F043",
+        "name": "Dr. Farhan Ali",
+        "bio": "Dr. Farhan Ali is an expert in Cyber Security and Privacy-Preserving Systems with a PhD from IIIT Delhi. His research focuses on secure computation, differential privacy, and cryptographic protocols. He has worked on projects related to secure data sharing and privacy in large-scale systems, collaborating with international research groups.",
+        "teaching_style": "Research-Oriented",
+        "expertise": [
+            "Cyber Security",
+            "Cryptography",
+            "Security and Privacy",
+            "Algorithms",
+            "Distributed Systems"
+        ]
+    },
+    {
+        "faculty_id": "F044",
+        "name": "Dr. Priti Chatterjee",
+        "bio": "Dr. Priti Chatterjee specializes in Data Science and Time Series Analysis. She has a PhD from ISI Kolkata and her research includes forecasting models, financial data analysis, and predictive analytics. She emphasizes practical applications of statistics and machine learning in solving real-world problems.",
+        "teaching_style": "Practical",
+        "expertise": [
+            "Data Science",
+            "Statistics",
+            "Time Series Analysis",
+            "Machine Learning",
+            "Python",
+            "Data Analysis"
+        ]
+    },
+    {
+        "faculty_id": "F045",
+        "name": "Dr. Keshav Kulkarni",
+        "bio": "Dr. Keshav Kulkarni is a specialist in Advanced Algorithms and Computational Complexity. His research focuses on graph algorithms, approximation techniques, and theoretical computer science. He has published extensively and is actively involved in mentoring students for research and competitive programming.",
+        "teaching_style": "Conceptual",
+        "expertise": [
+            "Algorithms",
+            "Graph Theory",
+            "Data Structures",
+            "Problem Solving",
+            "Optimization"
+        ]
+    },
+    {
+        "faculty_id": "F046",
+        "name": "Dr. Nisha Verma",
+        "bio": "Dr. Nisha Verma is an expert in Artificial Intelligence and Human-AI Interaction. Her research explores explainable AI, fairness, and user trust in intelligent systems. She actively works on interdisciplinary projects combining AI with psychology and user experience design.",
+        "teaching_style": "Interactive",
+        "expertise": [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "UX Design",
+            "Ethics",
+            "Data Analysis",
+            "Human Computer Interaction"
+        ]
+    },
+    {
+        "faculty_id": "F047",
+        "name": "Dr. Ajay Deshmukh",
+        "bio": "Dr. Ajay Deshmukh specializes in High Performance Computing and Parallel Systems. With a PhD in Computational Engineering, his work focuses on optimizing large-scale systems and scientific computing applications. He has collaborated with research labs on performance optimization projects.",
+        "teaching_style": "Research-Oriented",
+        "expertise": [
+            "Parallel Computing",
+            "Algorithms",
+            "C Programming",
+            "Linux",
+            "Distributed Systems",
+            "Problem Solving"
+        ]
+    },
+    {
+        "faculty_id": "F048",
+        "name": "Dr. Shreya Mukherjee",
+        "bio": "Dr. Shreya Mukherjee focuses on Generative AI and Large Language Models. Her research includes multimodal AI systems, prompt engineering, and fine-tuning techniques. She actively works on developing intelligent assistants and contributes to open-source AI research communities.",
+        "teaching_style": "Research-Oriented",
+        "expertise": [
+            "Generative AI",
+            "LLM",
+            "Transformers",
+            "Deep Learning",
+            "Python",
+            "NLP"
+        ]
+    },
+    {
+        "faculty_id": "F049",
+        "name": "Dr. Raghavendra Iyer",
+        "bio": "Dr. Raghavendra Iyer is an expert in Cloud Computing and Site Reliability Engineering. His research focuses on scalable cloud systems, monitoring, and reliability engineering. He has industry experience in building resilient distributed systems and teaches students how to design production-grade applications.",
+        "teaching_style": "Project-Based",
+        "expertise": [
+            "Cloud Computing",
+            "SRE",
+            "Docker",
+            "Kubernetes",
+            "Monitoring",
+            "Distributed Systems"
+        ]
+    },
+    {
+        "faculty_id": "F050",
+        "name": "Dr. Ananya Bose",
+        "bio": "Dr. Ananya Bose specializes in Knowledge Graphs, Semantic Web, and Recommendation Systems. Her research focuses on graph-based learning, ontology design, and semantic data integration. She has worked on building intelligent recommendation engines using knowledge graphs and embeddings, and actively mentors students working on KG-based projects.",
+        "teaching_style": "Research-Oriented",
+        "expertise": [
+            "Knowledge Graphs",
+            "Graph Theory",
+            "Machine Learning",
+            "Python",
+            "SPARQL",
+            "Data Analysis"
+        ]
+    }
+]

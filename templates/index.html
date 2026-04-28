@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GITAM University Assistant</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
     
     <style>
         :root {
@@ -96,6 +97,56 @@
         .info-list li:hover {
             background-color: #f0fdfa;
             color: var(--primary-color);
+        }
+
+        /* --- NAVIGATION --- */
+        .nav-list {
+            list-style: none;
+            margin-top: 10px;
+        }
+
+        .nav-item {
+            padding: 12px 14px;
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            border-radius: 8px;
+            margin-bottom: 6px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .nav-item:hover {
+            background-color: #f0fdfa;
+            color: var(--primary-color);
+        }
+
+        .nav-item.active {
+            background-color: rgba(6, 111, 105, 0.1);
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        .nav-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-item .icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nav-item svg {
+            width: 18px;
+            height: 18px;
+            fill: currentColor;
+        }
+
+        .nav-item:hover svg {
+            transform: scale(1.1);
+            transition: transform 0.2s ease;
         }
 
         /* --- MAIN CHAT AREA --- */
@@ -232,6 +283,27 @@
             border-top-right-radius: 4px;
         }
 
+        /* --- MARKDOWN STYLING --- */
+        .bubble table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+        .bubble th, .bubble td {
+            border: 1px solid var(--border-color);
+            padding: 8px 12px;
+            text-align: left;
+            font-size: 0.9rem;
+        }
+        .bubble th {
+            background-color: rgba(6, 111, 105, 0.05);
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+        .bubble p { margin-bottom: 10px; }
+        .bubble p:last-child { margin-bottom: 0; }
+
         /* --- INPUT AREA --- */
         .input-area {
             padding: 20px 30px;
@@ -321,14 +393,25 @@
             </div>
         </div>
 
-        <h3>📚 Available Courses</h3>
-        <ul class="info-list" id="course-list">
-            <li style="font-style: italic;">Loading data...</li>
-        </ul>
+        <h3>Navigation</h3>
+        <ul class="nav-list">
+            <li class="nav-item" onclick="goToDashboard()">
+                <span class="icon">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/>
+                    </svg>
+                </span>
+                My Dashboard
+            </li>
 
-        <h3>👨‍🏫 Faculty Members</h3>
-        <ul class="info-list" id="faculty-list">
-            <li style="font-style: italic;">Loading data...</li>
+            <li class="nav-item active" onclick="goToChat()">
+                <span class="icon">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M4 4h16v12H5.17L4 17.17V4zm2 2v7h11V6H6z"/>
+                    </svg>
+                </span>
+                UniGuide
+            </li>
         </ul>
     </aside>
 
@@ -352,45 +435,57 @@
     </main>
 
     <script>
-        if (!localStorage.getItem("student_id")) {
+        // Redirect if not logged in
+        const sid = localStorage.getItem("student_id");
+        if (!sid || sid === "undefined") {
+            localStorage.clear();
             window.location.href = "/";
         }
-        window.onload = function() {
-            // ✅ Get student name
-            const name = localStorage.getItem("student_name") || "Student";
 
+        // Load welcome message and history safely
+        document.addEventListener("DOMContentLoaded", async function () {
+            const sid = localStorage.getItem("student_id");
+            const name = localStorage.getItem("student_name") || "Student";
             const chatHistory = document.getElementById('chat-history');
 
-            // ✅ Add personalized welcome message
-            chatHistory.innerHTML = `
-                <div class="message bot welcome-message">
-                    <div class="avatar">G</div>
-                    <div class="bubble">
-                        Hello ${name}! 👋<br><br>
-                        I am your GITAM University Assistant.<br>
-                        Ask me about courses, faculty, or your academic journey.
-                    </div>
-                </div>
-            `;
-
-            // ✅ EXISTING SIDEBAR CODE (unchanged)
-            fetch('/get_sidebar_info')
-                .then(response => response.json())
-                .then(data => {
-                    const courseList = document.getElementById('course-list');
-                    const facultyList = document.getElementById('faculty-list');
+            if (chatHistory && sid) {
+                try {
+                    const res = await fetch(`/chat-history/${sid}`);
+                    const data = await res.json();
                     
-                    if(data.courses.length > 0) {
-                        courseList.innerHTML = data.courses.map(c => `<li>${c}</li>`).join('');
-                    } else { courseList.innerHTML = '<li>No courses found</li>'; }
+                    if (data.history && data.history.length > 0) {
+                        data.history.forEach(msg => {
+                            let content = msg.content;
+                            if (msg.role === 'assistant') {
+                                content = marked.parse(content);
+                            }
+                            chatHistory.innerHTML += `
+                                <div class="message ${msg.role === 'user' ? 'user' : 'bot'}">
+                                    <div class="avatar">${msg.role === 'user' ? 'U' : 'G'}</div>
+                                    <div class="bubble">${content}</div>
+                                </div>
+                            `;
+                        });
+                        chatHistory.scrollTop = chatHistory.scrollHeight;
+                    } else {
+                        chatHistory.innerHTML = `
+                            <div class="message bot welcome-message">
+                                <div class="avatar">G</div>
+                                <div class="bubble">
+                                    Hello ${name}! 👋<br><br>
+                                    I am your GITAM University Assistant.<br>
+                                    Ask me about courses, faculty, or your academic journey.
+                                </div>
+                            </div>
+                        `;
+                    }
+                } catch(e) {
+                    console.error("Error fetching history:", e);
+                }
+            }
+        });
 
-                    if(data.faculty.length > 0) {
-                        facultyList.innerHTML = data.faculty.map(f => `<li>${f}</li>`).join('');
-                    } else { facultyList.innerHTML = '<li>No faculty found</li>'; }
-                })
-                .catch(err => console.error("Sidebar load error:", err));
-        };
-
+        // Send Message Function
         async function sendMessage() {
             const inputField = document.getElementById('user-input');
             const chatHistory = document.getElementById('chat-history');
@@ -430,11 +525,7 @@
                 const botMsgDiv = document.getElementById(loadingId);
                 const bubble = botMsgDiv.querySelector('.bubble');
                 
-                let formattedReply = data.reply
-                    .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
-                    .replace(/\n/g, '<br>');
-
-                bubble.innerHTML = formattedReply;
+                bubble.innerHTML = marked.parse(data.reply);
 
             } catch (error) {
                 console.error('Error:', error);
@@ -445,11 +536,91 @@
             chatHistory.scrollTop = chatHistory.scrollHeight;
         }
 
-        document.getElementById("user-input").addEventListener("keypress", function(event) {
-            if (event.key === "Enter") {
-                sendMessage();
-            }
+        // Enter key support
+        document.addEventListener("DOMContentLoaded", function () {
+            document.getElementById("user-input").addEventListener("keypress", function(event) {
+                if (event.key === "Enter") {
+                    sendMessage();
+                }
+            });
         });
+
+        // Navigation
+        function goToDashboard() {
+            window.location.href = "/dashboard";
+        }
+
+        function goToChat() {
+            window.location.href = "/chat-ui";
+        }
+
+        function setActive(page) {
+            document.querySelectorAll('.nav-item').forEach(item => {
+                item.classList.remove('active');
+            });
+
+            if (page === 'chat') {
+                document.querySelectorAll('.nav-item')[1].classList.add('active');
+            } else {
+                document.querySelectorAll('.nav-item')[0].classList.add('active');
+            }
+        }
+        document.addEventListener("DOMContentLoaded", function () {
+    const quickQuery = localStorage.getItem("quick_query");
+
+    if (quickQuery) {
+        const inputField = document.getElementById("user-input");
+
+        if (inputField) {
+            inputField.value = quickQuery;
+
+            // wait slightly so UI is ready
+            setTimeout(() => {
+                if (typeof sendMessage === "function") {
+                    sendMessage();
+                }
+                localStorage.removeItem("quick_query");
+            }, 400);
+        }
+    }
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+    const quickQuery = localStorage.getItem("quick_query");
+
+    if (quickQuery) {
+        const inputField = document.getElementById("user-input");
+
+        if (inputField) {
+            inputField.value = quickQuery;
+
+            setTimeout(() => {
+                if (typeof sendMessage === "function") {
+                    sendMessage();
+                }
+                localStorage.removeItem("quick_query");
+            }, 400);
+        }
+    }
+});
+
+window.addEventListener("load", function () {
+    const quickQuery = localStorage.getItem("quick_query");
+
+    if (quickQuery) {
+        const inputField = document.getElementById("user-input");
+
+        if (inputField) {
+            inputField.value = quickQuery;
+
+            // 🔥 IMPORTANT: slight delay so DOM + functions are ready
+            setTimeout(() => {
+                sendMessage();
+                localStorage.removeItem("quick_query");
+            }, 600);
+        }
+    }
+});
     </script>
 </body>
 </html>

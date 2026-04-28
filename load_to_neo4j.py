@@ -8,13 +8,12 @@ URI = "bolt://localhost:7687"
 USERNAME = "neo4j"
 PASSWORD = "neo4j123"
 
-DOMAINS_FILE = "data/domains.json"
-COURSES_FILE = "data/courses.json"
-STUDENTS_FILE = "data/students.json"
-FACULTY_FILE = "data/faculty.json"
-REGISTRATIONS_FILE = "data/registrations.json"
-REVIEWS_FILE = "data/reviews.json"
-
+DOMAINS_FILE = "data/domains_new.json"
+COURSES_FILE = "data/courses_new.json"
+STUDENTS_FILE = "data/students_new.json"
+FACULTY_FILE = "data/faculty_new.json"
+REGISTRATIONS_FILE = "data/registrations_updated_final.json"
+REVIEWS_FILE = "data/reviews_new.json"
 
 # =========================
 # DRIVER SETUP
@@ -277,7 +276,7 @@ def load_students(driver, students_data):
 
             # Interests → Domain
             for interest in student.get("interests", []):
-                session.execute_write(_link_student_domain,
+                session.execute_write(_link_student_interest,
                                       student["student_id"],
                                       interest.strip().title())
 
@@ -299,15 +298,37 @@ def _create_student(tx, student):
     semester=student["current_semester"]
     )
 
-def _link_student_domain(tx, student_id, domain_name):
-    tx.run("""
-    MATCH (s:Student {student_id: $student_id})
-    MATCH (d:Domain {name: $domain_name})
-    MERGE (s)-[:INTERESTED_IN]->(d)
+# def _link_student_domain(tx, student_id, domain_name):
+#     tx.run("""
+#     MATCH (s:Student {student_id: $student_id})
+#     MATCH (d:Domain {name: $domain_name})
+#     MERGE (s)-[:INTERESTED_IN]->(d)
+#     """,
+#     student_id=student_id,
+#     domain_name=domain_name
+#     )
+
+def _link_student_interest(tx, student_id, interest):
+    result = tx.run("""
+    MATCH (n)
+    WHERE (n:Topic OR n:Skill OR n:Career OR n:Domain)
+          AND toLower(n.name) CONTAINS toLower($interest)
+    MERGE (s:Student {student_id: $student_id})
+    MERGE (s)-[:INTERESTED_IN]->(n)
+    RETURN count(n) AS matched_count
     """,
     student_id=student_id,
-    domain_name=domain_name
+    interest=interest
     )
+    if result.single()["matched_count"] == 0:
+        tx.run("""
+        MATCH (s:Student {student_id: $student_id})
+        MERGE (t:Topic {name: $interest})
+        MERGE (s)-[:INTERESTED_IN]->(t)
+        """,
+        student_id=student_id,
+        interest=interest
+        )
 
 def _link_completed_course(tx, student_id, course_id, grade):
     tx.run("""
@@ -331,47 +352,96 @@ def load_faculty(driver, faculty_data):
             session.execute_write(_create_faculty, faculty)
 
             # Expertise → Domain
-            for domain in faculty.get("expertise", []):
-                session.execute_write(_link_faculty_domain,
+            for expertise in faculty.get("expertise", []):
+                session.execute_write(_link_faculty_expertise,
                                       faculty["faculty_id"],
-                                      domain.strip().title())
+                                      expertise.strip().title())
                 
 def _create_faculty(tx, faculty):
     tx.run("""
     MERGE (f:Faculty {faculty_id: $faculty_id})
     SET f.name = $name,
         f.bio = $bio,
-        f.rating = $rating,
         f.teaching_style = $style
     """,
     faculty_id=faculty["faculty_id"],
     name=faculty["name"],
     bio=faculty["bio"],
-    rating=faculty["rating"],
     style=faculty["teaching_style"]
     )
 
-def _link_faculty_domain(tx, faculty_id, domain_name):
-    tx.run("""
-    MATCH (f:Faculty {faculty_id: $faculty_id})
-    MATCH (d:Domain {name: $domain_name})
-    MERGE (f)-[:EXPERT_IN]->(d)
+def _link_faculty_expertise(tx, faculty_id, expertise):
+    result = tx.run("""
+    MATCH (n)
+    WHERE (n:Topic OR n:Skill OR n:Career OR n:Domain)
+          AND toLower(n.name) CONTAINS toLower($expertise)
+    MERGE (f:Faculty {faculty_id: $faculty_id})
+    MERGE (f)-[:EXPERT_IN]->(n)
+    RETURN count(n) AS matched_count
     """,
     faculty_id=faculty_id,
-    domain_name=domain_name
+    expertise=expertise
     )
+    if result.single()["matched_count"] == 0:
+        tx.run("""
+        MATCH (f:Faculty {faculty_id: $faculty_id})
+        MERGE (t:Topic {name: $expertise})
+        MERGE (f)-[:EXPERT_IN]->(t)
+        """,
+        faculty_id=faculty_id,
+        expertise=expertise
+        )
 
 
 # =========================
 # LOAD REGISTRATIONS
 # =========================
-def load_registrations(driver, registrations_data):
+# def load_registrations(driver, registrations_data):
+#     with driver.session() as session:
+#         for reg in registrations_data:
+#             session.execute_write(_create_registration, reg)
+#             session.execute_write(_link_registration_student, reg)
+#             session.execute_write(_link_registration_course, reg)
+#             session.execute_write(_link_registration_faculty, reg)
+
+def load_registrations(driver, registrations_data, students_data):
+
+    # Create a lookup: (student_id, course_id) → grade
+    grade_map = {}
+    for student in students_data:
+        sid = student["student_id"]
+        for course in student.get("completed_courses", []):
+            grade_map[(sid, course["course_id"])] = course["grade"]
+
     with driver.session() as session:
-        for reg in registrations_data:
-            session.execute_write(_create_registration, reg)
-            session.execute_write(_link_registration_student, reg)
-            session.execute_write(_link_registration_course, reg)
-            session.execute_write(_link_registration_faculty, reg)
+        for r in registrations_data:
+
+            grade = grade_map.get((r["student_id"], r["course_id"]))
+
+            # create registration
+            session.execute_write(lambda tx: tx.run("""
+                MERGE (r:Registration {registration_id:$id})
+                SET r.semester=$sem
+            """, id=r["registration_id"], sem=r["semester"]))
+
+            # link student
+            session.execute_write(lambda tx: tx.run("""
+                MATCH (s:Student {student_id:$sid}), (r:Registration {registration_id:$rid})
+                MERGE (s)-[:REGISTERED]->(r)
+            """, sid=r["student_id"], rid=r["registration_id"]))
+
+            # 🔥 link course WITH grade (merged from students data)
+            session.execute_write(lambda tx: tx.run("""
+                MATCH (r:Registration {registration_id:$rid}), (c:Course {course_id:$cid})
+                MERGE (r)-[rel:FOR_COURSE]->(c)
+                SET rel.grade=$grade
+            """, rid=r["registration_id"], cid=r["course_id"], grade=grade))
+
+            # faculty
+            session.execute_write(lambda tx: tx.run("""
+                MATCH (r:Registration {registration_id:$rid}), (f:Faculty {faculty_id:$fid})
+                MERGE (r)-[:TAUGHT_BY]->(f)
+            """, rid=r["registration_id"], fid=r["faculty_id"]))
 
 def _create_registration(tx, reg):
     tx.run("""
@@ -379,7 +449,7 @@ def _create_registration(tx, reg):
     SET r.semester = $semester
     """,
     reg_id=reg["registration_id"],
-    semester=reg["semester"]
+    semester = reg["semester"]
     )
 
 def _link_registration_student(tx, reg):
@@ -510,7 +580,8 @@ if __name__ == "__main__":
     load_faculty(driver, faculty_data)
 
     print("Loading registrations...")
-    load_registrations(driver, registrations_data)
+    # load_registrations(driver, registrations_data)
+    load_registrations(driver, registrations_data, students_data)
 
     print("Loading reviews...")
     load_reviews(driver, reviews_data)
@@ -518,3 +589,5 @@ if __name__ == "__main__":
     print("Done!")
 
     driver.close()
+
+

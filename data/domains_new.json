@@ -1,0 +1,358 @@
+[
+    {
+        "domain_id": "D001",
+        "name": "Mathematics & Foundations"
+    },
+    {
+        "domain_id": "D002",
+        "name": "Core Computer Science"
+    },
+    {
+        "domain_id": "D003",
+        "name": "Programming & Software Development"
+    },
+    {
+        "domain_id": "D004",
+        "name": "Artificial Intelligence & Data Science"
+    },
+    {
+        "domain_id": "D005",
+        "name": "Computer Networks & Security"
+    },
+    {
+        "domain_id": "D006",
+        "name": "Hardware & Systems"
+    },
+    {
+        "domain_id": "D007",
+        "name": "Cloud, Web & IoT"
+    },
+    {
+        "domain_id": "D008",
+        "name": "Humanities & Management"
+    },
+    {
+        "domain_id": "D009",
+        "name": "Basic Sciences"
+    },
+    {
+        "domain_id": "D010",
+        "name": "Machine Learning"
+    },
+    {
+        "domain_id": "D011",
+        "name": "Data Analysis"
+    },
+    {
+        "domain_id": "D012",
+        "name": "Cloud Computing"
+    },
+    {
+        "domain_id": "D013",
+        "name": "Devops"
+    },
+    {
+        "domain_id": "D014",
+        "name": "Web Development"
+    },
+    {
+        "domain_id": "D015",
+        "name": "Cyber Security"
+    },
+    {
+        "domain_id": "D016",
+        "name": "Networking"
+    },
+    {
+        "domain_id": "D017",
+        "name": "Data Engineering"
+    },
+    {
+        "domain_id": "D018",
+        "name": "Nlp"
+    },
+    {
+        "domain_id": "D019",
+        "name": "Ui Design"
+    },
+    {
+        "domain_id": "D020",
+        "name": "Ux Design"
+    },
+    {
+        "domain_id": "D021",
+        "name": "Big Data"
+    },
+    {
+        "domain_id": "D022",
+        "name": "Deep Learning"
+    },
+    {
+        "domain_id": "D023",
+        "name": "Business Intelligence"
+    },
+    {
+        "domain_id": "D024",
+        "name": "Distributed Systems"
+    },
+    {
+        "domain_id": "D025",
+        "name": "System Design"
+    },
+    {
+        "domain_id": "D026",
+        "name": "Computer Vision"
+    },
+    {
+        "domain_id": "D027",
+        "name": "Sre"
+    },
+    {
+        "domain_id": "D028",
+        "name": "Statistics"
+    },
+    {
+        "domain_id": "D029",
+        "name": "Quantum Computing"
+    },
+    {
+        "domain_id": "D030",
+        "name": "Algorithms"
+    },
+    {
+        "domain_id": "D031",
+        "name": "Security And Privacy"
+    },
+    {
+        "domain_id": "D032",
+        "name": "Graph Theory"
+    },
+    {
+        "domain_id": "D033",
+        "name": "Python"
+    },
+    {
+        "domain_id": "D034",
+        "name": "Cryptography"
+    },
+    {
+        "domain_id": "D035",
+        "name": "Network Security"
+    },
+    {
+        "domain_id": "D036",
+        "name": "Linux"
+    },
+    {
+        "domain_id": "D037",
+        "name": "Software Engineering"
+    },
+    {
+        "domain_id": "D038",
+        "name": "Agile"
+    },
+    {
+        "domain_id": "D039",
+        "name": "Testing"
+    },
+    {
+        "domain_id": "D040",
+        "name": "Project Management"
+    },
+    {
+        "domain_id": "D041",
+        "name": "Git"
+    },
+    {
+        "domain_id": "D042",
+        "name": "Embedded Systems"
+    },
+    {
+        "domain_id": "D043",
+        "name": "Microcontrollers"
+    },
+    {
+        "domain_id": "D044",
+        "name": "Sensors"
+    },
+    {
+        "domain_id": "D045",
+        "name": "Transformers"
+    },
+    {
+        "domain_id": "D046",
+        "name": "Operating Systems"
+    },
+    {
+        "domain_id": "D047",
+        "name": "Parallel Computing"
+    },
+    {
+        "domain_id": "D048",
+        "name": "Prototyping"
+    },
+    {
+        "domain_id": "D049",
+        "name": "Human Computer Interaction"
+    },
+    {
+        "domain_id": "D050",
+        "name": "Design Thinking"
+    },
+    {
+        "domain_id": "D051",
+        "name": "Spark"
+    },
+    {
+        "domain_id": "D052",
+        "name": "Hadoop"
+    },
+    {
+        "domain_id": "D053",
+        "name": "Sql"
+    },
+    {
+        "domain_id": "D054",
+        "name": "Linear Algebra"
+    },
+    {
+        "domain_id": "D055",
+        "name": "Probability"
+    },
+    {
+        "domain_id": "D056",
+        "name": "Mathematical Modeling"
+    },
+    {
+        "domain_id": "D057",
+        "name": "Calculus"
+    },
+    {
+        "domain_id": "D058",
+        "name": "Blockchain"
+    },
+    {
+        "domain_id": "D059",
+        "name": "Opencv"
+    },
+    {
+        "domain_id": "D060",
+        "name": "Database Design"
+    },
+    {
+        "domain_id": "D061",
+        "name": "Data Modeling"
+    },
+    {
+        "domain_id": "D062",
+        "name": "Query Optimization"
+    },
+    {
+        "domain_id": "D063",
+        "name": "Javascript"
+    },
+    {
+        "domain_id": "D064",
+        "name": "React"
+    },
+    {
+        "domain_id": "D065",
+        "name": "Node.Js"
+    },
+    {
+        "domain_id": "D066",
+        "name": "Api Development"
+    },
+    {
+        "domain_id": "D067",
+        "name": "Robotics"
+    },
+    {
+        "domain_id": "D068",
+        "name": "Control Systems"
+    },
+    {
+        "domain_id": "D069",
+        "name": "Automation"
+    },
+    {
+        "domain_id": "D070",
+        "name": "Debugging"
+    },
+    {
+        "domain_id": "D071",
+        "name": "Docker"
+    },
+    {
+        "domain_id": "D072",
+        "name": "Kubernetes"
+    },
+    {
+        "domain_id": "D073",
+        "name": "Microservices"
+    },
+    {
+        "domain_id": "D074",
+        "name": "Ci/Cd"
+    },
+    {
+        "domain_id": "D075",
+        "name": "Data Visualization"
+    },
+    {
+        "domain_id": "D076",
+        "name": "Tableau"
+    },
+    {
+        "domain_id": "D077",
+        "name": "Data Structures"
+    },
+    {
+        "domain_id": "D078",
+        "name": "Problem Solving"
+    },
+    {
+        "domain_id": "D079",
+        "name": "Ethics"
+    },
+    {
+        "domain_id": "D080",
+        "name": "Policy"
+    },
+    {
+        "domain_id": "D081",
+        "name": "Generative Ai"
+    },
+    {
+        "domain_id": "D082",
+        "name": "Image Processing"
+    },
+    {
+        "domain_id": "D083",
+        "name": "C Programming"
+    },
+    {
+        "domain_id": "D084",
+        "name": "Tcp/Ip"
+    },
+    {
+        "domain_id": "D085",
+        "name": "Knowledge Graphs"
+    },
+    {
+        "domain_id": "D086",
+        "name": "Sparql"
+    },
+    {
+        "domain_id": "D087",
+        "name": "Time Series Analysis"
+    },
+    {
+        "domain_id": "D088",
+        "name": "Llm"
+    },
+    {
+        "domain_id": "D089",
+        "name": "Monitoring"
+    }
+]

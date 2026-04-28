@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - GITAM Assistant</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --primary-color: #066f69;
+    --secondary-color: #7fb2ae;
+
+    /* 🔥 UPDATED COLORS */
+    --bg-color: #eef2f6;            /* darker background */
+    --sidebar-bg: #f9fbfb;          /* slight tint */
+    --card-bg: #ffffff;
+    --soft-bg: #f0f7f6;             /* for sections */
+
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --border-color: #e2e8f0;
+}
+
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+}
+
+/* SIDEBAR (FIXED) */
+.sidebar {
+    width: 280px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background-color: var(--sidebar-bg);
+    border-right: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    z-index: 100;
+}
+
+/* Logo */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 25px;
+    border-bottom: 2px solid var(--secondary-color);
+    margin-bottom: 20px;
+}
+
+.logo-container img {
+    height: 50px;
+}
+
+.logo-text {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* Navigation */
+.sidebar h3 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--secondary-color);
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.nav-list {
+    list-style: none;
+}
+
+.nav-item {
+    padding: 12px 14px;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    border-radius: 8px;
+    margin-bottom: 6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-item:hover {
+    background-color: #ecfdf5;
+    color: var(--primary-color);
+}
+
+.nav-item.active {
+    background-color: rgba(6,111,105,0.12);
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.nav-item svg {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+}
+
+/* MAIN AREA */
+.main-content {
+    margin-left: 280px;
+    width: calc(100% - 280px);
+}
+
+/* HEADER (FIXED) */
+.chat-header {
+    position: fixed;
+    top: 0;
+    left: 280px;
+    right: 0;
+    height: 60px;
+
+    /* subtle gradient instead of plain white */
+    background: linear-gradient(to right, #ffffff, #f7fbfa);
+
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    z-index: 99;
+}
+
+.chat-header h1 {
+    font-size: 1.1rem;
+    color: var(--primary-color);
+}
+
+.status-badge {
+    background-color: #d1fae5;
+    color: #065f46;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+/* DASHBOARD CONTENT */
+.dashboard {
+    margin-top: 60px;
+    height: calc(100vh - 60px);
+    overflow-y: auto;
+    padding: 40px;
+}
+
+/* Greeting */
+.greeting h2 {
+    color: var(--primary-color);
+    font-size: 1.6rem;
+}
+
+.greeting p {
+    color: var(--text-secondary);
+    margin-top: 5px;
+}
+
+/* Stats */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.stat-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 20px;
+
+    /* subtle shadow */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+.stat-card span {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.stat-card h3 {
+    margin-top: 8px;
+    font-size: 1.5rem;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    align-items: start;
+    margin-bottom: 40px;
+}
+
+.grid h3 {
+    margin-bottom: 15px;
+}
+
+/* Courses */
+#course-list {
+    max-height: 350px;
+    overflow-y: auto;
+    padding-right: 15px;
+}
+
+#course-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+#course-list::-webkit-scrollbar-thumb {
+    background-color: var(--border-color);
+    border-radius: 10px;
+}
+
+.course-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+/* Interests */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.tags span {
+    background: rgba(6, 111, 105, 0.08);
+    color: var(--primary-color);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    border: 1px solid rgba(6, 111, 105, 0.15);
+    white-space: nowrap;
+}
+
+/* Recommended */
+.recommend-section {
+    margin-top: 30px;
+    margin-bottom: 40px;
+    padding: 25px;
+
+    /* tinted background instead of white */
+    background: var(--soft-bg);
+
+    border-radius: 14px;
+    border: 1px solid #e3f2f1;
+
+    /* depth */
+    box-shadow: 0 3px 8px rgba(0,0,0,0.04);
+}
+
+/* Skills Bubble Cloud (Final Refinement) */
+.skills-section {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    background: var(--card-bg);
+    border-radius: 14px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    position: relative;
+    height: 400px;
+    overflow: hidden; 
+}
+
+.skills-viewport {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+    cursor: grab;
+}
+
+.skills-header {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 100;
+    pointer-events: none;
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(8px);
+    padding: 12px 18px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.bubble-cloud {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 250%; 
+    height: 800px; 
+    user-select: none;
+    background: radial-gradient(circle at center, rgba(6, 111, 105, 0.03) 0%, transparent 70%);
+}
+
+.bubble-cloud:active {
+    cursor: grabbing;
+}
+
+.skill-bubble {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 50%;
+    color: #222; 
+    font-weight: 600;
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(4px);
+    border: 2px solid transparent;
+}
+
+.skill-bubble:hover {
+    transform: scale(1.1);
+    z-index: 100;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.skill-bubble .count {
+    font-size: 0.65rem;
+    opacity: 0.7;
+    background: rgba(0,0,0,0.05);
+    padding: 2px 8px;
+    border-radius: 12px;
+    margin-top: 4px;
+}
+
+.skill-name {
+    font-size: 0.8rem;
+    padding: 0 10px;
+    line-height:1.2;
+}
+
+.rec-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.rec-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 16px;
+    cursor: pointer;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+.rec-card:hover {
+    box-shadow: 0 6px 18px rgba(6, 111, 105, 0.15);
+    transform: translateY(-3px);
+}
+
+.rec-card h4 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-color);
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+.rec-card p {
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+    line-height: 1.4;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.difficulty-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.72rem;
+    font-weight: 600;
+}
+
+.badge-Easy    { background: #d1fae5; color: #065f46; }
+.badge-Medium  { background: #fef9c3; color: #713f12; }
+.badge-Hard    { background: #fee2e2; color: #991b1b; }
+
+.rec-card .ask-btn {
+    margin-top: 10px;
+    width: 100%;
+    padding: 6px;
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+    background: transparent;
+    color: var(--primary-color);
+    font-size: 0.78rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.rec-card .ask-btn:hover {
+    background: var(--primary-color);
+    color: white;
+}
+
+/* Actions */
+.actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.actions button {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.actions button:hover {
+    background: #055c57;
+}
+</style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+    <div class="logo-container">
+        <img src="https://www.edushikshaguide.com/admin/uploads/images/university/64452cce3b3d11abd4fc135404345020.svg">
+        <div class="logo-text">
+            GITAM<br>
+            <span style="font-size: 0.8rem; color: var(--secondary-color);">
+                University AI
+            </span>
+        </div>
+    </div>
+
+    <h3>Navigation</h3>
+
+    <ul class="nav-list">
+        <li class="nav-item active" onclick="goDashboard()">
+            <svg viewBox="0 0 24 24">
+                <path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/>
+            </svg>
+            My Dashboard
+        </li>
+
+        <li class="nav-item" onclick="goChat()">
+            <svg viewBox="0 0 24 24">
+                <path d="M4 4h16v12H5.17L4 17.17V4zm2 2v7h11V6H6z"/>
+            </svg>
+            UniGuide
+        </li>
+    </ul>
+</aside>
+
+<!-- MAIN -->
+<div class="main-content">
+
+<header class="chat-header">
+    <h1>🎓 Student Assistance Portal</h1>
+    <span class="status-badge">● Online</span>
+</header>
+
+<div class="dashboard">
+
+    <div class="greeting">
+        <h2 id="student-name">Hey, welcome back!</h2>
+        <p>Your academic snapshot and recommendations.</p>
+    </div>
+
+<div class="stats">
+    <div class="stat-card">
+        <span>Credits</span>
+        <h3 id="credits">--</h3>
+    </div>
+    <div class="stat-card">
+        <span>CGPA</span>
+        <h3 id="cgpa">--</h3>
+    </div>
+    <div class="stat-card">
+        <span>Semester</span>
+        <h3 id="semester">--</h3>
+    </div>
+</div>
+
+<div class="grid">
+
+    <!-- LEFT COLUMN -->
+    <div>
+        <h3>Completed Courses</h3>
+        <div id="course-list"></div>
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div>
+        <h3>Interests</h3>
+        <div class="tags" id="interest-list"></div>
+    </div>
+
+</div>
+
+<div class="skills-section">
+    <div class="skills-header">
+        <h3 style="margin:0; font-size: 1.1rem; color: #066F69;">Your Top Skills</h3>
+        <p style="font-size: 0.72rem; color: var(--text-secondary); margin: 4px 0 0 0;">
+            Size and intensity represent academic frequency. Drag to explore.
+        </p>
+    </div>
+    <div class="skills-viewport" id="skills-viewport">
+        <div class="bubble-cloud" id="skills-cloud"></div>
+    </div>
+</div>
+
+    <!-- ONLY SHOWING CHANGED PARTS CLEANLY -->
+
+<!-- REAL RECOMMENDATIONS (semantic search powered) -->
+<div class="recommend-section">
+    <h3>Recommended for You</h3>
+    <p id="rec-subtitle" style="font-size:0.82rem;color:var(--text-secondary);margin-bottom:4px;">Loading personalised recommendations…</p>
+    <div class="rec-cards" id="rec-cards"></div>
+</div>
+
+    <div>
+        <h3>Quick Actions</h3>
+        <div class="actions">
+            <button onclick="goToChatWith('Suggest suitable courses for me')">
+    Suggest Courses
+</button>
+
+<button onclick="goToChatWith('Which faculty is best for me')">
+    Best Faculty
+</button>
+<button onclick="goToChatWith('Which subjects are easy to score high')">
+    Easy Scoring Subjects
+</button>
+
+<button onclick="goToChatWith('Which courses match my strengths')">
+    My Strengths
+</button>
+        </div>
+    </div>
+
+</div>
+
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const name = localStorage.getItem("student_name") || "Student";
+    document.getElementById("student-name").innerText = `Hey ${name}, welcome back`;
+});
+
+function goChat() {
+    window.location.href = "/chat-ui";
+}
+
+function goDashboard() {
+    window.location.href = "/dashboard";
+}
+function goToCourse(courseName) {
+    const query = `Tell me more about course ${courseName}`;
+    localStorage.setItem("quick_query", query);
+    window.location.href = "/chat-ui";
+}
+function goToChatWith(query) {
+    localStorage.setItem("quick_query", query);
+    window.location.href = "/chat-ui";
+}
+window.onload = async function () {
+
+    const student_id = localStorage.getItem("student_id");
+    if (!student_id || student_id === "undefined") {
+        localStorage.clear();
+        window.location.href = "/";
+        return;
+    }
+
+    const res = await fetch(`/student-dashboard/${student_id}`);
+    const data = await res.json();
+
+    // 🔹 Overview
+    document.getElementById("credits").innerText = data.overview.credits || "-";
+    document.getElementById("cgpa").innerText = data.overview.cgpa || "-";
+    document.getElementById("semester").innerText = data.overview.semester || "-";
+
+    // 🔹 Courses
+    const courseContainer = document.getElementById("course-list");
+    courseContainer.innerHTML = data.courses.map(c => `
+        <div class="course-row">
+            <span>${c.course}</span>
+            <strong>${c.grade}</strong>
+        </div>
+    `).join("");
+
+    // 🔹 Interests
+    const interestContainer = document.getElementById("interest-list");
+    interestContainer.innerHTML = data.interests.map(i => `
+        <span class="tag">${i.interest}</span>
+    `).join("");
+
+    // 🔹 Skills
+    renderSkills(data.skills);
+
+    // 🔹 Recommendations (semantic search)
+    loadRecommendations(student_id);
+};
+
+function renderSkills(skills) {
+    const cloud = document.getElementById("skills-cloud");
+    if (!skills || skills.length === 0) {
+        cloud.innerHTML = "<p>No skills data found yet.</p>";
+        return;
+    }
+
+    // Sort by count descending so larger bubbles are placed first
+    const sorted = [...skills].sort((a, b) => b.count - a.count);
+    const maxCount = sorted[0].count;
+
+    // Explicit coordinate space (250% of typical 1100px container ~ 2750px)
+    const cloudWidth = 2200; 
+    const cloudHeight = 900;
+    
+    // Safety Zone for Header (top-left) - Aggressive 500x250 zone
+    const headerWidth = 500;
+    const headerHeight = 250;
+    
+    const placedBubbles = [];
+    
+    cloud.innerHTML = sorted.map((s, idx) => {
+        const size = Math.max(90, Math.min(160, 90 + (s.count / maxCount) * 70));
+        let top, left, attempts = 0;
+        let isOverlapping = true;
+
+        while (isOverlapping && attempts < 250) {
+            attempts++;
+            // Generate coordinates within the fixed 2200x900 space
+            top = 15 + Math.random() * (cloudHeight - size - 30);
+            left = 15 + Math.random() * (cloudWidth - size - 30);
+
+            const cx = left + (size / 2);
+            const cy = top + (size / 2);
+
+            // 1. Check Header Safe Zone (top-left rectangular block)
+            const overlapsHeader = (cy < headerHeight) && (cx < headerWidth);
+            if (overlapsHeader) continue;
+
+            // 2. Check Overlap with ALL previously placed bubbles
+            isOverlapping = false;
+            for (const other of placedBubbles) {
+                const otherCx = other.left + (other.size / 2);
+                const otherCy = other.top + (other.size / 2);
+                const dx = cx - otherCx;
+                const dy = cy - otherCy;
+                const distance = Math.sqrt(dx * dx + dy * dy);
+                
+                // Strict zero overlap: distance must be > sum of radii + gap
+                if (distance < (size/2 + other.size/2) + 20) {
+                    isOverlapping = true;
+                    break;
+                }
+            }
+        }
+
+        // Save result
+        placedBubbles.push({ top, left, size });
+
+        let bg, border, textColor;
+        if (s.count <= 1) {
+            // Very subtle grayish-transparent for 1-course skills
+            bg = 'rgba(215, 220, 225, 0.05)';
+            border = 'rgba(180, 185, 190, 0.12)';
+            textColor = '#bbb';
+        } else {
+            const intensity = 0.2 + (s.count / maxCount) * 0.45;
+            bg = `rgba(40, 167, 69, ${intensity})`; // Greener scale
+            border = `rgba(40, 167, 69, ${intensity + 0.15})`;
+            textColor = intensity > 0.4 ? 'white' : '#111';
+        }
+
+        return `
+            <div class="skill-bubble" 
+                 style="width: ${size}px; height: ${size}px; background: ${bg}; border-color: ${border}; top: ${top}px; left: ${left}px;">
+                <span class="skill-name" style="font-size: ${Math.max(0.65, 0.8 * (size/115))}rem; color: ${textColor}">
+                    ${s.skill}
+                </span>
+                <span class="count" style="color: ${textColor}; opacity:0.6;">${s.count} courses</span>
+            </div>
+        `;
+    }).join("");
+
+    const viewport = document.getElementById("skills-viewport");
+    initBubbleDrag(viewport);
+}
+
+function initBubbleDrag(viewport) {
+    let isDown = false;
+    let startX, startY;
+    let scrollLeft, scrollTop;
+
+    viewport.addEventListener('mousedown', (e) => {
+        isDown = true;
+        viewport.style.cursor = 'grabbing';
+        startX = e.pageX - viewport.offsetLeft;
+        startY = e.pageY - viewport.offsetTop;
+        scrollLeft = viewport.scrollLeft;
+        scrollTop = viewport.scrollTop;
+    });
+
+    viewport.addEventListener('mouseleave', () => {
+        isDown = false;
+        viewport.style.cursor = 'grab';
+    });
+
+    viewport.addEventListener('mouseup', () => {
+        isDown = false;
+        viewport.style.cursor = 'grab';
+    });
+
+    viewport.addEventListener('mousemove', (e) => {
+        if(!isDown) return;
+        e.preventDefault();
+        const x = e.pageX - viewport.offsetLeft;
+        const y = e.pageY - viewport.offsetTop;
+        const walkX = (x - startX) * 2;
+        const walkY = (y - startY) * 2;
+        viewport.scrollLeft = scrollLeft - walkX;
+        viewport.scrollTop = scrollTop - walkY;
+    });
+
+    // Center scroll initially
+    viewport.scrollLeft = 200;
+    viewport.scrollTop = 100;
+}
+async function loadRecommendations(student_id) {
+    const container = document.getElementById("rec-cards");
+    const subtitle  = document.getElementById("rec-subtitle");
+    try {
+        const res  = await fetch(`/recommendations/${student_id}`);
+        const data = await res.json();
+        const recs = data.recommendations || [];
+
+        if (recs.length === 0) {
+            subtitle.textContent = "No recommendations found yet.";
+            return;
+        }
+
+        if (data.based_on && data.based_on.length > 0) {
+            subtitle.textContent = `Based on your interests: ${data.based_on.join(", ")}`;
+        } else {
+            subtitle.textContent = "Top-rated courses you haven't taken yet";
+        }
+
+        container.innerHTML = recs.map(r => `
+            <div class="rec-card">
+                <h4>${r.name}</h4>
+                <p>${r.description || "Explore this course to expand your skills."}</p>
+                <span class="difficulty-badge badge-${r.difficulty || 'Medium'}">${r.difficulty || 'Medium'}</span>
+                &nbsp;<small style="color:var(--text-secondary)">${r.credits || ''} credits</small>
+                <button class="ask-btn" onclick="goToChatWith('Tell me more about ${r.name} course and who teaches it')">
+                    Ask UniGuide →
+                </button>
+            </div>
+        `).join("");
+    } catch(e) {
+        subtitle.textContent = "Could not load recommendations right now.";
+        console.error("Rec error:", e);
+    }
+}
+
+
+</script>
+
+</body>
+</html>
